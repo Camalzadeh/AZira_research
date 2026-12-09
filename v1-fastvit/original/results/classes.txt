@@ -1,0 +1,15 @@
+Agrotis segetum
+Anthonomus pomorum (Linnaeus)
+Aphis gossypii
+Calliptamus italicus
+Cydia pomonella
+Delia platura
+Eriosoma lanigerum
+Halyomorpha halys
+Helicoverpa armigera
+Hyalopterus pruni
+Locusta migratoria L
+Spodoptera exigua
+Tetranychus_urticae
+Thrips tabaci (Lindeman)
+Zabrus tenebrioides

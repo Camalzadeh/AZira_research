@@ -1,0 +1,48 @@
+commit edb10066a13aba4995597d73463afa41dec3c8a9
+Author: Humbat Jamalov <143912059+Camalzadeh@users.noreply.github.com>
+Date:   Tue May 12 00:57:40 2026 +0400
+
+    feat: add landing page, privacy policy, and terms of service documentation site
+
+ docs/site/about.html   | 63 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ docs/site/home.html    | 60 +++++++++++++++++++++++++++++++++++++++++++++++
+ docs/site/privacy.html | 13 +++++++++++
+ docs/site/terms.html   | 13 +++++++++++
+ 4 files changed, 149 insertions(+)
+
+commit 9fc0867654047cdeba70ad7c6ea3ea62c84cfd6c
+Author: Humbat Jamalov <143912059+Camalzadeh@users.noreply.github.com>
+Date:   Mon May 11 23:10:22 2026 +0400
+
+    docs: add documentation outlining the pest project folder structure
+
+ docs/pest_folder_structure.md | 45 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 45 insertions(+)
+
+commit 6c9c2531a5d238bb2d82026d89df5065951d6a9c
+Author: Humbat Jamalov <143912059+Camalzadeh@users.noreply.github.com>
+Date:   Sun May 10 11:19:41 2026 +0400
+
+    feat: implement prioritized dataset building and management pipeline with robust download logic and progress tracking
+
+ build_dataset.py                | 229 ++++++++++++++++++++++++++++++++++++++++
+ check_url_stats.py              |  70 ++++++++----
+ docs/azerbaijan_dataset_info.md |  39 +++++++
+ download_minor_previews.py      |  84 +++++++++++++++
+ download_pest_images.py         |  20 +++-
+ finalize_dataset.py             | 177 +++++++++++++++++++++++++++++++
+ pest_priorities.py              |  26 +++++
+ prepare_preview.py              |  61 +++++++++++
+ 8 files changed, 684 insertions(+), 22 deletions(-)
+
+commit 185aae74dbf6019a490b2f21900b44aa2f686b7a
+Author: Humbat Jamalov <143912059+Camalzadeh@users.noreply.github.com>
+Date:   Sat May 9 10:50:44 2026 +0400
+
+    Initial commit with fixed folder structure and download scripts
+
+ .gitignore              |  21 +++++++++
+ check_url_stats.py      |  57 +++++++++++++++++++++++
+ download_pest_images.py | 120 ++++++++++++++++++++++++++++++++++++++++++++++++
+ fix_folders.py          |  58 +++++++++++++++++++++++
+ 4 files changed, 256 insertions(+)

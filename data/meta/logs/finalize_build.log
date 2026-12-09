@@ -1,0 +1,33 @@
+2026-05-09 19:48:19,403 - INFO - Starting Dataset Finalization (Ensuring Targets)...
+2026-05-09 19:48:38,469 - INFO - Finalizing Helicoverpa armigera... Current: {'train': 999, 'val': 99, 'test': 100}
+2026-05-09 19:48:39,123 - INFO - Done Helicoverpa armigera: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:48:39,127 - INFO - Finalizing Cydia pomonella... Current: {'train': 991, 'val': 99, 'test': 100}
+2026-05-09 19:48:46,838 - INFO - Done Cydia pomonella: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:48:46,841 - INFO - Finalizing Tetranychus_urticae... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:49:00,878 - INFO - Done Tetranychus_urticae: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:49:00,882 - INFO - Finalizing Aphis gossypii... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:49:08,921 - INFO - Done Aphis gossypii: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:49:08,923 - INFO - Finalizing Agrotis segetum... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:49:25,205 - INFO - Done Agrotis segetum: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:49:25,206 - INFO - Finalizing Halyomorpha halys... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:49:28,395 - INFO - Done Halyomorpha halys: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:49:28,396 - INFO - Finalizing Calliptamus italicus... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:49:43,832 - INFO - Done Calliptamus italicus: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:49:43,833 - INFO - Finalizing Eriosoma lanigerum... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:49:55,430 - INFO - Done Eriosoma lanigerum: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:49:55,430 - INFO - Finalizing Anthonomus pomorum (Linnaeus)... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:50:03,738 - INFO - Done Anthonomus pomorum (Linnaeus): {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:50:03,742 - INFO - Finalizing Thrips tabaci (Lindeman)... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:50:32,610 - INFO - Done Thrips tabaci (Lindeman): {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:50:32,611 - INFO - Finalizing Zabrus tenebrioides... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:50:50,637 - INFO - Done Zabrus tenebrioides: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:50:50,643 - INFO - Finalizing Hyalopterus pruni... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:51:02,358 - INFO - Done Hyalopterus pruni: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:51:02,358 - INFO - Finalizing Locusta migratoria L... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:51:20,105 - INFO - Done Locusta migratoria L: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:51:20,107 - INFO - Finalizing Spodoptera exigua... Current: {'train': 991, 'val': 99, 'test': 100}
+2026-05-09 19:51:36,247 - INFO - Done Spodoptera exigua: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:51:36,248 - INFO - Finalizing Delia platura... Current: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:51:58,208 - INFO - Done Delia platura: {'train': 1000, 'val': 100, 'test': 100}
+2026-05-09 19:51:58,212 - INFO - Creating g:\My Drive\Pest Detection\dataset\classes.csv...
+2026-05-09 19:51:58,244 - INFO - Finalization complete!

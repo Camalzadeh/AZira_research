@@ -1,0 +1,1623 @@
+2026-05-09 12:23:31,866 - INFO - Starting Dataset Build (Robust Mode)...
+2026-05-09 12:23:31,875 - INFO - Selected 15 classes.
+2026-05-09 12:23:31,901 - INFO - === Round 1/100 ===
+2026-05-09 12:23:32,254 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/76856/5f5a6fe63c56a/pestfagerfly_revtangen_20200829_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 12:23:32,558 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/22427/92840/66e87f8e032e8/p9070387.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 12:23:32,852 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7773/50218/57d7f0ac5bce4/helicoverpa_armigera__pestfagerfly_-1.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 12:23:33,119 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/18394/89980/6513d895a8b8f/_e1a0884-cr3_web.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 12:23:33,401 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/50227/57d857e6e7206/pestfagerfly_revtangen_20160913_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 12:23:33,713 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/66307/5bb0d38a139da/pestfagerfly_revtangen_20160922_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 12:23:33,991 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/50305/57dafc78674b4/pestfagerfly_revtangen_20160915_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 12:23:34,257 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7125/4554/4989e3afd6372/1.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 12:23:34,533 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/55919/588cf97492b10/pestfagerfly_revtangen_20160919_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 12:23:52,469 - INFO - Progress Helicoverpa armigera: Test=1, Train=10, Val=0
+2026-05-09 12:24:03,913 - INFO - Progress Cydia pomonella: Test=1, Train=10, Val=0
+2026-05-09 12:24:17,357 - INFO - Progress Tetranychus_urticae: Test=1, Train=10, Val=0
+2026-05-09 12:24:31,868 - INFO - Progress Aphis gossypii: Test=1, Train=10, Val=0
+2026-05-09 12:24:48,621 - INFO - Progress Agrotis segetum: Test=1, Train=10, Val=0
+2026-05-09 12:24:51,945 - INFO - Progress Halyomorpha halys: Test=1, Train=10, Val=0
+2026-05-09 12:25:07,707 - INFO - Progress Calliptamus italicus: Test=1, Train=10, Val=0
+2026-05-09 12:25:23,853 - INFO - Progress Eriosoma lanigerum: Test=1, Train=10, Val=0
+2026-05-09 12:25:35,075 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=1, Train=10, Val=0
+2026-05-09 12:25:53,506 - INFO - Progress Thrips tabaci (Lindeman): Test=1, Train=10, Val=0
+2026-05-09 12:26:04,842 - INFO - Progress Zabrus tenebrioides: Test=1, Train=10, Val=0
+2026-05-09 12:26:19,189 - INFO - Progress Hyalopterus pruni: Test=1, Train=10, Val=0
+2026-05-09 12:26:39,176 - INFO - Progress Locusta migratoria L: Test=1, Train=10, Val=0
+2026-05-09 12:27:00,642 - INFO - Progress Spodoptera exigua: Test=1, Train=10, Val=0
+2026-05-09 12:27:05,559 - INFO - Progress Delia platura: Test=1, Train=10, Val=0
+2026-05-09 12:27:27,854 - INFO - === Round 2/100 ===
+2026-05-09 12:27:52,455 - INFO - Progress Helicoverpa armigera: Test=2, Train=20, Val=1
+2026-05-09 12:28:04,066 - INFO - Progress Cydia pomonella: Test=2, Train=20, Val=1
+2026-05-09 12:28:18,792 - INFO - Progress Tetranychus_urticae: Test=2, Train=20, Val=1
+2026-05-09 12:28:33,749 - INFO - Progress Aphis gossypii: Test=2, Train=20, Val=1
+2026-05-09 12:28:49,480 - INFO - Progress Agrotis segetum: Test=2, Train=20, Val=1
+2026-05-09 12:28:52,884 - INFO - Progress Halyomorpha halys: Test=2, Train=20, Val=1
+2026-05-09 12:29:07,827 - INFO - Progress Calliptamus italicus: Test=2, Train=20, Val=1
+2026-05-09 12:29:23,627 - INFO - Progress Eriosoma lanigerum: Test=2, Train=20, Val=1
+2026-05-09 12:29:37,242 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=2, Train=20, Val=1
+2026-05-09 12:29:50,359 - INFO - Progress Thrips tabaci (Lindeman): Test=2, Train=20, Val=1
+2026-05-09 12:30:05,498 - INFO - Progress Zabrus tenebrioides: Test=2, Train=20, Val=1
+2026-05-09 12:30:17,225 - INFO - Progress Hyalopterus pruni: Test=2, Train=20, Val=1
+2026-05-09 12:30:32,277 - INFO - Progress Locusta migratoria L: Test=2, Train=20, Val=1
+2026-05-09 12:30:47,365 - INFO - Progress Spodoptera exigua: Test=2, Train=20, Val=1
+2026-05-09 12:30:53,908 - INFO - Progress Delia platura: Test=2, Train=20, Val=1
+2026-05-09 12:31:11,839 - INFO - === Round 3/100 ===
+2026-05-09 12:31:13,779 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/608899667/original.jpg: Remote end closed connection without response. Trying next...
+2026-05-09 12:31:35,330 - INFO - Progress Helicoverpa armigera: Test=3, Train=30, Val=2
+2026-05-09 12:31:48,147 - INFO - Progress Cydia pomonella: Test=3, Train=30, Val=2
+2026-05-09 12:32:01,958 - INFO - Progress Tetranychus_urticae: Test=3, Train=30, Val=2
+2026-05-09 12:32:19,347 - INFO - Progress Aphis gossypii: Test=3, Train=30, Val=2
+2026-05-09 12:32:34,750 - INFO - Progress Agrotis segetum: Test=3, Train=30, Val=2
+2026-05-09 12:32:37,832 - INFO - Progress Halyomorpha halys: Test=3, Train=30, Val=2
+2026-05-09 12:32:54,543 - INFO - Progress Calliptamus italicus: Test=3, Train=30, Val=2
+2026-05-09 12:33:11,129 - INFO - Progress Eriosoma lanigerum: Test=3, Train=30, Val=2
+2026-05-09 12:33:22,900 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=3, Train=30, Val=2
+2026-05-09 12:33:38,200 - WARNING - Failed URL https://media01.symbiota.org/media/scan/BYU_BYUC/BYUC311/0007_2_1685719725_lg.jpg: The read operation timed out. Trying next...
+2026-05-09 12:33:48,260 - WARNING - Failed URL https://media01.symbiota.org/media/scan/BYU_BYUC/BYUC311/0005_1685719376_lg.jpg: The read operation timed out. Trying next...
+2026-05-09 12:33:58,322 - WARNING - Failed URL https://media01.symbiota.org/media/scan/BYU_BYUC/BYUC311/0008_2_1685719783_lg.jpg: The read operation timed out. Trying next...
+2026-05-09 12:34:08,380 - WARNING - Failed URL https://media01.symbiota.org/media/scan/BYU_BYUC/BYUC311/0006_1_1685719640_lg.jpg: The read operation timed out. Trying next...
+2026-05-09 12:35:04,980 - INFO - Progress Thrips tabaci (Lindeman): Test=3, Train=30, Val=2
+2026-05-09 12:35:20,262 - INFO - Progress Zabrus tenebrioides: Test=3, Train=30, Val=2
+2026-05-09 12:35:34,510 - INFO - Progress Hyalopterus pruni: Test=3, Train=30, Val=2
+2026-05-09 12:35:51,560 - INFO - Progress Locusta migratoria L: Test=3, Train=30, Val=2
+2026-05-09 12:36:08,582 - INFO - Progress Spodoptera exigua: Test=3, Train=30, Val=2
+2026-05-09 12:36:24,065 - INFO - Progress Delia platura: Test=3, Train=30, Val=2
+2026-05-09 12:36:43,855 - INFO - === Round 4/100 ===
+2026-05-09 12:37:06,983 - INFO - Progress Helicoverpa armigera: Test=4, Train=40, Val=3
+2026-05-09 12:37:20,715 - INFO - Progress Cydia pomonella: Test=4, Train=40, Val=3
+2026-05-09 12:37:32,643 - INFO - Progress Tetranychus_urticae: Test=4, Train=40, Val=3
+2026-05-09 12:37:49,913 - INFO - Progress Aphis gossypii: Test=4, Train=40, Val=3
+2026-05-09 12:38:06,183 - INFO - Progress Agrotis segetum: Test=4, Train=40, Val=3
+2026-05-09 12:38:09,938 - INFO - Progress Halyomorpha halys: Test=4, Train=40, Val=3
+2026-05-09 12:38:25,369 - INFO - Progress Calliptamus italicus: Test=4, Train=40, Val=3
+2026-05-09 12:38:40,986 - INFO - Progress Eriosoma lanigerum: Test=4, Train=40, Val=3
+2026-05-09 12:38:52,831 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=4, Train=40, Val=3
+2026-05-09 12:39:19,455 - INFO - Progress Thrips tabaci (Lindeman): Test=4, Train=40, Val=3
+2026-05-09 12:39:34,779 - INFO - Progress Zabrus tenebrioides: Test=4, Train=40, Val=3
+2026-05-09 12:39:43,708 - INFO - Progress Hyalopterus pruni: Test=4, Train=40, Val=3
+2026-05-09 12:40:00,806 - INFO - Progress Locusta migratoria L: Test=4, Train=40, Val=3
+2026-05-09 12:40:21,090 - INFO - Progress Spodoptera exigua: Test=4, Train=40, Val=3
+2026-05-09 12:40:41,682 - INFO - Progress Delia platura: Test=4, Train=40, Val=3
+2026-05-09 12:41:02,106 - INFO - === Round 5/100 ===
+2026-05-09 12:41:28,057 - INFO - Progress Helicoverpa armigera: Test=5, Train=50, Val=4
+2026-05-09 12:41:42,722 - INFO - Progress Cydia pomonella: Test=5, Train=50, Val=4
+2026-05-09 12:41:56,740 - INFO - Progress Tetranychus_urticae: Test=5, Train=50, Val=4
+2026-05-09 12:42:08,459 - INFO - Progress Aphis gossypii: Test=5, Train=50, Val=4
+2026-05-09 12:42:24,460 - INFO - Progress Agrotis segetum: Test=5, Train=50, Val=4
+2026-05-09 12:42:28,461 - INFO - Progress Halyomorpha halys: Test=5, Train=50, Val=4
+2026-05-09 12:42:45,555 - INFO - Progress Calliptamus italicus: Test=5, Train=50, Val=4
+2026-05-09 12:43:00,414 - INFO - Progress Eriosoma lanigerum: Test=5, Train=50, Val=4
+2026-05-09 12:43:10,444 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=5, Train=50, Val=4
+2026-05-09 12:43:56,263 - INFO - Progress Thrips tabaci (Lindeman): Test=5, Train=50, Val=4
+2026-05-09 12:44:08,393 - INFO - Progress Zabrus tenebrioides: Test=5, Train=50, Val=4
+2026-05-09 12:44:19,427 - INFO - Progress Hyalopterus pruni: Test=5, Train=50, Val=4
+2026-05-09 12:44:35,103 - INFO - Progress Locusta migratoria L: Test=5, Train=50, Val=4
+2026-05-09 12:44:50,444 - INFO - Progress Spodoptera exigua: Test=5, Train=50, Val=4
+2026-05-09 12:45:07,839 - INFO - Progress Delia platura: Test=5, Train=50, Val=4
+2026-05-09 12:45:31,453 - INFO - === Round 6/100 ===
+2026-05-09 12:45:53,368 - INFO - Progress Helicoverpa armigera: Test=6, Train=60, Val=5
+2026-05-09 12:46:07,109 - INFO - Progress Cydia pomonella: Test=6, Train=60, Val=5
+2026-05-09 12:46:21,183 - INFO - Progress Tetranychus_urticae: Test=6, Train=60, Val=5
+2026-05-09 12:46:27,729 - INFO - Progress Aphis gossypii: Test=6, Train=60, Val=5
+2026-05-09 12:46:46,035 - INFO - Progress Agrotis segetum: Test=6, Train=60, Val=5
+2026-05-09 12:46:48,376 - INFO - Progress Halyomorpha halys: Test=6, Train=60, Val=5
+2026-05-09 12:46:59,954 - INFO - Progress Calliptamus italicus: Test=6, Train=60, Val=5
+2026-05-09 12:47:15,526 - INFO - Progress Eriosoma lanigerum: Test=6, Train=60, Val=5
+2026-05-09 12:47:32,229 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=6, Train=60, Val=5
+2026-05-09 12:47:59,370 - INFO - Progress Thrips tabaci (Lindeman): Test=6, Train=60, Val=5
+2026-05-09 12:48:12,439 - INFO - Progress Zabrus tenebrioides: Test=6, Train=60, Val=5
+2026-05-09 12:48:23,198 - INFO - Progress Hyalopterus pruni: Test=6, Train=60, Val=5
+2026-05-09 12:48:37,885 - INFO - Progress Locusta migratoria L: Test=6, Train=60, Val=5
+2026-05-09 12:48:38,399 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/642111875/original.jpg: Remote end closed connection without response. Trying next...
+2026-05-09 12:48:53,159 - INFO - Progress Spodoptera exigua: Test=6, Train=60, Val=5
+2026-05-09 12:49:20,967 - INFO - Progress Delia platura: Test=6, Train=60, Val=5
+2026-05-09 12:49:40,555 - INFO - === Round 7/100 ===
+2026-05-09 12:50:01,716 - INFO - Progress Helicoverpa armigera: Test=7, Train=70, Val=6
+2026-05-09 12:50:14,532 - INFO - Progress Cydia pomonella: Test=7, Train=70, Val=6
+2026-05-09 12:50:27,428 - INFO - Progress Tetranychus_urticae: Test=7, Train=70, Val=6
+2026-05-09 12:50:39,704 - INFO - Progress Aphis gossypii: Test=7, Train=70, Val=6
+2026-05-09 12:50:56,085 - INFO - Progress Agrotis segetum: Test=7, Train=70, Val=6
+2026-05-09 12:50:59,153 - INFO - Progress Halyomorpha halys: Test=7, Train=70, Val=6
+2026-05-09 12:51:19,594 - INFO - Progress Calliptamus italicus: Test=7, Train=70, Val=6
+2026-05-09 12:51:39,249 - INFO - Progress Eriosoma lanigerum: Test=7, Train=70, Val=6
+2026-05-09 12:51:52,578 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=7, Train=70, Val=6
+2026-05-09 12:52:23,486 - INFO - Progress Thrips tabaci (Lindeman): Test=7, Train=70, Val=6
+2026-05-09 12:52:35,038 - INFO - Progress Zabrus tenebrioides: Test=7, Train=70, Val=6
+2026-05-09 12:52:44,438 - INFO - Progress Hyalopterus pruni: Test=7, Train=70, Val=6
+2026-05-09 12:52:59,447 - INFO - Progress Locusta migratoria L: Test=7, Train=70, Val=6
+2026-05-09 12:53:14,295 - INFO - Progress Spodoptera exigua: Test=7, Train=70, Val=6
+2026-05-09 12:53:42,703 - INFO - Progress Delia platura: Test=7, Train=70, Val=6
+2026-05-09 12:54:02,698 - INFO - === Round 8/100 ===
+2026-05-09 12:54:24,701 - INFO - Progress Helicoverpa armigera: Test=8, Train=80, Val=7
+2026-05-09 12:54:29,438 - INFO - Progress Cydia pomonella: Test=8, Train=80, Val=7
+2026-05-09 12:54:45,565 - INFO - Progress Tetranychus_urticae: Test=8, Train=80, Val=7
+2026-05-09 12:55:01,122 - INFO - Progress Aphis gossypii: Test=8, Train=80, Val=7
+2026-05-09 12:55:16,388 - INFO - Progress Agrotis segetum: Test=8, Train=80, Val=7
+2026-05-09 12:55:19,221 - INFO - Progress Halyomorpha halys: Test=8, Train=80, Val=7
+2026-05-09 12:55:38,451 - INFO - Progress Calliptamus italicus: Test=8, Train=80, Val=7
+2026-05-09 12:55:58,744 - INFO - Progress Eriosoma lanigerum: Test=8, Train=80, Val=7
+2026-05-09 12:56:16,357 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=8, Train=80, Val=7
+2026-05-09 12:56:47,576 - INFO - Progress Thrips tabaci (Lindeman): Test=8, Train=80, Val=7
+2026-05-09 12:57:00,433 - INFO - Progress Zabrus tenebrioides: Test=8, Train=80, Val=7
+2026-05-09 12:57:12,434 - INFO - Progress Hyalopterus pruni: Test=8, Train=80, Val=7
+2026-05-09 12:57:27,584 - INFO - Progress Locusta migratoria L: Test=8, Train=80, Val=7
+2026-05-09 12:57:43,826 - INFO - Progress Spodoptera exigua: Test=8, Train=80, Val=7
+2026-05-09 12:58:03,505 - INFO - Progress Delia platura: Test=8, Train=80, Val=7
+2026-05-09 12:58:21,695 - INFO - === Round 9/100 ===
+2026-05-09 12:58:48,017 - INFO - Progress Helicoverpa armigera: Test=9, Train=90, Val=8
+2026-05-09 12:59:00,073 - INFO - Progress Cydia pomonella: Test=9, Train=90, Val=8
+2026-05-09 12:59:14,524 - INFO - Progress Tetranychus_urticae: Test=9, Train=90, Val=8
+2026-05-09 12:59:23,114 - INFO - Progress Aphis gossypii: Test=9, Train=90, Val=8
+2026-05-09 12:59:39,638 - INFO - Progress Agrotis segetum: Test=9, Train=90, Val=8
+2026-05-09 12:59:42,218 - INFO - Progress Halyomorpha halys: Test=9, Train=90, Val=8
+2026-05-09 12:59:57,990 - INFO - Progress Calliptamus italicus: Test=9, Train=90, Val=8
+2026-05-09 13:00:13,000 - INFO - Progress Eriosoma lanigerum: Test=9, Train=90, Val=8
+2026-05-09 13:00:24,485 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=9, Train=90, Val=8
+2026-05-09 13:00:50,255 - INFO - Progress Thrips tabaci (Lindeman): Test=9, Train=90, Val=8
+2026-05-09 13:00:59,706 - INFO - Progress Zabrus tenebrioides: Test=9, Train=90, Val=8
+2026-05-09 13:01:15,311 - INFO - Progress Hyalopterus pruni: Test=9, Train=90, Val=8
+2026-05-09 13:01:32,044 - INFO - Progress Locusta migratoria L: Test=9, Train=90, Val=8
+2026-05-09 13:01:47,683 - INFO - Progress Spodoptera exigua: Test=9, Train=90, Val=8
+2026-05-09 13:02:09,322 - INFO - Progress Delia platura: Test=9, Train=90, Val=8
+2026-05-09 13:02:30,408 - INFO - === Round 10/100 ===
+2026-05-09 13:02:54,905 - INFO - Progress Helicoverpa armigera: Test=10, Train=100, Val=9
+2026-05-09 13:03:08,460 - INFO - Progress Cydia pomonella: Test=10, Train=100, Val=9
+2026-05-09 13:03:22,098 - INFO - Progress Tetranychus_urticae: Test=10, Train=100, Val=9
+2026-05-09 13:03:36,176 - INFO - Progress Aphis gossypii: Test=10, Train=100, Val=9
+2026-05-09 13:03:52,212 - INFO - Progress Agrotis segetum: Test=10, Train=100, Val=9
+2026-05-09 13:03:55,234 - INFO - Progress Halyomorpha halys: Test=10, Train=100, Val=9
+2026-05-09 13:04:10,510 - INFO - Progress Calliptamus italicus: Test=10, Train=100, Val=9
+2026-05-09 13:04:23,620 - INFO - Progress Eriosoma lanigerum: Test=10, Train=100, Val=9
+2026-05-09 13:04:37,542 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=10, Train=100, Val=9
+2026-05-09 13:05:08,781 - INFO - Progress Thrips tabaci (Lindeman): Test=10, Train=100, Val=9
+2026-05-09 13:05:17,946 - INFO - Progress Zabrus tenebrioides: Test=10, Train=100, Val=9
+2026-05-09 13:05:34,121 - INFO - Progress Hyalopterus pruni: Test=10, Train=100, Val=9
+2026-05-09 13:05:41,951 - INFO - Progress Locusta migratoria L: Test=10, Train=100, Val=9
+2026-05-09 13:05:56,974 - INFO - Progress Spodoptera exigua: Test=10, Train=100, Val=9
+2026-05-09 13:06:18,510 - INFO - Progress Delia platura: Test=10, Train=100, Val=9
+2026-05-09 13:06:38,744 - INFO - === Round 11/100 ===
+2026-05-09 13:07:00,969 - INFO - Progress Helicoverpa armigera: Test=11, Train=110, Val=10
+2026-05-09 13:07:14,285 - INFO - Progress Cydia pomonella: Test=11, Train=110, Val=10
+2026-05-09 13:07:28,297 - INFO - Progress Tetranychus_urticae: Test=11, Train=110, Val=10
+2026-05-09 13:07:42,007 - INFO - Progress Aphis gossypii: Test=11, Train=110, Val=10
+2026-05-09 13:07:57,035 - INFO - Progress Agrotis segetum: Test=11, Train=110, Val=10
+2026-05-09 13:08:00,721 - INFO - Progress Halyomorpha halys: Test=11, Train=110, Val=10
+2026-05-09 13:08:16,403 - INFO - Progress Calliptamus italicus: Test=11, Train=110, Val=10
+2026-05-09 13:08:31,592 - INFO - Progress Eriosoma lanigerum: Test=11, Train=110, Val=10
+2026-05-09 13:08:45,280 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=11, Train=110, Val=10
+2026-05-09 13:09:09,335 - INFO - Progress Thrips tabaci (Lindeman): Test=11, Train=110, Val=10
+2026-05-09 13:09:17,920 - INFO - Progress Zabrus tenebrioides: Test=11, Train=110, Val=10
+2026-05-09 13:09:32,025 - INFO - Progress Hyalopterus pruni: Test=11, Train=110, Val=10
+2026-05-09 13:09:39,148 - INFO - Progress Locusta migratoria L: Test=11, Train=110, Val=10
+2026-05-09 13:09:54,333 - INFO - Progress Spodoptera exigua: Test=11, Train=110, Val=10
+2026-05-09 13:10:16,728 - INFO - Progress Delia platura: Test=11, Train=110, Val=10
+2026-05-09 13:10:34,865 - INFO - === Round 12/100 ===
+2026-05-09 13:10:55,981 - INFO - Progress Helicoverpa armigera: Test=12, Train=120, Val=11
+2026-05-09 13:11:07,560 - INFO - Progress Cydia pomonella: Test=12, Train=120, Val=11
+2026-05-09 13:11:22,341 - INFO - Progress Tetranychus_urticae: Test=12, Train=120, Val=11
+2026-05-09 13:11:37,865 - INFO - Progress Aphis gossypii: Test=12, Train=120, Val=11
+2026-05-09 13:11:56,151 - INFO - Progress Agrotis segetum: Test=12, Train=120, Val=11
+2026-05-09 13:12:00,185 - INFO - Progress Halyomorpha halys: Test=12, Train=120, Val=11
+2026-05-09 13:12:20,581 - INFO - Progress Calliptamus italicus: Test=12, Train=120, Val=11
+2026-05-09 13:12:44,620 - INFO - Progress Eriosoma lanigerum: Test=12, Train=120, Val=11
+2026-05-09 13:12:56,166 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=12, Train=120, Val=11
+2026-05-09 13:13:20,765 - INFO - Progress Thrips tabaci (Lindeman): Test=12, Train=120, Val=11
+2026-05-09 13:13:29,775 - INFO - Progress Zabrus tenebrioides: Test=12, Train=120, Val=11
+2026-05-09 13:13:43,673 - INFO - Progress Hyalopterus pruni: Test=12, Train=120, Val=11
+2026-05-09 13:13:50,750 - INFO - Progress Locusta migratoria L: Test=12, Train=120, Val=11
+2026-05-09 13:14:06,634 - INFO - Progress Spodoptera exigua: Test=12, Train=120, Val=11
+2026-05-09 13:14:29,462 - INFO - Progress Delia platura: Test=12, Train=120, Val=11
+2026-05-09 13:14:50,039 - INFO - === Round 13/100 ===
+2026-05-09 13:15:13,816 - INFO - Progress Helicoverpa armigera: Test=13, Train=130, Val=12
+2026-05-09 13:15:23,222 - INFO - Progress Cydia pomonella: Test=13, Train=130, Val=12
+2026-05-09 13:15:38,001 - INFO - Progress Tetranychus_urticae: Test=13, Train=130, Val=12
+2026-05-09 13:15:51,807 - INFO - Progress Aphis gossypii: Test=13, Train=130, Val=12
+2026-05-09 13:16:05,980 - INFO - Progress Agrotis segetum: Test=13, Train=130, Val=12
+2026-05-09 13:16:09,552 - INFO - Progress Halyomorpha halys: Test=13, Train=130, Val=12
+2026-05-09 13:16:24,983 - INFO - Progress Calliptamus italicus: Test=13, Train=130, Val=12
+2026-05-09 13:16:39,193 - INFO - Progress Eriosoma lanigerum: Test=13, Train=130, Val=12
+2026-05-09 13:16:54,476 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=13, Train=130, Val=12
+2026-05-09 13:17:22,605 - INFO - Progress Thrips tabaci (Lindeman): Test=13, Train=130, Val=12
+2026-05-09 13:17:30,912 - INFO - Progress Zabrus tenebrioides: Test=13, Train=130, Val=12
+2026-05-09 13:17:43,689 - INFO - Progress Hyalopterus pruni: Test=13, Train=130, Val=12
+2026-05-09 13:17:50,496 - INFO - Progress Locusta migratoria L: Test=13, Train=130, Val=12
+2026-05-09 13:18:05,794 - INFO - Progress Spodoptera exigua: Test=13, Train=130, Val=12
+2026-05-09 13:18:27,491 - INFO - Progress Delia platura: Test=13, Train=130, Val=12
+2026-05-09 13:18:52,855 - INFO - === Round 14/100 ===
+2026-05-09 13:19:14,813 - INFO - Progress Helicoverpa armigera: Test=14, Train=140, Val=13
+2026-05-09 13:19:26,376 - INFO - Progress Cydia pomonella: Test=14, Train=140, Val=13
+2026-05-09 13:19:39,873 - INFO - Progress Tetranychus_urticae: Test=14, Train=140, Val=13
+2026-05-09 13:19:53,550 - INFO - Progress Aphis gossypii: Test=14, Train=140, Val=13
+2026-05-09 13:20:08,918 - INFO - Progress Agrotis segetum: Test=14, Train=140, Val=13
+2026-05-09 13:20:11,965 - INFO - Progress Halyomorpha halys: Test=14, Train=140, Val=13
+2026-05-09 13:20:27,257 - INFO - Progress Calliptamus italicus: Test=14, Train=140, Val=13
+2026-05-09 13:20:42,352 - INFO - Progress Eriosoma lanigerum: Test=14, Train=140, Val=13
+2026-05-09 13:20:56,082 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=14, Train=140, Val=13
+2026-05-09 13:21:23,865 - INFO - Progress Thrips tabaci (Lindeman): Test=14, Train=140, Val=13
+2026-05-09 13:21:30,582 - INFO - Progress Zabrus tenebrioides: Test=14, Train=140, Val=13
+2026-05-09 13:21:38,772 - INFO - Progress Hyalopterus pruni: Test=14, Train=140, Val=13
+2026-05-09 13:21:45,899 - INFO - Progress Locusta migratoria L: Test=14, Train=140, Val=13
+2026-05-09 13:22:01,098 - INFO - Progress Spodoptera exigua: Test=14, Train=140, Val=13
+2026-05-09 13:22:20,368 - INFO - Progress Delia platura: Test=14, Train=140, Val=13
+2026-05-09 13:22:38,360 - INFO - === Round 15/100 ===
+2026-05-09 13:23:02,359 - INFO - Progress Helicoverpa armigera: Test=15, Train=150, Val=14
+2026-05-09 13:23:14,790 - INFO - Progress Cydia pomonella: Test=15, Train=150, Val=14
+2026-05-09 13:23:28,561 - INFO - Progress Tetranychus_urticae: Test=15, Train=150, Val=14
+2026-05-09 13:23:41,958 - INFO - Progress Aphis gossypii: Test=15, Train=150, Val=14
+2026-05-09 13:23:58,405 - INFO - Progress Agrotis segetum: Test=15, Train=150, Val=14
+2026-05-09 13:24:01,140 - INFO - Progress Halyomorpha halys: Test=15, Train=150, Val=14
+2026-05-09 13:24:15,783 - INFO - Progress Calliptamus italicus: Test=15, Train=150, Val=14
+2026-05-09 13:24:32,006 - INFO - Progress Eriosoma lanigerum: Test=15, Train=150, Val=14
+2026-05-09 13:24:42,695 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=15, Train=150, Val=14
+2026-05-09 13:25:25,942 - INFO - Progress Thrips tabaci (Lindeman): Test=15, Train=150, Val=14
+2026-05-09 13:25:39,342 - INFO - Progress Zabrus tenebrioides: Test=15, Train=150, Val=14
+2026-05-09 13:25:51,654 - INFO - Progress Hyalopterus pruni: Test=15, Train=150, Val=14
+2026-05-09 13:25:59,418 - INFO - Progress Locusta migratoria L: Test=15, Train=150, Val=14
+2026-05-09 13:26:14,891 - INFO - Progress Spodoptera exigua: Test=15, Train=150, Val=14
+2026-05-09 13:26:39,691 - INFO - Progress Delia platura: Test=15, Train=150, Val=14
+2026-05-09 13:26:58,606 - INFO - === Round 16/100 ===
+2026-05-09 13:27:21,381 - INFO - Progress Helicoverpa armigera: Test=16, Train=160, Val=15
+2026-05-09 13:27:26,619 - INFO - Progress Cydia pomonella: Test=16, Train=160, Val=15
+2026-05-09 13:27:36,146 - INFO - Progress Tetranychus_urticae: Test=16, Train=160, Val=15
+2026-05-09 13:27:43,045 - INFO - Progress Aphis gossypii: Test=16, Train=160, Val=15
+2026-05-09 13:28:00,342 - INFO - Progress Agrotis segetum: Test=16, Train=160, Val=15
+2026-05-09 13:28:04,268 - INFO - Progress Halyomorpha halys: Test=16, Train=160, Val=15
+2026-05-09 13:28:18,200 - INFO - Progress Calliptamus italicus: Test=16, Train=160, Val=15
+2026-05-09 13:28:26,698 - INFO - Progress Eriosoma lanigerum: Test=16, Train=160, Val=15
+2026-05-09 13:28:32,985 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=16, Train=160, Val=15
+2026-05-09 13:29:00,144 - INFO - Progress Thrips tabaci (Lindeman): Test=16, Train=160, Val=15
+2026-05-09 13:29:15,450 - INFO - Progress Zabrus tenebrioides: Test=16, Train=160, Val=15
+2026-05-09 13:29:25,164 - INFO - Progress Hyalopterus pruni: Test=16, Train=160, Val=15
+2026-05-09 13:29:44,409 - INFO - Progress Locusta migratoria L: Test=16, Train=160, Val=15
+2026-05-09 13:30:00,204 - INFO - Progress Spodoptera exigua: Test=16, Train=160, Val=15
+2026-05-09 13:30:18,058 - INFO - Progress Delia platura: Test=16, Train=160, Val=15
+2026-05-09 13:30:33,820 - INFO - === Round 17/100 ===
+2026-05-09 13:30:51,889 - INFO - Progress Helicoverpa armigera: Test=17, Train=170, Val=16
+2026-05-09 13:30:57,109 - INFO - Progress Cydia pomonella: Test=17, Train=170, Val=16
+2026-05-09 13:31:09,644 - INFO - Progress Tetranychus_urticae: Test=17, Train=170, Val=16
+2026-05-09 13:31:19,261 - INFO - Progress Aphis gossypii: Test=17, Train=170, Val=16
+2026-05-09 13:31:34,104 - INFO - Progress Agrotis segetum: Test=17, Train=170, Val=16
+2026-05-09 13:31:37,320 - INFO - Progress Halyomorpha halys: Test=17, Train=170, Val=16
+2026-05-09 13:31:51,501 - INFO - Progress Calliptamus italicus: Test=17, Train=170, Val=16
+2026-05-09 13:32:05,636 - INFO - Progress Eriosoma lanigerum: Test=17, Train=170, Val=16
+2026-05-09 13:32:12,200 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=17, Train=170, Val=16
+2026-05-09 13:32:42,816 - INFO - Progress Thrips tabaci (Lindeman): Test=17, Train=170, Val=16
+2026-05-09 13:32:55,525 - INFO - Progress Zabrus tenebrioides: Test=17, Train=170, Val=16
+2026-05-09 13:33:01,584 - INFO - Progress Hyalopterus pruni: Test=17, Train=170, Val=16
+2026-05-09 13:33:16,192 - INFO - Progress Locusta migratoria L: Test=17, Train=170, Val=16
+2026-05-09 13:33:31,645 - INFO - Progress Spodoptera exigua: Test=17, Train=170, Val=16
+2026-05-09 13:33:57,483 - INFO - Progress Delia platura: Test=17, Train=170, Val=16
+2026-05-09 13:34:14,630 - INFO - === Round 18/100 ===
+2026-05-09 13:34:36,696 - INFO - Progress Helicoverpa armigera: Test=18, Train=180, Val=17
+2026-05-09 13:34:51,967 - INFO - Progress Cydia pomonella: Test=18, Train=180, Val=17
+2026-05-09 13:35:04,711 - INFO - Progress Tetranychus_urticae: Test=18, Train=180, Val=17
+2026-05-09 13:35:16,454 - INFO - Progress Aphis gossypii: Test=18, Train=180, Val=17
+2026-05-09 13:35:31,323 - INFO - Progress Agrotis segetum: Test=18, Train=180, Val=17
+2026-05-09 13:35:34,097 - INFO - Progress Halyomorpha halys: Test=18, Train=180, Val=17
+2026-05-09 13:35:37,204 - INFO - Progress Calliptamus italicus: Test=18, Train=180, Val=17
+2026-05-09 13:35:52,502 - INFO - Progress Eriosoma lanigerum: Test=18, Train=180, Val=17
+2026-05-09 13:36:02,679 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=18, Train=180, Val=17
+2026-05-09 13:36:35,906 - INFO - Progress Thrips tabaci (Lindeman): Test=18, Train=180, Val=17
+2026-05-09 13:36:49,205 - INFO - Progress Zabrus tenebrioides: Test=18, Train=180, Val=17
+2026-05-09 13:36:55,662 - INFO - Progress Hyalopterus pruni: Test=18, Train=180, Val=17
+2026-05-09 13:37:10,899 - INFO - Progress Locusta migratoria L: Test=18, Train=180, Val=17
+2026-05-09 13:37:27,417 - INFO - Progress Spodoptera exigua: Test=18, Train=180, Val=17
+2026-05-09 13:37:50,764 - INFO - Progress Delia platura: Test=18, Train=180, Val=17
+2026-05-09 13:38:09,460 - INFO - === Round 19/100 ===
+2026-05-09 13:38:29,066 - INFO - Progress Helicoverpa armigera: Test=19, Train=190, Val=18
+2026-05-09 13:38:43,081 - INFO - Progress Cydia pomonella: Test=19, Train=190, Val=18
+2026-05-09 13:38:58,485 - INFO - Progress Tetranychus_urticae: Test=19, Train=190, Val=18
+2026-05-09 13:39:12,107 - INFO - Progress Aphis gossypii: Test=19, Train=190, Val=18
+2026-05-09 13:39:27,426 - INFO - Progress Agrotis segetum: Test=19, Train=190, Val=18
+2026-05-09 13:39:30,656 - INFO - Progress Halyomorpha halys: Test=19, Train=190, Val=18
+2026-05-09 13:39:33,270 - INFO - Progress Calliptamus italicus: Test=19, Train=190, Val=18
+2026-05-09 13:39:46,977 - INFO - Progress Eriosoma lanigerum: Test=19, Train=190, Val=18
+2026-05-09 13:39:54,776 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=19, Train=190, Val=18
+2026-05-09 13:40:27,891 - INFO - Progress Thrips tabaci (Lindeman): Test=19, Train=190, Val=18
+2026-05-09 13:40:40,376 - INFO - Progress Zabrus tenebrioides: Test=19, Train=190, Val=18
+2026-05-09 13:40:46,808 - INFO - Progress Hyalopterus pruni: Test=19, Train=190, Val=18
+2026-05-09 13:40:55,622 - INFO - Progress Locusta migratoria L: Test=19, Train=190, Val=18
+2026-05-09 13:41:10,611 - INFO - Progress Spodoptera exigua: Test=19, Train=190, Val=18
+2026-05-09 13:41:33,666 - INFO - Progress Delia platura: Test=19, Train=190, Val=18
+2026-05-09 13:41:48,041 - WARNING - Failed URL https://nahima.ethz.ch/api/v1/eas/download/127966/1698d6770342d2940e2c69720d981879ad78175cbc0faed18f425b2d9bf6eeae/original.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 13:41:58,055 - WARNING - Failed URL https://nahima.ethz.ch/api/v1/eas/download/741659/365c0303af2cfcb5de237bb8687b41eb13887eb32848593f7dbde7725d752480/original.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 13:42:12,137 - INFO - === Round 20/100 ===
+2026-05-09 13:42:32,638 - INFO - Progress Helicoverpa armigera: Test=20, Train=200, Val=19
+2026-05-09 13:42:46,456 - INFO - Progress Cydia pomonella: Test=20, Train=200, Val=19
+2026-05-09 13:43:03,635 - INFO - Progress Tetranychus_urticae: Test=20, Train=200, Val=19
+2026-05-09 13:43:18,164 - INFO - Progress Aphis gossypii: Test=20, Train=200, Val=19
+2026-05-09 13:43:21,092 - INFO - Progress Agrotis segetum: Test=20, Train=200, Val=19
+2026-05-09 13:43:23,287 - INFO - Progress Halyomorpha halys: Test=20, Train=200, Val=19
+2026-05-09 13:43:29,309 - INFO - Progress Calliptamus italicus: Test=20, Train=200, Val=19
+2026-05-09 13:43:44,818 - INFO - Progress Eriosoma lanigerum: Test=20, Train=200, Val=19
+2026-05-09 13:43:58,488 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=20, Train=200, Val=19
+2026-05-09 13:44:23,080 - INFO - Progress Thrips tabaci (Lindeman): Test=20, Train=200, Val=19
+2026-05-09 13:44:38,241 - INFO - Progress Zabrus tenebrioides: Test=20, Train=200, Val=19
+2026-05-09 13:44:51,464 - INFO - Progress Hyalopterus pruni: Test=20, Train=200, Val=19
+2026-05-09 13:45:07,084 - INFO - Progress Locusta migratoria L: Test=20, Train=200, Val=19
+2026-05-09 13:45:07,428 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/639729476/original.jpg: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>. Trying next...
+2026-05-09 13:45:08,736 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/639721863/original.jpg: IncompleteRead(69148 bytes read, 1534218 more expected). Trying next...
+2026-05-09 13:45:25,353 - INFO - Progress Spodoptera exigua: Test=20, Train=200, Val=19
+2026-05-09 13:45:44,260 - INFO - Progress Delia platura: Test=20, Train=200, Val=19
+2026-05-09 13:46:03,058 - INFO - === Round 21/100 ===
+2026-05-09 13:46:24,190 - INFO - Progress Helicoverpa armigera: Test=21, Train=210, Val=20
+2026-05-09 13:46:44,043 - INFO - Progress Cydia pomonella: Test=21, Train=210, Val=20
+2026-05-09 13:46:58,344 - INFO - Progress Tetranychus_urticae: Test=21, Train=210, Val=20
+2026-05-09 13:47:15,369 - INFO - Progress Aphis gossypii: Test=21, Train=210, Val=20
+2026-05-09 13:47:18,116 - INFO - Progress Agrotis segetum: Test=21, Train=210, Val=20
+2026-05-09 13:47:21,260 - INFO - Progress Halyomorpha halys: Test=21, Train=210, Val=20
+2026-05-09 13:47:24,351 - INFO - Progress Calliptamus italicus: Test=21, Train=210, Val=20
+2026-05-09 13:47:38,715 - INFO - Progress Eriosoma lanigerum: Test=21, Train=210, Val=20
+2026-05-09 13:47:51,173 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=21, Train=210, Val=20
+2026-05-09 13:48:24,549 - INFO - Progress Thrips tabaci (Lindeman): Test=21, Train=210, Val=20
+2026-05-09 13:48:39,419 - INFO - Progress Zabrus tenebrioides: Test=21, Train=210, Val=20
+2026-05-09 13:48:56,927 - INFO - Progress Hyalopterus pruni: Test=21, Train=210, Val=20
+2026-05-09 13:49:12,070 - INFO - Progress Locusta migratoria L: Test=21, Train=210, Val=20
+2026-05-09 13:49:29,852 - INFO - Progress Spodoptera exigua: Test=21, Train=210, Val=20
+2026-05-09 13:49:51,190 - INFO - Progress Delia platura: Test=21, Train=210, Val=20
+2026-05-09 13:50:09,229 - INFO - === Round 22/100 ===
+2026-05-09 13:50:33,911 - INFO - Progress Helicoverpa armigera: Test=22, Train=220, Val=21
+2026-05-09 13:50:48,201 - INFO - Progress Cydia pomonella: Test=22, Train=220, Val=21
+2026-05-09 13:51:03,384 - INFO - Progress Tetranychus_urticae: Test=22, Train=220, Val=21
+2026-05-09 13:51:18,112 - INFO - Progress Aphis gossypii: Test=22, Train=220, Val=21
+2026-05-09 13:51:21,325 - INFO - Progress Agrotis segetum: Test=22, Train=220, Val=21
+2026-05-09 13:51:24,887 - INFO - Progress Halyomorpha halys: Test=22, Train=220, Val=21
+2026-05-09 13:51:32,078 - INFO - Progress Calliptamus italicus: Test=22, Train=220, Val=21
+2026-05-09 13:51:49,769 - INFO - Progress Eriosoma lanigerum: Test=22, Train=220, Val=21
+2026-05-09 13:52:03,675 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=22, Train=220, Val=21
+2026-05-09 13:52:36,267 - INFO - Progress Thrips tabaci (Lindeman): Test=22, Train=220, Val=21
+2026-05-09 13:52:51,575 - INFO - Progress Zabrus tenebrioides: Test=22, Train=220, Val=21
+2026-05-09 13:53:08,825 - INFO - Progress Hyalopterus pruni: Test=22, Train=220, Val=21
+2026-05-09 13:53:24,303 - INFO - Progress Locusta migratoria L: Test=22, Train=220, Val=21
+2026-05-09 13:53:40,249 - INFO - Progress Spodoptera exigua: Test=22, Train=220, Val=21
+2026-05-09 13:54:01,241 - INFO - Progress Delia platura: Test=22, Train=220, Val=21
+2026-05-09 13:54:22,342 - INFO - === Round 23/100 ===
+2026-05-09 13:54:46,080 - INFO - Progress Helicoverpa armigera: Test=23, Train=230, Val=22
+2026-05-09 13:55:01,378 - INFO - Progress Cydia pomonella: Test=23, Train=230, Val=22
+2026-05-09 13:55:16,538 - INFO - Progress Tetranychus_urticae: Test=23, Train=230, Val=22
+2026-05-09 13:55:31,683 - INFO - Progress Aphis gossypii: Test=23, Train=230, Val=22
+2026-05-09 13:55:35,496 - INFO - Progress Agrotis segetum: Test=23, Train=230, Val=22
+2026-05-09 13:55:38,658 - INFO - Progress Halyomorpha halys: Test=23, Train=230, Val=22
+2026-05-09 13:55:54,679 - INFO - Progress Calliptamus italicus: Test=23, Train=230, Val=22
+2026-05-09 13:56:10,886 - INFO - Progress Eriosoma lanigerum: Test=23, Train=230, Val=22
+2026-05-09 13:56:17,494 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=23, Train=230, Val=22
+2026-05-09 13:56:42,400 - INFO - Progress Thrips tabaci (Lindeman): Test=23, Train=230, Val=22
+2026-05-09 13:57:02,977 - INFO - Progress Zabrus tenebrioides: Test=23, Train=230, Val=22
+2026-05-09 13:57:20,918 - INFO - Progress Hyalopterus pruni: Test=23, Train=230, Val=22
+2026-05-09 13:57:37,420 - INFO - Progress Locusta migratoria L: Test=23, Train=230, Val=22
+2026-05-09 13:57:52,717 - INFO - Progress Spodoptera exigua: Test=23, Train=230, Val=22
+2026-05-09 13:58:15,177 - INFO - Progress Delia platura: Test=23, Train=230, Val=22
+2026-05-09 13:58:35,853 - INFO - === Round 24/100 ===
+2026-05-09 13:58:58,101 - INFO - Progress Helicoverpa armigera: Test=24, Train=240, Val=23
+2026-05-09 13:59:00,459 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/607770192/original.jpg: IncompleteRead(138780 bytes read, 1177918 more expected). Trying next...
+2026-05-09 13:59:11,924 - INFO - Progress Cydia pomonella: Test=24, Train=240, Val=23
+2026-05-09 13:59:25,875 - INFO - Progress Tetranychus_urticae: Test=24, Train=240, Val=23
+2026-05-09 13:59:32,873 - INFO - Progress Aphis gossypii: Test=24, Train=240, Val=23
+2026-05-09 13:59:37,080 - INFO - Progress Agrotis segetum: Test=24, Train=240, Val=23
+2026-05-09 13:59:40,721 - INFO - Progress Halyomorpha halys: Test=24, Train=240, Val=23
+2026-05-09 13:59:54,623 - INFO - Progress Calliptamus italicus: Test=24, Train=240, Val=23
+2026-05-09 14:00:11,097 - INFO - Progress Eriosoma lanigerum: Test=24, Train=240, Val=23
+2026-05-09 14:00:18,109 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=24, Train=240, Val=23
+2026-05-09 14:00:46,181 - INFO - Progress Thrips tabaci (Lindeman): Test=24, Train=240, Val=23
+2026-05-09 14:01:03,286 - INFO - Progress Zabrus tenebrioides: Test=24, Train=240, Val=23
+2026-05-09 14:01:20,458 - INFO - Progress Hyalopterus pruni: Test=24, Train=240, Val=23
+2026-05-09 14:01:36,797 - INFO - Progress Locusta migratoria L: Test=24, Train=240, Val=23
+2026-05-09 14:01:52,708 - INFO - Progress Spodoptera exigua: Test=24, Train=240, Val=23
+2026-05-09 14:02:16,343 - INFO - Progress Delia platura: Test=24, Train=240, Val=23
+2026-05-09 14:02:38,263 - INFO - === Round 25/100 ===
+2026-05-09 14:02:49,411 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/551821358/original.jpg: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>. Trying next...
+2026-05-09 14:03:00,397 - INFO - Progress Helicoverpa armigera: Test=25, Train=250, Val=24
+2026-05-09 14:03:13,791 - INFO - Progress Cydia pomonella: Test=25, Train=250, Val=24
+2026-05-09 14:03:26,306 - INFO - Progress Tetranychus_urticae: Test=25, Train=250, Val=24
+2026-05-09 14:03:32,391 - INFO - Progress Aphis gossypii: Test=25, Train=250, Val=24
+2026-05-09 14:03:35,758 - INFO - Progress Agrotis segetum: Test=25, Train=250, Val=24
+2026-05-09 14:03:38,325 - INFO - Progress Halyomorpha halys: Test=25, Train=250, Val=24
+2026-05-09 14:03:48,406 - INFO - Progress Calliptamus italicus: Test=25, Train=250, Val=24
+2026-05-09 14:04:03,175 - INFO - Progress Eriosoma lanigerum: Test=25, Train=250, Val=24
+2026-05-09 14:04:13,609 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=25, Train=250, Val=24
+2026-05-09 14:04:49,437 - INFO - Progress Thrips tabaci (Lindeman): Test=25, Train=250, Val=24
+2026-05-09 14:05:02,589 - INFO - Progress Zabrus tenebrioides: Test=25, Train=250, Val=24
+2026-05-09 14:05:22,102 - INFO - Progress Hyalopterus pruni: Test=25, Train=250, Val=24
+2026-05-09 14:05:41,995 - INFO - Progress Locusta migratoria L: Test=25, Train=250, Val=24
+2026-05-09 14:05:56,699 - INFO - Progress Spodoptera exigua: Test=25, Train=250, Val=24
+2026-05-09 14:06:20,901 - INFO - Progress Delia platura: Test=25, Train=250, Val=24
+2026-05-09 14:06:40,108 - INFO - === Round 26/100 ===
+2026-05-09 14:07:00,058 - INFO - Progress Helicoverpa armigera: Test=26, Train=260, Val=25
+2026-05-09 14:07:14,470 - INFO - Progress Cydia pomonella: Test=26, Train=260, Val=25
+2026-05-09 14:07:29,496 - INFO - Progress Tetranychus_urticae: Test=26, Train=260, Val=25
+2026-05-09 14:07:37,399 - INFO - Progress Aphis gossypii: Test=26, Train=260, Val=25
+2026-05-09 14:07:41,594 - INFO - Progress Agrotis segetum: Test=26, Train=260, Val=25
+2026-05-09 14:07:44,442 - INFO - Progress Halyomorpha halys: Test=26, Train=260, Val=25
+2026-05-09 14:07:51,120 - INFO - Progress Calliptamus italicus: Test=26, Train=260, Val=25
+2026-05-09 14:08:11,235 - INFO - Progress Eriosoma lanigerum: Test=26, Train=260, Val=25
+2026-05-09 14:08:23,320 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=26, Train=260, Val=25
+2026-05-09 14:08:50,424 - INFO - Progress Thrips tabaci (Lindeman): Test=26, Train=260, Val=25
+2026-05-09 14:09:00,275 - INFO - Progress Zabrus tenebrioides: Test=26, Train=260, Val=25
+2026-05-09 14:09:20,675 - INFO - Progress Hyalopterus pruni: Test=26, Train=260, Val=25
+2026-05-09 14:09:35,128 - INFO - Progress Locusta migratoria L: Test=26, Train=260, Val=25
+2026-05-09 14:09:51,371 - INFO - Progress Spodoptera exigua: Test=26, Train=260, Val=25
+2026-05-09 14:10:17,370 - INFO - Progress Delia platura: Test=26, Train=260, Val=25
+2026-05-09 14:10:39,126 - INFO - === Round 27/100 ===
+2026-05-09 14:11:03,137 - INFO - Progress Helicoverpa armigera: Test=27, Train=270, Val=26
+2026-05-09 14:11:16,995 - INFO - Progress Cydia pomonella: Test=27, Train=270, Val=26
+2026-05-09 14:11:36,260 - INFO - Progress Tetranychus_urticae: Test=27, Train=270, Val=26
+2026-05-09 14:11:43,518 - INFO - Progress Aphis gossypii: Test=27, Train=270, Val=26
+2026-05-09 14:11:49,461 - INFO - Progress Agrotis segetum: Test=27, Train=270, Val=26
+2026-05-09 14:11:52,986 - INFO - Progress Halyomorpha halys: Test=27, Train=270, Val=26
+2026-05-09 14:11:59,759 - INFO - Progress Calliptamus italicus: Test=27, Train=270, Val=26
+2026-05-09 14:12:14,058 - INFO - Progress Eriosoma lanigerum: Test=27, Train=270, Val=26
+2026-05-09 14:12:27,085 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=27, Train=270, Val=26
+2026-05-09 14:12:50,998 - INFO - Progress Thrips tabaci (Lindeman): Test=27, Train=270, Val=26
+2026-05-09 14:13:07,291 - INFO - Progress Zabrus tenebrioides: Test=27, Train=270, Val=26
+2026-05-09 14:13:42,995 - INFO - Progress Hyalopterus pruni: Test=27, Train=270, Val=26
+2026-05-09 14:14:00,031 - INFO - Progress Locusta migratoria L: Test=27, Train=270, Val=26
+2026-05-09 14:14:16,217 - INFO - Progress Spodoptera exigua: Test=27, Train=270, Val=26
+2026-05-09 14:14:39,258 - INFO - Progress Delia platura: Test=27, Train=270, Val=26
+2026-05-09 14:15:01,504 - INFO - === Round 28/100 ===
+2026-05-09 14:15:26,946 - INFO - Progress Helicoverpa armigera: Test=28, Train=280, Val=27
+2026-05-09 14:15:41,630 - INFO - Progress Cydia pomonella: Test=28, Train=280, Val=27
+2026-05-09 14:16:03,109 - INFO - Progress Tetranychus_urticae: Test=28, Train=280, Val=27
+2026-05-09 14:16:08,978 - INFO - Progress Aphis gossypii: Test=28, Train=280, Val=27
+2026-05-09 14:16:11,921 - INFO - Progress Agrotis segetum: Test=28, Train=280, Val=27
+2026-05-09 14:16:15,281 - INFO - Progress Halyomorpha halys: Test=28, Train=280, Val=27
+2026-05-09 14:16:34,195 - INFO - Progress Calliptamus italicus: Test=28, Train=280, Val=27
+2026-05-09 14:16:50,789 - INFO - Progress Eriosoma lanigerum: Test=28, Train=280, Val=27
+2026-05-09 14:16:59,096 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=28, Train=280, Val=27
+2026-05-09 14:17:26,383 - INFO - Progress Thrips tabaci (Lindeman): Test=28, Train=280, Val=27
+2026-05-09 14:17:35,071 - INFO - Progress Zabrus tenebrioides: Test=28, Train=280, Val=27
+2026-05-09 14:18:18,940 - INFO - Progress Hyalopterus pruni: Test=28, Train=280, Val=27
+2026-05-09 14:18:33,633 - INFO - Progress Locusta migratoria L: Test=28, Train=280, Val=27
+2026-05-09 14:18:45,170 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/625212682/original.jpg: Remote end closed connection without response. Trying next...
+2026-05-09 14:19:00,384 - INFO - Progress Spodoptera exigua: Test=28, Train=280, Val=27
+2026-05-09 14:19:18,920 - INFO - Progress Delia platura: Test=28, Train=280, Val=27
+2026-05-09 14:19:40,501 - INFO - === Round 29/100 ===
+2026-05-09 14:20:03,277 - INFO - Progress Helicoverpa armigera: Test=29, Train=290, Val=28
+2026-05-09 14:20:17,114 - INFO - Progress Cydia pomonella: Test=29, Train=290, Val=28
+2026-05-09 14:20:34,194 - INFO - Progress Tetranychus_urticae: Test=29, Train=290, Val=28
+2026-05-09 14:20:40,453 - INFO - Progress Aphis gossypii: Test=29, Train=290, Val=28
+2026-05-09 14:20:43,359 - INFO - Progress Agrotis segetum: Test=29, Train=290, Val=28
+2026-05-09 14:20:46,203 - INFO - Progress Halyomorpha halys: Test=29, Train=290, Val=28
+2026-05-09 14:20:52,861 - INFO - Progress Calliptamus italicus: Test=29, Train=290, Val=28
+2026-05-09 14:21:09,394 - INFO - Progress Eriosoma lanigerum: Test=29, Train=290, Val=28
+2026-05-09 14:21:17,678 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=29, Train=290, Val=28
+2026-05-09 14:21:45,951 - INFO - Progress Thrips tabaci (Lindeman): Test=29, Train=290, Val=28
+2026-05-09 14:21:56,506 - INFO - Progress Zabrus tenebrioides: Test=29, Train=290, Val=28
+2026-05-09 14:22:07,678 - INFO - Progress Hyalopterus pruni: Test=29, Train=290, Val=28
+2026-05-09 14:22:21,550 - INFO - Progress Locusta migratoria L: Test=29, Train=290, Val=28
+2026-05-09 14:22:43,383 - INFO - Progress Spodoptera exigua: Test=29, Train=290, Val=28
+2026-05-09 14:23:02,983 - INFO - Progress Delia platura: Test=29, Train=290, Val=28
+2026-05-09 14:23:24,116 - INFO - === Round 30/100 ===
+2026-05-09 14:23:49,295 - INFO - Progress Helicoverpa armigera: Test=30, Train=300, Val=29
+2026-05-09 14:24:04,205 - INFO - Progress Cydia pomonella: Test=30, Train=300, Val=29
+2026-05-09 14:24:22,645 - INFO - Progress Tetranychus_urticae: Test=30, Train=300, Val=29
+2026-05-09 14:24:28,953 - INFO - Progress Aphis gossypii: Test=30, Train=300, Val=29
+2026-05-09 14:24:32,220 - INFO - Progress Agrotis segetum: Test=30, Train=300, Val=29
+2026-05-09 14:24:35,073 - INFO - Progress Halyomorpha halys: Test=30, Train=300, Val=29
+2026-05-09 14:24:38,243 - INFO - Progress Calliptamus italicus: Test=30, Train=300, Val=29
+2026-05-09 14:24:55,226 - INFO - Progress Eriosoma lanigerum: Test=30, Train=300, Val=29
+2026-05-09 14:25:05,043 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=30, Train=300, Val=29
+2026-05-09 14:25:35,535 - INFO - Progress Thrips tabaci (Lindeman): Test=30, Train=300, Val=29
+2026-05-09 14:25:50,627 - INFO - Progress Zabrus tenebrioides: Test=30, Train=300, Val=29
+2026-05-09 14:27:11,655 - INFO - Progress Hyalopterus pruni: Test=30, Train=300, Val=29
+2026-05-09 14:27:27,086 - INFO - Progress Locusta migratoria L: Test=30, Train=300, Val=29
+2026-05-09 14:27:42,970 - WARNING - Failed URL https://id.digitarium.fi/api/F.684037/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:27:52,988 - WARNING - Failed URL https://id.digitarium.fi/api/F.684027/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:28:03,005 - WARNING - Failed URL https://id.digitarium.fi/api/F.684026/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:28:13,025 - WARNING - Failed URL https://id.digitarium.fi/api/F.684030/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:28:23,043 - WARNING - Failed URL https://id.digitarium.fi/api/F.683140/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:28:33,061 - WARNING - Failed URL https://id.digitarium.fi/api/F.684028/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:28:43,078 - WARNING - Failed URL https://id.digitarium.fi/api/F.684032/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:28:53,087 - WARNING - Failed URL https://id.digitarium.fi/api/F.684025/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:29:03,111 - WARNING - Failed URL https://id.digitarium.fi/api/F.683141/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:29:13,131 - WARNING - Failed URL https://id.digitarium.fi/api/F.684029/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:29:23,147 - WARNING - Failed URL https://id.digitarium.fi/api/F.684036/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:29:33,177 - WARNING - Failed URL https://id.digitarium.fi/api/F.684022/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:29:43,191 - WARNING - Failed URL https://id.digitarium.fi/api/F.684024/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:29:53,202 - WARNING - Failed URL https://id.digitarium.fi/api/F.684023/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:30:03,221 - WARNING - Failed URL https://id.digitarium.fi/api/F.684033/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:30:13,244 - WARNING - Failed URL https://id.digitarium.fi/api/F.684031/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:30:23,268 - WARNING - Failed URL https://id.digitarium.fi/api/F.684035/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:30:33,287 - WARNING - Failed URL https://id.digitarium.fi/api/F.684034/Preview001.jpg: <urlopen error timed out>. Trying next...
+2026-05-09 14:30:46,450 - INFO - Progress Spodoptera exigua: Test=30, Train=300, Val=29
+2026-05-09 14:31:05,996 - INFO - Progress Delia platura: Test=30, Train=300, Val=29
+2026-05-09 14:31:31,905 - INFO - === Round 31/100 ===
+2026-05-09 14:32:00,071 - INFO - Progress Helicoverpa armigera: Test=31, Train=310, Val=30
+2026-05-09 14:32:14,598 - INFO - Progress Cydia pomonella: Test=31, Train=310, Val=30
+2026-05-09 14:32:23,644 - INFO - Progress Tetranychus_urticae: Test=31, Train=310, Val=30
+2026-05-09 14:32:30,167 - INFO - Progress Aphis gossypii: Test=31, Train=310, Val=30
+2026-05-09 14:32:33,355 - INFO - Progress Agrotis segetum: Test=31, Train=310, Val=30
+2026-05-09 14:32:36,642 - INFO - Progress Halyomorpha halys: Test=31, Train=310, Val=30
+2026-05-09 14:32:51,450 - INFO - Progress Calliptamus italicus: Test=31, Train=310, Val=30
+2026-05-09 14:33:06,935 - INFO - Progress Eriosoma lanigerum: Test=31, Train=310, Val=30
+2026-05-09 14:33:16,879 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=31, Train=310, Val=30
+2026-05-09 14:33:43,173 - INFO - Progress Thrips tabaci (Lindeman): Test=31, Train=310, Val=30
+2026-05-09 14:33:56,861 - INFO - Progress Zabrus tenebrioides: Test=31, Train=310, Val=30
+2026-05-09 14:35:35,539 - INFO - Progress Hyalopterus pruni: Test=31, Train=310, Val=30
+2026-05-09 14:35:50,522 - INFO - Progress Locusta migratoria L: Test=31, Train=310, Val=30
+2026-05-09 14:36:06,872 - INFO - Progress Spodoptera exigua: Test=31, Train=310, Val=30
+2026-05-09 14:36:27,258 - INFO - Progress Delia platura: Test=31, Train=310, Val=30
+2026-05-09 14:36:56,531 - INFO - === Round 32/100 ===
+2026-05-09 14:37:24,442 - INFO - Progress Helicoverpa armigera: Test=32, Train=320, Val=31
+2026-05-09 14:37:39,283 - INFO - Progress Cydia pomonella: Test=32, Train=320, Val=31
+2026-05-09 14:37:45,939 - INFO - Progress Tetranychus_urticae: Test=32, Train=320, Val=31
+2026-05-09 14:37:51,933 - INFO - Progress Aphis gossypii: Test=32, Train=320, Val=31
+2026-05-09 14:37:55,505 - INFO - Progress Agrotis segetum: Test=32, Train=320, Val=31
+2026-05-09 14:37:59,971 - INFO - Progress Halyomorpha halys: Test=32, Train=320, Val=31
+2026-05-09 14:38:14,665 - INFO - Progress Calliptamus italicus: Test=32, Train=320, Val=31
+2026-05-09 14:38:30,007 - INFO - Progress Eriosoma lanigerum: Test=32, Train=320, Val=31
+2026-05-09 14:38:43,377 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=32, Train=320, Val=31
+2026-05-09 14:39:09,554 - INFO - Progress Thrips tabaci (Lindeman): Test=32, Train=320, Val=31
+2026-05-09 14:39:25,690 - INFO - Progress Zabrus tenebrioides: Test=32, Train=320, Val=31
+2026-05-09 14:41:06,633 - INFO - Progress Hyalopterus pruni: Test=32, Train=320, Val=31
+2026-05-09 14:41:25,483 - INFO - Progress Locusta migratoria L: Test=32, Train=320, Val=31
+2026-05-09 14:41:41,937 - INFO - Progress Spodoptera exigua: Test=32, Train=320, Val=31
+2026-05-09 14:42:03,359 - INFO - Progress Delia platura: Test=32, Train=320, Val=31
+2026-05-09 14:42:33,887 - INFO - === Round 33/100 ===
+2026-05-09 14:43:04,710 - INFO - Progress Helicoverpa armigera: Test=33, Train=330, Val=32
+2026-05-09 14:43:13,383 - INFO - Progress Cydia pomonella: Test=33, Train=330, Val=32
+2026-05-09 14:43:22,468 - INFO - Progress Tetranychus_urticae: Test=33, Train=330, Val=32
+2026-05-09 14:43:29,177 - INFO - Progress Aphis gossypii: Test=33, Train=330, Val=32
+2026-05-09 14:43:33,350 - INFO - Progress Agrotis segetum: Test=33, Train=330, Val=32
+2026-05-09 14:43:36,934 - INFO - Progress Halyomorpha halys: Test=33, Train=330, Val=32
+2026-05-09 14:43:54,388 - INFO - Progress Calliptamus italicus: Test=33, Train=330, Val=32
+2026-05-09 14:44:10,411 - INFO - Progress Eriosoma lanigerum: Test=33, Train=330, Val=32
+2026-05-09 14:44:24,092 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=33, Train=330, Val=32
+2026-05-09 14:44:52,925 - INFO - Progress Thrips tabaci (Lindeman): Test=33, Train=330, Val=32
+2026-05-09 14:45:08,290 - INFO - Progress Zabrus tenebrioides: Test=33, Train=330, Val=32
+2026-05-09 14:46:50,863 - INFO - Progress Hyalopterus pruni: Test=33, Train=330, Val=32
+2026-05-09 14:47:06,343 - INFO - Progress Locusta migratoria L: Test=33, Train=330, Val=32
+2026-05-09 14:47:21,606 - INFO - Progress Spodoptera exigua: Test=33, Train=330, Val=32
+2026-05-09 14:47:44,463 - INFO - Progress Delia platura: Test=33, Train=330, Val=32
+2026-05-09 14:48:11,655 - INFO - === Round 34/100 ===
+2026-05-09 14:48:41,213 - INFO - Progress Helicoverpa armigera: Test=34, Train=340, Val=33
+2026-05-09 14:48:52,801 - INFO - Progress Cydia pomonella: Test=34, Train=340, Val=33
+2026-05-09 14:49:03,708 - INFO - Progress Tetranychus_urticae: Test=34, Train=340, Val=33
+2026-05-09 14:49:10,167 - INFO - Progress Aphis gossypii: Test=34, Train=340, Val=33
+2026-05-09 14:49:13,726 - INFO - Progress Agrotis segetum: Test=34, Train=340, Val=33
+2026-05-09 14:49:16,969 - INFO - Progress Halyomorpha halys: Test=34, Train=340, Val=33
+2026-05-09 14:49:32,111 - INFO - Progress Calliptamus italicus: Test=34, Train=340, Val=33
+2026-05-09 14:49:54,078 - INFO - Progress Eriosoma lanigerum: Test=34, Train=340, Val=33
+2026-05-09 14:50:04,662 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=34, Train=340, Val=33
+2026-05-09 14:50:31,399 - INFO - Progress Thrips tabaci (Lindeman): Test=34, Train=340, Val=33
+2026-05-09 14:50:45,675 - INFO - Progress Zabrus tenebrioides: Test=34, Train=340, Val=33
+2026-05-09 14:52:27,320 - INFO - Progress Hyalopterus pruni: Test=34, Train=340, Val=33
+2026-05-09 14:52:41,580 - INFO - Progress Locusta migratoria L: Test=34, Train=340, Val=33
+2026-05-09 14:53:07,187 - INFO - Progress Spodoptera exigua: Test=34, Train=340, Val=33
+2026-05-09 14:53:26,071 - INFO - Progress Delia platura: Test=34, Train=340, Val=33
+2026-05-09 14:53:50,632 - INFO - === Round 35/100 ===
+2026-05-09 14:54:20,586 - INFO - Progress Helicoverpa armigera: Test=35, Train=350, Val=34
+2026-05-09 14:54:33,705 - INFO - Progress Cydia pomonella: Test=35, Train=350, Val=34
+2026-05-09 14:54:41,874 - INFO - Progress Tetranychus_urticae: Test=35, Train=350, Val=34
+2026-05-09 14:54:47,948 - INFO - Progress Aphis gossypii: Test=35, Train=350, Val=34
+2026-05-09 14:54:51,701 - INFO - Progress Agrotis segetum: Test=35, Train=350, Val=34
+2026-05-09 14:54:56,258 - INFO - Progress Halyomorpha halys: Test=35, Train=350, Val=34
+2026-05-09 14:55:10,829 - INFO - Progress Calliptamus italicus: Test=35, Train=350, Val=34
+2026-05-09 14:55:24,500 - INFO - Progress Eriosoma lanigerum: Test=35, Train=350, Val=34
+2026-05-09 14:55:43,536 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=35, Train=350, Val=34
+2026-05-09 14:56:14,013 - INFO - Progress Thrips tabaci (Lindeman): Test=35, Train=350, Val=34
+2026-05-09 14:56:24,967 - INFO - Progress Zabrus tenebrioides: Test=35, Train=350, Val=34
+2026-05-09 14:58:04,785 - INFO - Progress Hyalopterus pruni: Test=35, Train=350, Val=34
+2026-05-09 14:58:20,780 - INFO - Progress Locusta migratoria L: Test=35, Train=350, Val=34
+2026-05-09 14:58:35,711 - INFO - Progress Spodoptera exigua: Test=35, Train=350, Val=34
+2026-05-09 14:58:54,656 - INFO - Progress Delia platura: Test=35, Train=350, Val=34
+2026-05-09 14:59:19,239 - INFO - === Round 36/100 ===
+2026-05-09 14:59:47,950 - INFO - Progress Helicoverpa armigera: Test=36, Train=360, Val=35
+2026-05-09 14:59:53,961 - INFO - Progress Cydia pomonella: Test=36, Train=360, Val=35
+2026-05-09 15:00:04,555 - INFO - Progress Tetranychus_urticae: Test=36, Train=360, Val=35
+2026-05-09 15:00:15,732 - INFO - Progress Aphis gossypii: Test=36, Train=360, Val=35
+2026-05-09 15:00:19,804 - INFO - Progress Agrotis segetum: Test=36, Train=360, Val=35
+2026-05-09 15:00:23,455 - INFO - Progress Halyomorpha halys: Test=36, Train=360, Val=35
+2026-05-09 15:00:38,659 - INFO - Progress Calliptamus italicus: Test=36, Train=360, Val=35
+2026-05-09 15:00:49,951 - INFO - Progress Eriosoma lanigerum: Test=36, Train=360, Val=35
+2026-05-09 15:01:04,189 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=36, Train=360, Val=35
+2026-05-09 15:01:34,183 - INFO - Progress Thrips tabaci (Lindeman): Test=36, Train=360, Val=35
+2026-05-09 15:01:40,794 - INFO - Progress Zabrus tenebrioides: Test=36, Train=360, Val=35
+2026-05-09 15:03:17,351 - INFO - Progress Hyalopterus pruni: Test=36, Train=360, Val=35
+2026-05-09 15:03:32,320 - INFO - Progress Locusta migratoria L: Test=36, Train=360, Val=35
+2026-05-09 15:03:48,561 - INFO - Progress Spodoptera exigua: Test=36, Train=360, Val=35
+2026-05-09 15:04:06,866 - INFO - Progress Delia platura: Test=36, Train=360, Val=35
+2026-05-09 15:04:34,615 - INFO - === Round 37/100 ===
+2026-05-09 15:05:05,421 - INFO - Progress Helicoverpa armigera: Test=37, Train=370, Val=36
+2026-05-09 15:05:17,454 - INFO - Progress Cydia pomonella: Test=37, Train=370, Val=36
+2026-05-09 15:05:27,603 - INFO - Progress Tetranychus_urticae: Test=37, Train=370, Val=36
+2026-05-09 15:05:59,980 - INFO - Progress Aphis gossypii: Test=37, Train=370, Val=36
+2026-05-09 15:06:04,321 - INFO - Progress Agrotis segetum: Test=37, Train=370, Val=36
+2026-05-09 15:06:07,494 - INFO - Progress Halyomorpha halys: Test=37, Train=370, Val=36
+2026-05-09 15:06:17,540 - INFO - Progress Calliptamus italicus: Test=37, Train=370, Val=36
+2026-05-09 15:06:31,075 - INFO - Progress Eriosoma lanigerum: Test=37, Train=370, Val=36
+2026-05-09 15:06:43,591 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=37, Train=370, Val=36
+2026-05-09 15:07:08,234 - INFO - Progress Thrips tabaci (Lindeman): Test=37, Train=370, Val=36
+2026-05-09 15:07:19,591 - INFO - Progress Zabrus tenebrioides: Test=37, Train=370, Val=36
+2026-05-09 15:08:51,727 - INFO - Progress Hyalopterus pruni: Test=37, Train=370, Val=36
+2026-05-09 15:09:08,715 - INFO - Progress Locusta migratoria L: Test=37, Train=370, Val=36
+2026-05-09 15:09:24,082 - INFO - Progress Spodoptera exigua: Test=37, Train=370, Val=36
+2026-05-09 15:09:42,719 - INFO - Progress Delia platura: Test=37, Train=370, Val=36
+2026-05-09 15:10:08,617 - INFO - === Round 38/100 ===
+2026-05-09 15:10:35,982 - INFO - Progress Helicoverpa armigera: Test=38, Train=380, Val=37
+2026-05-09 15:10:50,124 - INFO - Progress Cydia pomonella: Test=38, Train=380, Val=37
+2026-05-09 15:10:58,746 - INFO - Progress Tetranychus_urticae: Test=38, Train=380, Val=37
+2026-05-09 15:11:10,954 - INFO - Progress Aphis gossypii: Test=38, Train=380, Val=37
+2026-05-09 15:11:15,249 - INFO - Progress Agrotis segetum: Test=38, Train=380, Val=37
+2026-05-09 15:11:18,471 - INFO - Progress Halyomorpha halys: Test=38, Train=380, Val=37
+2026-05-09 15:11:29,770 - INFO - Progress Calliptamus italicus: Test=38, Train=380, Val=37
+2026-05-09 15:11:40,271 - INFO - Progress Eriosoma lanigerum: Test=38, Train=380, Val=37
+2026-05-09 15:11:51,955 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=38, Train=380, Val=37
+2026-05-09 15:12:22,851 - INFO - Progress Thrips tabaci (Lindeman): Test=38, Train=380, Val=37
+2026-05-09 15:12:37,065 - INFO - Progress Zabrus tenebrioides: Test=38, Train=380, Val=37
+2026-05-09 15:14:10,395 - INFO - Progress Hyalopterus pruni: Test=38, Train=380, Val=37
+2026-05-09 15:14:25,439 - INFO - Progress Locusta migratoria L: Test=38, Train=380, Val=37
+2026-05-09 15:14:31,465 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/636623018/original.jpg: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>. Trying next...
+2026-05-09 15:14:40,863 - INFO - Progress Spodoptera exigua: Test=38, Train=380, Val=37
+2026-05-09 15:15:04,863 - INFO - Progress Delia platura: Test=38, Train=380, Val=37
+2026-05-09 15:15:33,111 - INFO - === Round 39/100 ===
+2026-05-09 15:16:01,528 - INFO - Progress Helicoverpa armigera: Test=39, Train=390, Val=38
+2026-05-09 15:16:15,791 - INFO - Progress Cydia pomonella: Test=39, Train=390, Val=38
+2026-05-09 15:16:27,267 - INFO - Progress Tetranychus_urticae: Test=39, Train=390, Val=38
+2026-05-09 15:16:41,253 - INFO - Progress Aphis gossypii: Test=39, Train=390, Val=38
+2026-05-09 15:16:44,144 - INFO - Progress Agrotis segetum: Test=39, Train=390, Val=38
+2026-05-09 15:16:47,456 - INFO - Progress Halyomorpha halys: Test=39, Train=390, Val=38
+2026-05-09 15:17:01,621 - INFO - Progress Calliptamus italicus: Test=39, Train=390, Val=38
+2026-05-09 15:17:21,324 - INFO - Progress Eriosoma lanigerum: Test=39, Train=390, Val=38
+2026-05-09 15:17:36,478 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=39, Train=390, Val=38
+2026-05-09 15:18:00,903 - INFO - Progress Thrips tabaci (Lindeman): Test=39, Train=390, Val=38
+2026-05-09 15:18:20,012 - INFO - Progress Zabrus tenebrioides: Test=39, Train=390, Val=38
+2026-05-09 15:19:57,083 - INFO - Progress Hyalopterus pruni: Test=39, Train=390, Val=38
+2026-05-09 15:20:13,389 - INFO - Progress Locusta migratoria L: Test=39, Train=390, Val=38
+2026-05-09 15:20:30,411 - INFO - Progress Spodoptera exigua: Test=39, Train=390, Val=38
+2026-05-09 15:20:49,019 - INFO - Progress Delia platura: Test=39, Train=390, Val=38
+2026-05-09 15:21:16,166 - INFO - === Round 40/100 ===
+2026-05-09 15:21:44,908 - INFO - Progress Helicoverpa armigera: Test=40, Train=400, Val=39
+2026-05-09 15:21:53,414 - INFO - Progress Cydia pomonella: Test=40, Train=400, Val=39
+2026-05-09 15:22:01,876 - INFO - Progress Tetranychus_urticae: Test=40, Train=400, Val=39
+2026-05-09 15:22:12,865 - INFO - Progress Aphis gossypii: Test=40, Train=400, Val=39
+2026-05-09 15:22:15,945 - INFO - Progress Agrotis segetum: Test=40, Train=400, Val=39
+2026-05-09 15:22:18,791 - INFO - Progress Halyomorpha halys: Test=40, Train=400, Val=39
+2026-05-09 15:22:32,664 - INFO - Progress Calliptamus italicus: Test=40, Train=400, Val=39
+2026-05-09 15:22:48,718 - INFO - Progress Eriosoma lanigerum: Test=40, Train=400, Val=39
+2026-05-09 15:23:02,930 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=40, Train=400, Val=39
+2026-05-09 15:23:27,223 - INFO - Progress Thrips tabaci (Lindeman): Test=40, Train=400, Val=39
+2026-05-09 15:23:37,537 - INFO - Progress Zabrus tenebrioides: Test=40, Train=400, Val=39
+2026-05-09 15:25:12,363 - INFO - Progress Hyalopterus pruni: Test=40, Train=400, Val=39
+2026-05-09 15:25:26,906 - INFO - Progress Locusta migratoria L: Test=40, Train=400, Val=39
+2026-05-09 15:25:43,026 - INFO - Progress Spodoptera exigua: Test=40, Train=400, Val=39
+2026-05-09 15:26:01,890 - INFO - Progress Delia platura: Test=40, Train=400, Val=39
+2026-05-09 15:26:29,387 - INFO - === Round 41/100 ===
+2026-05-09 15:26:59,070 - INFO - Progress Helicoverpa armigera: Test=41, Train=410, Val=40
+2026-05-09 15:27:12,043 - INFO - Progress Cydia pomonella: Test=41, Train=410, Val=40
+2026-05-09 15:27:20,768 - INFO - Progress Tetranychus_urticae: Test=41, Train=410, Val=40
+2026-05-09 15:27:29,582 - INFO - Progress Aphis gossypii: Test=41, Train=410, Val=40
+2026-05-09 15:27:32,971 - INFO - Progress Agrotis segetum: Test=41, Train=410, Val=40
+2026-05-09 15:27:34,554 - WARNING - Failed URL https://6.ilstatic.hu/images/2017-03/r946058113593608_461.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 15:27:35,788 - INFO - Progress Halyomorpha halys: Test=41, Train=410, Val=40
+2026-05-09 15:27:50,234 - INFO - Progress Calliptamus italicus: Test=41, Train=410, Val=40
+2026-05-09 15:28:06,064 - INFO - Progress Eriosoma lanigerum: Test=41, Train=410, Val=40
+2026-05-09 15:28:20,336 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=41, Train=410, Val=40
+2026-05-09 15:28:44,988 - INFO - Progress Thrips tabaci (Lindeman): Test=41, Train=410, Val=40
+2026-05-09 15:28:59,787 - INFO - Progress Zabrus tenebrioides: Test=41, Train=410, Val=40
+2026-05-09 15:30:38,451 - INFO - Progress Hyalopterus pruni: Test=41, Train=410, Val=40
+2026-05-09 15:30:46,342 - INFO - Progress Locusta migratoria L: Test=41, Train=410, Val=40
+2026-05-09 15:31:03,771 - INFO - Progress Spodoptera exigua: Test=41, Train=410, Val=40
+2026-05-09 15:31:26,560 - INFO - Progress Delia platura: Test=41, Train=410, Val=40
+2026-05-09 15:31:52,070 - INFO - === Round 42/100 ===
+2026-05-09 15:32:19,966 - INFO - Progress Helicoverpa armigera: Test=42, Train=420, Val=41
+2026-05-09 15:32:31,005 - INFO - Progress Cydia pomonella: Test=42, Train=420, Val=41
+2026-05-09 15:32:39,290 - INFO - Progress Tetranychus_urticae: Test=42, Train=420, Val=41
+2026-05-09 15:32:49,330 - WARNING - Failed URL https://data.nhm.ac.uk/media/d0c6e27d-d69d-4e21-8792-3ad424fa9cdc: The read operation timed out. Trying next...
+2026-05-09 15:32:52,596 - WARNING - Failed URL https://data.nhm.ac.uk/media/7e14fa5d-a1eb-4612-a3b1-75471a733a4a: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 15:33:03,679 - WARNING - Failed URL https://data.nhm.ac.uk/media/bd940865-25aa-439c-bcc7-87bd225089f0: The read operation timed out. Trying next...
+2026-05-09 15:33:04,048 - INFO - Progress Aphis gossypii: Test=42, Train=420, Val=41
+2026-05-09 15:33:07,503 - INFO - Progress Agrotis segetum: Test=42, Train=420, Val=41
+2026-05-09 15:33:10,380 - INFO - Progress Halyomorpha halys: Test=42, Train=420, Val=41
+2026-05-09 15:33:24,066 - INFO - Progress Calliptamus italicus: Test=42, Train=420, Val=41
+2026-05-09 15:33:33,134 - INFO - Progress Eriosoma lanigerum: Test=42, Train=420, Val=41
+2026-05-09 15:33:48,015 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=42, Train=420, Val=41
+2026-05-09 15:34:12,916 - INFO - Progress Thrips tabaci (Lindeman): Test=42, Train=420, Val=41
+2026-05-09 15:34:27,685 - INFO - Progress Zabrus tenebrioides: Test=42, Train=420, Val=41
+2026-05-09 15:35:58,131 - INFO - Progress Hyalopterus pruni: Test=42, Train=420, Val=41
+2026-05-09 15:36:07,128 - INFO - Progress Locusta migratoria L: Test=42, Train=420, Val=41
+2026-05-09 15:36:22,958 - INFO - Progress Spodoptera exigua: Test=42, Train=420, Val=41
+2026-05-09 15:36:46,708 - INFO - Progress Delia platura: Test=42, Train=420, Val=41
+2026-05-09 15:37:10,152 - INFO - === Round 43/100 ===
+2026-05-09 15:37:37,498 - INFO - Progress Helicoverpa armigera: Test=43, Train=430, Val=42
+2026-05-09 15:37:44,040 - INFO - Progress Cydia pomonella: Test=43, Train=430, Val=42
+2026-05-09 15:37:51,543 - INFO - Progress Tetranychus_urticae: Test=43, Train=430, Val=42
+2026-05-09 15:38:01,971 - WARNING - Failed URL https://data.nhm.ac.uk/media/c82656d8-248d-4687-93eb-e7f13364609c: The read operation timed out. Trying next...
+2026-05-09 15:38:05,788 - WARNING - Failed URL https://data.nhm.ac.uk/media/e4424630-94d9-4a3d-a5bf-4e8258313d79: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 15:38:06,510 - INFO - Progress Aphis gossypii: Test=43, Train=430, Val=42
+2026-05-09 15:38:10,252 - INFO - Progress Agrotis segetum: Test=43, Train=430, Val=42
+2026-05-09 15:38:13,018 - INFO - Progress Halyomorpha halys: Test=43, Train=430, Val=42
+2026-05-09 15:38:26,348 - INFO - Progress Calliptamus italicus: Test=43, Train=430, Val=42
+2026-05-09 15:38:34,792 - INFO - Progress Eriosoma lanigerum: Test=43, Train=430, Val=42
+2026-05-09 15:38:47,610 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=43, Train=430, Val=42
+2026-05-09 15:39:12,767 - INFO - Progress Thrips tabaci (Lindeman): Test=43, Train=430, Val=42
+2026-05-09 15:39:27,756 - INFO - Progress Zabrus tenebrioides: Test=43, Train=430, Val=42
+2026-05-09 15:41:01,934 - INFO - Progress Hyalopterus pruni: Test=43, Train=430, Val=42
+2026-05-09 15:41:10,289 - INFO - Progress Locusta migratoria L: Test=43, Train=430, Val=42
+2026-05-09 15:41:26,313 - INFO - Progress Spodoptera exigua: Test=43, Train=430, Val=42
+2026-05-09 15:41:50,578 - INFO - Progress Delia platura: Test=43, Train=430, Val=42
+2026-05-09 15:42:14,263 - INFO - === Round 44/100 ===
+2026-05-09 15:42:41,776 - INFO - Progress Helicoverpa armigera: Test=44, Train=440, Val=43
+2026-05-09 15:42:55,793 - INFO - Progress Cydia pomonella: Test=44, Train=440, Val=43
+2026-05-09 15:43:05,089 - INFO - Progress Tetranychus_urticae: Test=44, Train=440, Val=43
+2026-05-09 15:43:15,441 - WARNING - Failed URL https://data.nhm.ac.uk/media/f79339bc-bb27-40a5-a69f-f615c9493c40: The read operation timed out. Trying next...
+2026-05-09 15:43:25,906 - WARNING - Failed URL https://data.nhm.ac.uk/media/883cbfd3-3a6a-4df2-a072-d8bf695f5473: The read operation timed out. Trying next...
+2026-05-09 15:43:28,906 - INFO - Progress Aphis gossypii: Test=44, Train=440, Val=43
+2026-05-09 15:43:32,757 - INFO - Progress Agrotis segetum: Test=44, Train=440, Val=43
+2026-05-09 15:43:36,362 - INFO - Progress Halyomorpha halys: Test=44, Train=440, Val=43
+2026-05-09 15:43:51,079 - INFO - Progress Calliptamus italicus: Test=44, Train=440, Val=43
+2026-05-09 15:43:55,884 - INFO - Progress Eriosoma lanigerum: Test=44, Train=440, Val=43
+2026-05-09 15:44:09,040 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=44, Train=440, Val=43
+2026-05-09 15:44:35,110 - INFO - Progress Thrips tabaci (Lindeman): Test=44, Train=440, Val=43
+2026-05-09 15:44:46,198 - INFO - Progress Zabrus tenebrioides: Test=44, Train=440, Val=43
+2026-05-09 15:45:06,597 - INFO - Progress Hyalopterus pruni: Test=44, Train=440, Val=43
+2026-05-09 15:45:14,771 - INFO - Progress Locusta migratoria L: Test=44, Train=440, Val=43
+2026-05-09 15:45:35,070 - INFO - Progress Spodoptera exigua: Test=44, Train=440, Val=43
+2026-05-09 15:45:53,793 - INFO - Progress Delia platura: Test=44, Train=440, Val=43
+2026-05-09 15:46:12,179 - INFO - === Round 45/100 ===
+2026-05-09 15:46:31,754 - INFO - Progress Helicoverpa armigera: Test=45, Train=450, Val=44
+2026-05-09 15:46:44,844 - INFO - Progress Cydia pomonella: Test=45, Train=450, Val=44
+2026-05-09 15:46:54,646 - INFO - Progress Tetranychus_urticae: Test=45, Train=450, Val=44
+2026-05-09 15:47:04,709 - WARNING - Failed URL https://data.nhm.ac.uk/media/e3a95fba-ed38-4289-b63a-7fc3618f03a4: The read operation timed out. Trying next...
+2026-05-09 15:47:08,188 - INFO - Progress Aphis gossypii: Test=45, Train=450, Val=44
+2026-05-09 15:47:12,919 - INFO - Progress Agrotis segetum: Test=45, Train=450, Val=44
+2026-05-09 15:47:16,292 - INFO - Progress Halyomorpha halys: Test=45, Train=450, Val=44
+2026-05-09 15:47:29,875 - INFO - Progress Calliptamus italicus: Test=45, Train=450, Val=44
+2026-05-09 15:47:42,506 - INFO - Progress Eriosoma lanigerum: Test=45, Train=450, Val=44
+2026-05-09 15:47:55,930 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=45, Train=450, Val=44
+2026-05-09 15:48:21,254 - INFO - Progress Thrips tabaci (Lindeman): Test=45, Train=450, Val=44
+2026-05-09 15:48:37,090 - INFO - Progress Zabrus tenebrioides: Test=45, Train=450, Val=44
+2026-05-09 15:48:40,877 - INFO - Progress Hyalopterus pruni: Test=45, Train=450, Val=44
+2026-05-09 15:48:51,705 - INFO - Progress Locusta migratoria L: Test=45, Train=450, Val=44
+2026-05-09 15:49:06,407 - INFO - Progress Spodoptera exigua: Test=45, Train=450, Val=44
+2026-05-09 15:49:28,118 - INFO - Progress Delia platura: Test=45, Train=450, Val=44
+2026-05-09 15:49:45,457 - INFO - === Round 46/100 ===
+2026-05-09 15:50:03,705 - INFO - Progress Helicoverpa armigera: Test=46, Train=460, Val=45
+2026-05-09 15:50:16,663 - INFO - Progress Cydia pomonella: Test=46, Train=460, Val=45
+2026-05-09 15:50:24,366 - INFO - Progress Tetranychus_urticae: Test=46, Train=460, Val=45
+2026-05-09 15:50:34,426 - WARNING - Failed URL https://data.nhm.ac.uk/media/ed5d299b-2654-4a67-a81d-f11e3cd64982: The read operation timed out. Trying next...
+2026-05-09 15:50:44,849 - WARNING - Failed URL https://data.nhm.ac.uk/media/7239f0e0-11c4-456e-ab34-7a8b1329a8a1: The read operation timed out. Trying next...
+2026-05-09 15:50:55,662 - WARNING - Failed URL https://data.nhm.ac.uk/media/23b93c9c-4dd0-45ca-833a-667e458def48: The read operation timed out. Trying next...
+2026-05-09 15:50:58,017 - INFO - Progress Aphis gossypii: Test=46, Train=460, Val=45
+2026-05-09 15:51:01,262 - INFO - Progress Agrotis segetum: Test=46, Train=460, Val=45
+2026-05-09 15:51:04,812 - INFO - Progress Halyomorpha halys: Test=46, Train=460, Val=45
+2026-05-09 15:51:19,250 - INFO - Progress Calliptamus italicus: Test=46, Train=460, Val=45
+2026-05-09 15:51:33,608 - INFO - Progress Eriosoma lanigerum: Test=46, Train=460, Val=45
+2026-05-09 15:51:45,609 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=46, Train=460, Val=45
+2026-05-09 15:52:07,105 - WARNING - Failed URL https://data.nhm.ac.uk/media/b9c5bdb4-d560-4cbf-b5f4-226aac781876: The read operation timed out. Trying next...
+2026-05-09 15:52:07,413 - INFO - Progress Thrips tabaci (Lindeman): Test=46, Train=460, Val=45
+2026-05-09 15:52:13,119 - INFO - Progress Zabrus tenebrioides: Test=46, Train=460, Val=45
+2026-05-09 15:52:16,718 - INFO - Progress Hyalopterus pruni: Test=46, Train=460, Val=45
+2026-05-09 15:52:36,722 - INFO - Progress Locusta migratoria L: Test=46, Train=460, Val=45
+2026-05-09 15:52:52,101 - INFO - Progress Spodoptera exigua: Test=46, Train=460, Val=45
+2026-05-09 15:53:13,268 - INFO - Progress Delia platura: Test=46, Train=460, Val=45
+2026-05-09 15:53:31,073 - INFO - === Round 47/100 ===
+2026-05-09 15:53:45,989 - WARNING - Failed URL https://data.nhm.ac.uk/media/c11fa569-4623-4d0a-9cef-8496c498d6d8: The read operation timed out. Trying next...
+2026-05-09 15:53:58,652 - INFO - Progress Helicoverpa armigera: Test=47, Train=470, Val=46
+2026-05-09 15:54:08,883 - INFO - Progress Cydia pomonella: Test=47, Train=470, Val=46
+2026-05-09 15:54:17,114 - INFO - Progress Tetranychus_urticae: Test=47, Train=470, Val=46
+2026-05-09 15:54:30,412 - WARNING - Failed URL https://data.nhm.ac.uk/media/06bca936-3bb2-4c96-9a21-1b92f3af30cb: The read operation timed out. Trying next...
+2026-05-09 15:54:30,743 - INFO - Progress Aphis gossypii: Test=47, Train=470, Val=46
+2026-05-09 15:54:34,412 - INFO - Progress Agrotis segetum: Test=47, Train=470, Val=46
+2026-05-09 15:54:38,117 - INFO - Progress Halyomorpha halys: Test=47, Train=470, Val=46
+2026-05-09 15:54:53,410 - INFO - Progress Calliptamus italicus: Test=47, Train=470, Val=46
+2026-05-09 15:55:03,847 - WARNING - Failed URL https://data.nhm.ac.uk/media/384f2dea-9610-40d6-a331-ac3d9fb8e46d: The read operation timed out. Trying next...
+2026-05-09 15:55:16,705 - WARNING - Failed URL https://data.nhm.ac.uk/media/f17bed61-2942-40fb-8a4d-a48bc29359f2: The read operation timed out. Trying next...
+2026-05-09 15:55:17,143 - INFO - Progress Eriosoma lanigerum: Test=47, Train=470, Val=46
+2026-05-09 15:55:29,440 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=47, Train=470, Val=46
+2026-05-09 15:55:32,712 - INFO - Progress Thrips tabaci (Lindeman): Test=47, Train=470, Val=46
+2026-05-09 15:55:38,967 - INFO - Progress Zabrus tenebrioides: Test=47, Train=470, Val=46
+2026-05-09 15:55:42,550 - INFO - Progress Hyalopterus pruni: Test=47, Train=470, Val=46
+2026-05-09 15:55:56,893 - INFO - Progress Locusta migratoria L: Test=47, Train=470, Val=46
+2026-05-09 15:56:13,609 - INFO - Progress Spodoptera exigua: Test=47, Train=470, Val=46
+2026-05-09 15:56:40,185 - INFO - Progress Delia platura: Test=47, Train=470, Val=46
+2026-05-09 15:56:56,862 - WARNING - Failed URL https://data.nhm.ac.uk/media/2d404fde-a2fe-4dda-a739-ea8ccd4329b7: The read operation timed out. Trying next...
+2026-05-09 15:57:03,257 - INFO - === Round 48/100 ===
+2026-05-09 15:57:19,066 - INFO - Progress Helicoverpa armigera: Test=48, Train=480, Val=47
+2026-05-09 15:57:32,637 - INFO - Progress Cydia pomonella: Test=48, Train=480, Val=47
+2026-05-09 15:57:42,820 - INFO - Progress Tetranychus_urticae: Test=48, Train=480, Val=47
+2026-05-09 15:57:46,940 - INFO - Progress Aphis gossypii: Test=48, Train=480, Val=47
+2026-05-09 15:57:51,293 - INFO - Progress Agrotis segetum: Test=48, Train=480, Val=47
+2026-05-09 15:57:55,097 - INFO - Progress Halyomorpha halys: Test=48, Train=480, Val=47
+2026-05-09 15:57:55,613 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/603375550/original.jpg: HTTP Error 404: Not Found. Trying next...
+2026-05-09 15:58:10,133 - INFO - Progress Calliptamus italicus: Test=48, Train=480, Val=47
+2026-05-09 15:58:13,954 - INFO - Progress Eriosoma lanigerum: Test=48, Train=480, Val=47
+2026-05-09 15:58:27,009 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=48, Train=480, Val=47
+2026-05-09 15:58:37,845 - WARNING - Failed URL https://data.nhm.ac.uk/media/c886f6b7-e124-44c5-95cb-484df7d651b5: The read operation timed out. Trying next...
+2026-05-09 15:58:49,019 - WARNING - Failed URL https://data.nhm.ac.uk/media/f08d2d97-de45-442f-b90e-0f2c333b137b: The read operation timed out. Trying next...
+2026-05-09 15:58:54,424 - INFO - Progress Thrips tabaci (Lindeman): Test=48, Train=480, Val=47
+2026-05-09 15:59:03,134 - INFO - Progress Zabrus tenebrioides: Test=48, Train=480, Val=47
+2026-05-09 15:59:13,168 - WARNING - Failed URL https://data.nhm.ac.uk/media/11f2f099-de97-4dc6-8c38-acde3dfb41c1: The read operation timed out. Trying next...
+2026-05-09 15:59:17,521 - INFO - Progress Hyalopterus pruni: Test=48, Train=480, Val=47
+2026-05-09 15:59:33,360 - INFO - Progress Locusta migratoria L: Test=48, Train=480, Val=47
+2026-05-09 15:59:49,063 - INFO - Progress Spodoptera exigua: Test=48, Train=480, Val=47
+2026-05-09 16:00:14,950 - INFO - Progress Delia platura: Test=48, Train=480, Val=47
+2026-05-09 16:00:28,297 - INFO - === Round 49/100 ===
+2026-05-09 16:00:44,219 - INFO - Progress Helicoverpa armigera: Test=49, Train=490, Val=48
+2026-05-09 16:00:57,238 - INFO - Progress Cydia pomonella: Test=49, Train=490, Val=48
+2026-05-09 16:01:12,082 - INFO - Progress Tetranychus_urticae: Test=49, Train=490, Val=48
+2026-05-09 16:01:15,979 - INFO - Progress Aphis gossypii: Test=49, Train=490, Val=48
+2026-05-09 16:01:19,845 - INFO - Progress Agrotis segetum: Test=49, Train=490, Val=48
+2026-05-09 16:01:22,898 - INFO - Progress Halyomorpha halys: Test=49, Train=490, Val=48
+2026-05-09 16:01:39,132 - INFO - Progress Calliptamus italicus: Test=49, Train=490, Val=48
+2026-05-09 16:01:50,328 - WARNING - Failed URL https://data.nhm.ac.uk/media/e97ec568-52b5-4afb-bf2f-c57890563425: The read operation timed out. Trying next...
+2026-05-09 16:02:02,541 - WARNING - Failed URL https://data.nhm.ac.uk/media/79b5d247-b1e0-49ec-8d5b-afd75f0c316b: The read operation timed out. Trying next...
+2026-05-09 16:02:12,615 - WARNING - Failed URL https://data.nhm.ac.uk/media/6be6654f-f8fb-4433-8f66-d6db5621afba: The read operation timed out. Trying next...
+2026-05-09 16:02:12,972 - INFO - Progress Eriosoma lanigerum: Test=49, Train=490, Val=48
+2026-05-09 16:02:29,358 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=49, Train=490, Val=48
+2026-05-09 16:02:39,725 - WARNING - Failed URL https://data.nhm.ac.uk/media/c80b4337-ddec-457f-8397-2986aa02afa0: The read operation timed out. Trying next...
+2026-05-09 16:02:42,610 - INFO - Progress Thrips tabaci (Lindeman): Test=49, Train=490, Val=48
+2026-05-09 16:02:49,401 - INFO - Progress Zabrus tenebrioides: Test=49, Train=490, Val=48
+2026-05-09 16:02:59,789 - WARNING - Failed URL https://data.nhm.ac.uk/media/344b92c0-9cc6-47da-95cd-77121ac28bea: The read operation timed out. Trying next...
+2026-05-09 16:03:03,204 - INFO - Progress Hyalopterus pruni: Test=49, Train=490, Val=48
+2026-05-09 16:03:17,611 - INFO - Progress Locusta migratoria L: Test=49, Train=490, Val=48
+2026-05-09 16:03:36,939 - INFO - Progress Spodoptera exigua: Test=49, Train=490, Val=48
+2026-05-09 16:04:03,147 - INFO - Progress Delia platura: Test=49, Train=490, Val=48
+2026-05-09 16:04:18,030 - INFO - === Round 50/100 ===
+2026-05-09 16:04:35,346 - INFO - Progress Helicoverpa armigera: Test=50, Train=500, Val=49
+2026-05-09 16:04:48,252 - INFO - Progress Cydia pomonella: Test=50, Train=500, Val=49
+2026-05-09 16:05:04,034 - INFO - Progress Tetranychus_urticae: Test=50, Train=500, Val=49
+2026-05-09 16:05:15,194 - WARNING - Failed URL https://data.nhm.ac.uk/media/f8caf34a-0aee-4bba-b1a8-d3fe4fc9241b: The read operation timed out. Trying next...
+2026-05-09 16:05:30,957 - WARNING - Failed URL https://data.nhm.ac.uk/media/dbc622b1-deb2-4ca0-b10d-d83e8d704913: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 16:05:31,847 - INFO - Progress Aphis gossypii: Test=50, Train=500, Val=49
+2026-05-09 16:05:35,888 - INFO - Progress Agrotis segetum: Test=50, Train=500, Val=49
+2026-05-09 16:05:39,502 - INFO - Progress Halyomorpha halys: Test=50, Train=500, Val=49
+2026-05-09 16:05:56,848 - INFO - Progress Calliptamus italicus: Test=50, Train=500, Val=49
+2026-05-09 16:06:03,043 - INFO - Progress Eriosoma lanigerum: Test=50, Train=500, Val=49
+2026-05-09 16:06:09,661 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=50, Train=500, Val=49
+2026-05-09 16:06:13,771 - INFO - Progress Thrips tabaci (Lindeman): Test=50, Train=500, Val=49
+2026-05-09 16:06:21,466 - INFO - Progress Zabrus tenebrioides: Test=50, Train=500, Val=49
+2026-05-09 16:06:33,109 - WARNING - Failed URL https://data.nhm.ac.uk/media/cd7faa2e-2d78-4b2b-ad44-8066de702c7c: The read operation timed out. Trying next...
+2026-05-09 16:06:35,862 - INFO - Progress Hyalopterus pruni: Test=50, Train=500, Val=49
+2026-05-09 16:06:50,732 - INFO - Progress Locusta migratoria L: Test=50, Train=500, Val=49
+2026-05-09 16:07:08,968 - INFO - Progress Spodoptera exigua: Test=50, Train=500, Val=49
+2026-05-09 16:07:39,194 - INFO - Progress Delia platura: Test=50, Train=500, Val=49
+2026-05-09 16:07:55,268 - INFO - === Round 51/100 ===
+2026-05-09 16:08:15,268 - WARNING - Failed URL https://data.nhm.ac.uk/media/33c87b1e-52d7-46dd-81cd-e28a3ab90b22: The read operation timed out. Trying next...
+2026-05-09 16:08:24,622 - INFO - Progress Helicoverpa armigera: Test=51, Train=510, Val=50
+2026-05-09 16:08:34,780 - INFO - Progress Cydia pomonella: Test=51, Train=510, Val=50
+2026-05-09 16:08:47,893 - INFO - Progress Tetranychus_urticae: Test=51, Train=510, Val=50
+2026-05-09 16:08:58,712 - WARNING - Failed URL https://data.nhm.ac.uk/media/f1ab8835-8a23-4652-a6fc-c8015ba7927f: The read operation timed out. Trying next...
+2026-05-09 16:09:01,371 - INFO - Progress Aphis gossypii: Test=51, Train=510, Val=50
+2026-05-09 16:09:04,867 - INFO - Progress Agrotis segetum: Test=51, Train=510, Val=50
+2026-05-09 16:09:08,757 - INFO - Progress Halyomorpha halys: Test=51, Train=510, Val=50
+2026-05-09 16:09:22,884 - INFO - Progress Calliptamus italicus: Test=51, Train=510, Val=50
+2026-05-09 16:09:29,646 - INFO - Progress Eriosoma lanigerum: Test=51, Train=510, Val=50
+2026-05-09 16:09:43,464 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=51, Train=510, Val=50
+2026-05-09 16:09:46,855 - INFO - Progress Thrips tabaci (Lindeman): Test=51, Train=510, Val=50
+2026-05-09 16:09:53,733 - INFO - Progress Zabrus tenebrioides: Test=51, Train=510, Val=50
+2026-05-09 16:10:03,777 - WARNING - Failed URL https://data.nhm.ac.uk/media/137285fe-6d33-4784-b538-e2f8e2746808: The read operation timed out. Trying next...
+2026-05-09 16:10:14,908 - WARNING - Failed URL https://data.nhm.ac.uk/media/354bb5c9-9539-46de-9cd8-3382227e7fd1: The read operation timed out. Trying next...
+2026-05-09 16:10:25,333 - WARNING - Failed URL https://data.nhm.ac.uk/media/4bfe315d-9d4c-4a05-9f9a-212da3ff4da6: The read operation timed out. Trying next...
+2026-05-09 16:10:27,425 - INFO - Progress Hyalopterus pruni: Test=51, Train=510, Val=50
+2026-05-09 16:10:42,880 - INFO - Progress Locusta migratoria L: Test=51, Train=510, Val=50
+2026-05-09 16:10:59,299 - INFO - Progress Spodoptera exigua: Test=51, Train=510, Val=50
+2026-05-09 16:11:20,279 - INFO - Progress Delia platura: Test=51, Train=510, Val=50
+2026-05-09 16:11:32,515 - INFO - === Round 52/100 ===
+2026-05-09 16:11:48,136 - INFO - Progress Helicoverpa armigera: Test=52, Train=520, Val=51
+2026-05-09 16:12:02,407 - INFO - Progress Cydia pomonella: Test=52, Train=520, Val=51
+2026-05-09 16:12:16,564 - INFO - Progress Tetranychus_urticae: Test=52, Train=520, Val=51
+2026-05-09 16:12:20,117 - INFO - Progress Aphis gossypii: Test=52, Train=520, Val=51
+2026-05-09 16:12:23,189 - INFO - Progress Agrotis segetum: Test=52, Train=520, Val=51
+2026-05-09 16:12:26,134 - INFO - Progress Halyomorpha halys: Test=52, Train=520, Val=51
+2026-05-09 16:12:40,178 - INFO - Progress Calliptamus italicus: Test=52, Train=520, Val=51
+2026-05-09 16:12:43,917 - INFO - Progress Eriosoma lanigerum: Test=52, Train=520, Val=51
+2026-05-09 16:12:55,701 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=52, Train=520, Val=51
+2026-05-09 16:12:58,872 - INFO - Progress Thrips tabaci (Lindeman): Test=52, Train=520, Val=51
+2026-05-09 16:13:05,304 - INFO - Progress Zabrus tenebrioides: Test=52, Train=520, Val=51
+2026-05-09 16:13:17,206 - WARNING - Failed URL https://data.nhm.ac.uk/media/c05d7dd4-ce79-41b4-8220-cda91ce85a01: The read operation timed out. Trying next...
+2026-05-09 16:13:19,589 - INFO - Progress Hyalopterus pruni: Test=52, Train=520, Val=51
+2026-05-09 16:13:33,660 - INFO - Progress Locusta migratoria L: Test=52, Train=520, Val=51
+2026-05-09 16:13:49,925 - INFO - Progress Spodoptera exigua: Test=52, Train=520, Val=51
+2026-05-09 16:14:18,795 - INFO - Progress Delia platura: Test=52, Train=520, Val=51
+2026-05-09 16:14:32,701 - INFO - === Round 53/100 ===
+2026-05-09 16:14:48,047 - INFO - Progress Helicoverpa armigera: Test=53, Train=530, Val=52
+2026-05-09 16:14:54,168 - INFO - Progress Cydia pomonella: Test=53, Train=530, Val=52
+2026-05-09 16:15:11,748 - INFO - Progress Tetranychus_urticae: Test=53, Train=530, Val=52
+2026-05-09 16:15:25,058 - WARNING - Failed URL https://data.nhm.ac.uk/media/27486642-47e0-4066-9e2d-9a367692dbbd: The read operation timed out. Trying next...
+2026-05-09 16:15:35,115 - WARNING - Failed URL https://data.nhm.ac.uk/media/8d6e4d90-a72d-43b7-a704-0202143000be: The read operation timed out. Trying next...
+2026-05-09 16:15:45,512 - WARNING - Failed URL https://data.nhm.ac.uk/media/ea239acd-718d-413e-8cca-99a5271fc442: The read operation timed out. Trying next...
+2026-05-09 16:15:45,873 - INFO - Progress Aphis gossypii: Test=53, Train=530, Val=52
+2026-05-09 16:15:48,843 - INFO - Progress Agrotis segetum: Test=53, Train=530, Val=52
+2026-05-09 16:15:51,343 - INFO - Progress Halyomorpha halys: Test=53, Train=530, Val=52
+2026-05-09 16:16:05,131 - INFO - Progress Calliptamus italicus: Test=53, Train=530, Val=52
+2026-05-09 16:16:08,901 - INFO - Progress Eriosoma lanigerum: Test=53, Train=530, Val=52
+2026-05-09 16:16:20,485 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=53, Train=530, Val=52
+2026-05-09 16:16:23,803 - INFO - Progress Thrips tabaci (Lindeman): Test=53, Train=530, Val=52
+2026-05-09 16:16:30,719 - INFO - Progress Zabrus tenebrioides: Test=53, Train=530, Val=52
+2026-05-09 16:16:34,175 - INFO - Progress Hyalopterus pruni: Test=53, Train=530, Val=52
+2026-05-09 16:16:49,324 - INFO - Progress Locusta migratoria L: Test=53, Train=530, Val=52
+2026-05-09 16:19:10,092 - INFO - Progress Spodoptera exigua: Test=53, Train=530, Val=52
+2026-05-09 16:19:58,736 - INFO - Progress Delia platura: Test=53, Train=530, Val=52
+2026-05-09 16:20:10,725 - WARNING - Failed URL https://data.nhm.ac.uk/media/f7fbb7f4-d47c-4f4a-a7f2-fea88f80abc9: The read operation timed out. Trying next...
+2026-05-09 16:20:21,628 - INFO - === Round 54/100 ===
+2026-05-09 16:20:27,501 - WARNING - Failed URL https://data.nhm.ac.uk/media/e109a4bf-a323-4ae5-b936-7276962655c8: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 16:20:39,622 - INFO - Progress Helicoverpa armigera: Test=54, Train=540, Val=53
+2026-05-09 16:20:53,338 - INFO - Progress Cydia pomonella: Test=54, Train=540, Val=53
+2026-05-09 16:21:05,555 - INFO - Progress Tetranychus_urticae: Test=54, Train=540, Val=53
+2026-05-09 16:21:09,407 - INFO - Progress Aphis gossypii: Test=54, Train=540, Val=53
+2026-05-09 16:21:13,856 - INFO - Progress Agrotis segetum: Test=54, Train=540, Val=53
+2026-05-09 16:21:17,641 - INFO - Progress Halyomorpha halys: Test=54, Train=540, Val=53
+2026-05-09 16:21:34,080 - INFO - Progress Calliptamus italicus: Test=54, Train=540, Val=53
+2026-05-09 16:21:44,792 - WARNING - Failed URL https://data.nhm.ac.uk/media/1cd3163e-bf28-4cdf-83a8-76492ac7de6a: The read operation timed out. Trying next...
+2026-05-09 16:21:56,154 - WARNING - Failed URL https://data.nhm.ac.uk/media/700cfca4-b1b8-4892-90c7-34baca99f7ec: The read operation timed out. Trying next...
+2026-05-09 16:21:58,150 - INFO - Progress Eriosoma lanigerum: Test=54, Train=540, Val=53
+2026-05-09 16:22:35,026 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=54, Train=540, Val=53
+2026-05-09 16:22:39,298 - INFO - Progress Thrips tabaci (Lindeman): Test=54, Train=540, Val=53
+2026-05-09 16:22:45,774 - INFO - Progress Zabrus tenebrioides: Test=54, Train=540, Val=53
+2026-05-09 16:22:49,807 - INFO - Progress Hyalopterus pruni: Test=54, Train=540, Val=53
+2026-05-09 16:24:02,762 - INFO - Progress Locusta migratoria L: Test=54, Train=540, Val=53
+2026-05-09 16:24:10,399 - INFO - Progress Spodoptera exigua: Test=54, Train=540, Val=53
+2026-05-09 16:24:33,021 - INFO - Progress Delia platura: Test=54, Train=540, Val=53
+2026-05-09 16:24:50,276 - WARNING - Failed URL https://data.nhm.ac.uk/media/09bbc7ae-a944-4d59-8ea9-154db51c5f49: The read operation timed out. Trying next...
+2026-05-09 16:25:00,337 - WARNING - Failed URL https://data.nhm.ac.uk/media/00d54eab-471c-40af-9a19-f68be9d4597a: The read operation timed out. Trying next...
+2026-05-09 16:25:10,445 - INFO - === Round 55/100 ===
+2026-05-09 16:25:38,053 - INFO - Progress Helicoverpa armigera: Test=55, Train=550, Val=54
+2026-05-09 16:25:54,294 - INFO - Progress Cydia pomonella: Test=55, Train=550, Val=54
+2026-05-09 16:26:24,567 - INFO - Progress Tetranychus_urticae: Test=55, Train=550, Val=54
+2026-05-09 16:26:28,343 - INFO - Progress Aphis gossypii: Test=55, Train=550, Val=54
+2026-05-09 16:26:31,638 - INFO - Progress Agrotis segetum: Test=55, Train=550, Val=54
+2026-05-09 16:26:34,430 - INFO - Progress Halyomorpha halys: Test=55, Train=550, Val=54
+2026-05-09 16:26:50,772 - INFO - Progress Calliptamus italicus: Test=55, Train=550, Val=54
+2026-05-09 16:27:01,311 - WARNING - Failed URL https://data.nhm.ac.uk/media/1e160376-2740-4641-9603-7136c49cdfdc: The read operation timed out. Trying next...
+2026-05-09 16:27:14,259 - WARNING - Failed URL https://data.nhm.ac.uk/media/fd7a7cb9-f5a4-48da-a00f-d18a90cfa8ed: The read operation timed out. Trying next...
+2026-05-09 16:27:14,634 - INFO - Progress Eriosoma lanigerum: Test=55, Train=550, Val=54
+2026-05-09 16:27:28,616 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=55, Train=550, Val=54
+2026-05-09 16:27:32,206 - INFO - Progress Thrips tabaci (Lindeman): Test=55, Train=550, Val=54
+2026-05-09 16:27:38,304 - INFO - Progress Zabrus tenebrioides: Test=55, Train=550, Val=54
+2026-05-09 16:27:41,885 - INFO - Progress Hyalopterus pruni: Test=55, Train=550, Val=54
+2026-05-09 16:27:56,490 - INFO - Progress Locusta migratoria L: Test=55, Train=550, Val=54
+2026-05-09 16:28:11,134 - INFO - Progress Spodoptera exigua: Test=55, Train=550, Val=54
+2026-05-09 16:28:34,699 - INFO - Progress Delia platura: Test=55, Train=550, Val=54
+2026-05-09 16:28:52,908 - WARNING - Failed URL https://data.nhm.ac.uk/media/e3072ccb-ac4f-40a2-904c-93d9acc0926c: The read operation timed out. Trying next...
+2026-05-09 16:28:57,216 - INFO - === Round 56/100 ===
+2026-05-09 16:29:14,529 - INFO - Progress Helicoverpa armigera: Test=56, Train=560, Val=55
+2026-05-09 16:29:29,258 - INFO - Progress Cydia pomonella: Test=56, Train=560, Val=55
+2026-05-09 16:29:56,967 - INFO - Progress Tetranychus_urticae: Test=56, Train=560, Val=55
+2026-05-09 16:30:02,403 - INFO - Progress Aphis gossypii: Test=56, Train=560, Val=55
+2026-05-09 16:30:05,905 - INFO - Progress Agrotis segetum: Test=56, Train=560, Val=55
+2026-05-09 16:30:09,331 - INFO - Progress Halyomorpha halys: Test=56, Train=560, Val=55
+2026-05-09 16:30:24,236 - INFO - Progress Calliptamus italicus: Test=56, Train=560, Val=55
+2026-05-09 16:30:35,712 - WARNING - Failed URL https://data.nhm.ac.uk/media/492bac47-8ede-4000-a7d0-5e775bb29fa4: The read operation timed out. Trying next...
+2026-05-09 16:30:37,818 - INFO - Progress Eriosoma lanigerum: Test=56, Train=560, Val=55
+2026-05-09 16:30:54,778 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=56, Train=560, Val=55
+2026-05-09 16:30:58,174 - INFO - Progress Thrips tabaci (Lindeman): Test=56, Train=560, Val=55
+2026-05-09 16:31:04,444 - INFO - Progress Zabrus tenebrioides: Test=56, Train=560, Val=55
+2026-05-09 16:31:14,949 - WARNING - Failed URL https://data.nhm.ac.uk/media/0cba4177-07de-4de7-9ffb-6fc592a71fd7: The read operation timed out. Trying next...
+2026-05-09 16:31:25,349 - WARNING - Failed URL https://data.nhm.ac.uk/media/18a8557d-cb07-493f-8436-f54d8f030ae8: The read operation timed out. Trying next...
+2026-05-09 16:31:28,191 - INFO - Progress Hyalopterus pruni: Test=56, Train=560, Val=55
+2026-05-09 16:31:43,311 - INFO - Progress Locusta migratoria L: Test=56, Train=560, Val=55
+2026-05-09 16:31:59,278 - INFO - Progress Spodoptera exigua: Test=56, Train=560, Val=55
+2026-05-09 16:32:22,867 - INFO - Progress Delia platura: Test=56, Train=560, Val=55
+2026-05-09 16:32:42,385 - WARNING - Failed URL https://data.nhm.ac.uk/media/337ab910-7153-41b1-ae0e-80a00c49479f: The read operation timed out. Trying next...
+2026-05-09 16:32:48,449 - INFO - === Round 57/100 ===
+2026-05-09 16:33:08,123 - INFO - Progress Helicoverpa armigera: Test=57, Train=570, Val=56
+2026-05-09 16:33:22,228 - INFO - Progress Cydia pomonella: Test=57, Train=570, Val=56
+2026-05-09 16:33:52,001 - INFO - Progress Tetranychus_urticae: Test=57, Train=570, Val=56
+2026-05-09 16:34:06,568 - INFO - Progress Aphis gossypii: Test=57, Train=570, Val=56
+2026-05-09 16:34:09,753 - INFO - Progress Agrotis segetum: Test=57, Train=570, Val=56
+2026-05-09 16:34:13,320 - INFO - Progress Halyomorpha halys: Test=57, Train=570, Val=56
+2026-05-09 16:34:36,823 - INFO - Progress Calliptamus italicus: Test=57, Train=570, Val=56
+2026-05-09 16:34:49,600 - WARNING - Failed URL https://data.nhm.ac.uk/media/3c182a75-d6f7-4090-a653-892cb94a6e9f: The read operation timed out. Trying next...
+2026-05-09 16:34:51,242 - INFO - Progress Eriosoma lanigerum: Test=57, Train=570, Val=56
+2026-05-09 16:35:05,631 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=57, Train=570, Val=56
+2026-05-09 16:35:17,642 - WARNING - Failed URL https://data.nhm.ac.uk/media/acac0e68-64d0-46a9-8bb7-e63b81467244: The read operation timed out. Trying next...
+2026-05-09 16:35:19,041 - INFO - Progress Thrips tabaci (Lindeman): Test=57, Train=570, Val=56
+2026-05-09 16:35:25,230 - INFO - Progress Zabrus tenebrioides: Test=57, Train=570, Val=56
+2026-05-09 16:35:29,185 - INFO - Progress Hyalopterus pruni: Test=57, Train=570, Val=56
+2026-05-09 16:35:43,132 - INFO - Progress Locusta migratoria L: Test=57, Train=570, Val=56
+2026-05-09 16:35:59,045 - INFO - Progress Spodoptera exigua: Test=57, Train=570, Val=56
+2026-05-09 16:36:20,593 - INFO - Progress Delia platura: Test=57, Train=570, Val=56
+2026-05-09 16:36:35,917 - INFO - === Round 58/100 ===
+2026-05-09 16:36:55,895 - WARNING - Failed URL https://data.nhm.ac.uk/media/e4be5ea8-91d5-4818-b42a-7379a8a36205: The read operation timed out. Trying next...
+2026-05-09 16:37:03,565 - INFO - Progress Helicoverpa armigera: Test=58, Train=580, Val=57
+2026-05-09 16:37:18,565 - INFO - Progress Cydia pomonella: Test=58, Train=580, Val=57
+2026-05-09 16:37:42,522 - INFO - Progress Tetranychus_urticae: Test=58, Train=580, Val=57
+2026-05-09 16:37:54,728 - INFO - Progress Aphis gossypii: Test=58, Train=580, Val=57
+2026-05-09 16:37:57,758 - INFO - Progress Agrotis segetum: Test=58, Train=580, Val=57
+2026-05-09 16:38:00,485 - INFO - Progress Halyomorpha halys: Test=58, Train=580, Val=57
+2026-05-09 16:38:15,810 - INFO - Progress Calliptamus italicus: Test=58, Train=580, Val=57
+2026-05-09 16:38:25,845 - WARNING - Failed URL https://data.nhm.ac.uk/media/dca51cf7-960f-49ef-9b8a-cb59d33668d0: The read operation timed out. Trying next...
+2026-05-09 16:38:29,660 - INFO - Progress Eriosoma lanigerum: Test=58, Train=580, Val=57
+2026-05-09 16:38:42,264 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=58, Train=580, Val=57
+2026-05-09 16:38:45,429 - INFO - Progress Thrips tabaci (Lindeman): Test=58, Train=580, Val=57
+2026-05-09 16:38:51,430 - INFO - Progress Zabrus tenebrioides: Test=58, Train=580, Val=57
+2026-05-09 16:38:56,312 - INFO - Progress Hyalopterus pruni: Test=58, Train=580, Val=57
+2026-05-09 16:39:09,672 - INFO - Progress Locusta migratoria L: Test=58, Train=580, Val=57
+2026-05-09 16:39:23,074 - INFO - Progress Spodoptera exigua: Test=58, Train=580, Val=57
+2026-05-09 16:39:50,008 - INFO - Progress Delia platura: Test=58, Train=580, Val=57
+2026-05-09 16:40:09,652 - WARNING - Failed URL https://data.nhm.ac.uk/media/47eaf59e-d6f3-4980-8108-d251baf3f42d: The read operation timed out. Trying next...
+2026-05-09 16:40:14,245 - INFO - === Round 59/100 ===
+2026-05-09 16:40:28,143 - WARNING - Failed URL https://data.nhm.ac.uk/media/332494b0-8b8a-4818-b75a-ec20ff2d8496: The read operation timed out. Trying next...
+2026-05-09 16:40:38,330 - WARNING - Failed URL https://data.nhm.ac.uk/media/b607dd69-ad0f-44c6-94f0-c77483011da9: The read operation timed out. Trying next...
+2026-05-09 16:40:53,414 - INFO - Progress Helicoverpa armigera: Test=59, Train=590, Val=58
+2026-05-09 16:41:05,687 - INFO - Progress Cydia pomonella: Test=59, Train=590, Val=58
+2026-05-09 16:41:17,114 - INFO - Progress Tetranychus_urticae: Test=59, Train=590, Val=58
+2026-05-09 16:41:21,338 - INFO - Progress Aphis gossypii: Test=59, Train=590, Val=58
+2026-05-09 16:41:26,925 - INFO - Progress Agrotis segetum: Test=59, Train=590, Val=58
+2026-05-09 16:41:29,931 - INFO - Progress Halyomorpha halys: Test=59, Train=590, Val=58
+2026-05-09 16:41:42,463 - INFO - Progress Calliptamus italicus: Test=59, Train=590, Val=58
+2026-05-09 16:41:52,842 - WARNING - Failed URL https://data.nhm.ac.uk/media/d90e810f-15a7-4d66-b524-6264656723bd: The read operation timed out. Trying next...
+2026-05-09 16:42:05,569 - WARNING - Failed URL https://data.nhm.ac.uk/media/59b6e144-a12f-4b5c-8ca8-2cf81b085e32: The read operation timed out. Trying next...
+2026-05-09 16:42:06,327 - INFO - Progress Eriosoma lanigerum: Test=59, Train=590, Val=58
+2026-05-09 16:42:15,894 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=59, Train=590, Val=58
+2026-05-09 16:42:19,704 - INFO - Progress Thrips tabaci (Lindeman): Test=59, Train=590, Val=58
+2026-05-09 16:42:25,931 - INFO - Progress Zabrus tenebrioides: Test=59, Train=590, Val=58
+2026-05-09 16:42:29,759 - WARNING - Failed URL https://data.nhm.ac.uk/media/5590df5b-2017-4dd0-b9cb-205fec3d69ea: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 16:42:30,864 - INFO - Progress Hyalopterus pruni: Test=59, Train=590, Val=58
+2026-05-09 16:42:45,124 - INFO - Progress Locusta migratoria L: Test=59, Train=590, Val=58
+2026-05-09 16:42:58,929 - INFO - Progress Spodoptera exigua: Test=59, Train=590, Val=58
+2026-05-09 16:43:17,484 - INFO - Progress Delia platura: Test=59, Train=590, Val=58
+2026-05-09 16:43:29,529 - INFO - === Round 60/100 ===
+2026-05-09 16:43:44,276 - INFO - Progress Helicoverpa armigera: Test=60, Train=600, Val=59
+2026-05-09 16:43:58,583 - INFO - Progress Cydia pomonella: Test=60, Train=600, Val=59
+2026-05-09 16:44:13,800 - INFO - Progress Tetranychus_urticae: Test=60, Train=600, Val=59
+2026-05-09 16:44:17,571 - INFO - Progress Aphis gossypii: Test=60, Train=600, Val=59
+2026-05-09 16:44:20,825 - INFO - Progress Agrotis segetum: Test=60, Train=600, Val=59
+2026-05-09 16:44:23,511 - INFO - Progress Halyomorpha halys: Test=60, Train=600, Val=59
+2026-05-09 16:44:34,381 - WARNING - Failed URL https://inaturalist-open-data.s3.amazonaws.com/photos/603388250/original.jpg: HTTP Error 404: Not Found. Trying next...
+2026-05-09 16:44:38,597 - INFO - Progress Calliptamus italicus: Test=60, Train=600, Val=59
+2026-05-09 16:44:48,669 - WARNING - Failed URL https://data.nhm.ac.uk/media/5a11e20b-06ff-4588-bae0-704d3bcc12f4: The read operation timed out. Trying next...
+2026-05-09 16:44:59,277 - WARNING - Failed URL https://data.nhm.ac.uk/media/a119d5f1-dd83-40b2-861d-6cb681ac7a31: The read operation timed out. Trying next...
+2026-05-09 16:45:09,325 - WARNING - Failed URL https://data.nhm.ac.uk/media/b14fcbfa-db9e-4682-babb-4dc3d9338c62: The read operation timed out. Trying next...
+2026-05-09 16:45:19,933 - WARNING - Failed URL https://data.nhm.ac.uk/media/d0c350ce-60e3-4c2d-b2a5-bddde31a8651: The read operation timed out. Trying next...
+2026-05-09 16:45:32,531 - WARNING - Failed URL https://data.nhm.ac.uk/media/285a77bc-6d77-45a4-a11c-fd558a17de00: The read operation timed out. Trying next...
+2026-05-09 16:45:42,581 - WARNING - Failed URL https://data.nhm.ac.uk/media/d2cccd35-ffe8-454d-8e78-bb10bd5155eb: The read operation timed out. Trying next...
+2026-05-09 16:45:42,953 - INFO - Progress Eriosoma lanigerum: Test=60, Train=600, Val=59
+2026-05-09 16:45:51,379 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=60, Train=600, Val=59
+2026-05-09 16:45:54,777 - INFO - Progress Thrips tabaci (Lindeman): Test=60, Train=600, Val=59
+2026-05-09 16:46:00,881 - INFO - Progress Zabrus tenebrioides: Test=60, Train=600, Val=59
+2026-05-09 16:46:11,326 - WARNING - Failed URL https://data.nhm.ac.uk/media/99193874-a049-4198-9b39-59006e66b2ac: The read operation timed out. Trying next...
+2026-05-09 16:46:21,389 - WARNING - Failed URL https://data.nhm.ac.uk/media/905d3f44-341d-4420-8544-d9f69a9c0344: The read operation timed out. Trying next...
+2026-05-09 16:46:24,248 - WARNING - Failed URL https://data.nhm.ac.uk/media/08421f10-b7e3-4257-9357-2b72835728c2: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 16:46:26,043 - INFO - Progress Hyalopterus pruni: Test=60, Train=600, Val=59
+2026-05-09 16:46:40,206 - INFO - Progress Locusta migratoria L: Test=60, Train=600, Val=59
+2026-05-09 16:46:58,751 - INFO - Progress Spodoptera exigua: Test=60, Train=600, Val=59
+2026-05-09 16:47:19,588 - INFO - Progress Delia platura: Test=60, Train=600, Val=59
+2026-05-09 16:47:32,974 - WARNING - Failed URL https://data.nhm.ac.uk/media/8acd26b6-83ec-4ddd-9a67-6f6514dac069: The read operation timed out. Trying next...
+2026-05-09 16:47:42,961 - INFO - === Round 61/100 ===
+2026-05-09 16:47:59,871 - INFO - Progress Helicoverpa armigera: Test=61, Train=610, Val=60
+2026-05-09 16:48:13,141 - INFO - Progress Cydia pomonella: Test=61, Train=610, Val=60
+2026-05-09 16:48:26,676 - INFO - Progress Tetranychus_urticae: Test=61, Train=610, Val=60
+2026-05-09 16:48:27,869 - WARNING - Failed URL https://data.nhm.ac.uk/media/0a55e602-3fb1-4535-b91c-e29ac43ba151: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 16:48:29,834 - WARNING - Failed URL https://data.nhm.ac.uk/media/b252f79c-7a62-4cb9-b3fd-009ab91aa61d: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 16:48:33,845 - INFO - Progress Aphis gossypii: Test=61, Train=610, Val=60
+2026-05-09 16:48:37,561 - INFO - Progress Agrotis segetum: Test=61, Train=610, Val=60
+2026-05-09 16:48:41,533 - INFO - Progress Halyomorpha halys: Test=61, Train=610, Val=60
+2026-05-09 16:48:56,697 - INFO - Progress Calliptamus italicus: Test=61, Train=610, Val=60
+2026-05-09 16:49:07,565 - WARNING - Failed URL https://data.nhm.ac.uk/media/1d959b34-0f57-4cf9-949b-e06df7208c81: The read operation timed out. Trying next...
+2026-05-09 16:49:17,636 - WARNING - Failed URL https://data.nhm.ac.uk/media/c0af14d4-d1bf-4324-a32b-11573e9e7bc6: The read operation timed out. Trying next...
+2026-05-09 16:49:28,040 - WARNING - Failed URL https://data.nhm.ac.uk/media/31588753-4eb4-48be-a5e3-25173411e930: The read operation timed out. Trying next...
+2026-05-09 16:49:38,106 - WARNING - Failed URL https://data.nhm.ac.uk/media/2f7af86d-9bc5-43e7-a7de-d6f842d99d12: The read operation timed out. Trying next...
+2026-05-09 16:49:48,647 - WARNING - Failed URL https://data.nhm.ac.uk/media/e82ed062-a256-4091-93a2-661550754c34: The read operation timed out. Trying next...
+2026-05-09 16:49:59,930 - WARNING - Failed URL https://data.nhm.ac.uk/media/db9f63db-5ec4-410b-9527-e7d9d30316db: The read operation timed out. Trying next...
+2026-05-09 16:50:01,052 - INFO - Progress Eriosoma lanigerum: Test=61, Train=610, Val=60
+2026-05-09 16:50:07,238 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=61, Train=610, Val=60
+2026-05-09 16:50:19,448 - WARNING - Failed URL https://data.nhm.ac.uk/media/53b9ee31-44b7-4d1d-b48c-c1a974918412: The read operation timed out. Trying next...
+2026-05-09 16:50:20,723 - INFO - Progress Thrips tabaci (Lindeman): Test=61, Train=610, Val=60
+2026-05-09 16:50:27,245 - INFO - Progress Zabrus tenebrioides: Test=61, Train=610, Val=60
+2026-05-09 16:50:31,144 - INFO - Progress Hyalopterus pruni: Test=61, Train=610, Val=60
+2026-05-09 16:50:45,473 - INFO - Progress Locusta migratoria L: Test=61, Train=610, Val=60
+2026-05-09 16:50:59,828 - INFO - Progress Spodoptera exigua: Test=61, Train=610, Val=60
+2026-05-09 16:51:18,329 - INFO - Progress Delia platura: Test=61, Train=610, Val=60
+2026-05-09 16:51:30,898 - WARNING - Failed URL https://data.nhm.ac.uk/media/124622dc-05e9-4670-98cd-8f02ab7e3fe3: The read operation timed out. Trying next...
+2026-05-09 16:51:43,231 - WARNING - Failed URL https://data.nhm.ac.uk/media/546537ae-48ac-4942-98ac-a94632c7f0a0: The read operation timed out. Trying next...
+2026-05-09 16:51:54,187 - WARNING - Failed URL https://data.nhm.ac.uk/media/00ee0e34-1215-4825-8451-c255421334c8: The read operation timed out. Trying next...
+2026-05-09 16:52:04,235 - WARNING - Failed URL https://data.nhm.ac.uk/media/f58b3a7f-7566-46fe-8115-3b01e7f96243: The read operation timed out. Trying next...
+2026-05-09 16:52:10,488 - INFO - === Round 62/100 ===
+2026-05-09 16:52:25,394 - INFO - Progress Helicoverpa armigera: Test=62, Train=620, Val=61
+2026-05-09 16:52:38,448 - INFO - Progress Cydia pomonella: Test=62, Train=620, Val=61
+2026-05-09 16:52:51,775 - INFO - Progress Tetranychus_urticae: Test=62, Train=620, Val=61
+2026-05-09 16:52:53,401 - WARNING - Failed URL https://data.nhm.ac.uk/media/034ffec2-d7b3-49fa-91fc-d9637db267e0: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 16:52:56,606 - INFO - Progress Aphis gossypii: Test=62, Train=620, Val=61
+2026-05-09 16:52:59,701 - INFO - Progress Agrotis segetum: Test=62, Train=620, Val=61
+2026-05-09 16:53:03,103 - INFO - Progress Halyomorpha halys: Test=62, Train=620, Val=61
+2026-05-09 16:53:17,607 - INFO - Progress Calliptamus italicus: Test=62, Train=620, Val=61
+2026-05-09 16:53:21,330 - INFO - Progress Eriosoma lanigerum: Test=62, Train=620, Val=61
+2026-05-09 16:53:26,728 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=62, Train=620, Val=61
+2026-05-09 16:53:36,770 - WARNING - Failed URL https://data.nhm.ac.uk/media/4f03ea1c-e47c-4dc1-bf7f-04853bc90215: The read operation timed out. Trying next...
+2026-05-09 16:53:47,151 - WARNING - Failed URL https://data.nhm.ac.uk/media/c309b7d5-92fa-4971-a10d-26732b71bc6b: The read operation timed out. Trying next...
+2026-05-09 16:53:58,509 - WARNING - Failed URL https://data.nhm.ac.uk/media/2a763d79-0da8-446d-b69a-775a9d3ec707: The read operation timed out. Trying next...
+2026-05-09 16:54:09,520 - WARNING - Failed URL https://data.nhm.ac.uk/media/695b4bc1-1f08-4cbe-9a29-fd18db928d03: The read operation timed out. Trying next...
+2026-05-09 16:54:10,191 - INFO - Progress Thrips tabaci (Lindeman): Test=62, Train=620, Val=61
+2026-05-09 16:54:16,992 - INFO - Progress Zabrus tenebrioides: Test=62, Train=620, Val=61
+2026-05-09 16:54:20,745 - INFO - Progress Hyalopterus pruni: Test=62, Train=620, Val=61
+2026-05-09 16:54:38,382 - INFO - Progress Locusta migratoria L: Test=62, Train=620, Val=61
+2026-05-09 16:54:52,465 - INFO - Progress Spodoptera exigua: Test=62, Train=620, Val=61
+2026-05-09 16:55:17,870 - INFO - Progress Delia platura: Test=62, Train=620, Val=61
+2026-05-09 16:55:31,691 - INFO - === Round 63/100 ===
+2026-05-09 16:55:45,722 - INFO - Progress Helicoverpa armigera: Test=63, Train=630, Val=62
+2026-05-09 16:56:01,140 - INFO - Progress Cydia pomonella: Test=63, Train=630, Val=62
+2026-05-09 16:56:15,713 - INFO - Progress Tetranychus_urticae: Test=63, Train=630, Val=62
+2026-05-09 16:56:19,413 - INFO - Progress Aphis gossypii: Test=63, Train=630, Val=62
+2026-05-09 16:56:23,687 - INFO - Progress Agrotis segetum: Test=63, Train=630, Val=62
+2026-05-09 16:56:27,856 - INFO - Progress Halyomorpha halys: Test=63, Train=630, Val=62
+2026-05-09 16:56:42,348 - INFO - Progress Calliptamus italicus: Test=63, Train=630, Val=62
+2026-05-09 16:56:46,546 - INFO - Progress Eriosoma lanigerum: Test=63, Train=630, Val=62
+2026-05-09 16:56:52,722 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=63, Train=630, Val=62
+2026-05-09 16:56:55,915 - INFO - Progress Thrips tabaci (Lindeman): Test=63, Train=630, Val=62
+2026-05-09 16:57:03,629 - INFO - Progress Zabrus tenebrioides: Test=63, Train=630, Val=62
+2026-05-09 16:57:08,648 - INFO - Progress Hyalopterus pruni: Test=63, Train=630, Val=62
+2026-05-09 16:57:25,219 - INFO - Progress Locusta migratoria L: Test=63, Train=630, Val=62
+2026-05-09 16:57:39,415 - INFO - Progress Spodoptera exigua: Test=63, Train=630, Val=62
+2026-05-09 16:58:01,447 - INFO - Progress Delia platura: Test=63, Train=630, Val=62
+2026-05-09 16:58:14,872 - WARNING - Failed URL https://data.nhm.ac.uk/media/c017d1f9-b87f-4f88-b964-16bcf628f1ed: The read operation timed out. Trying next...
+2026-05-09 16:58:25,810 - INFO - === Round 64/100 ===
+2026-05-09 16:58:38,958 - WARNING - Failed URL https://data.nhm.ac.uk/media/71b30c13-2cdf-41fb-b0ae-65f00976811e: The read operation timed out. Trying next...
+2026-05-09 16:58:54,294 - WARNING - Failed URL https://data.nhm.ac.uk/media/b195ff92-41cf-427f-b22e-55bb33571287: The read operation timed out. Trying next...
+2026-05-09 16:58:55,541 - WARNING - Failed URL https://data.nhm.ac.uk/media/47008486-3b54-41a0-b2c8-6a7a6dabebb3: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 16:59:03,603 - INFO - Progress Helicoverpa armigera: Test=64, Train=640, Val=63
+2026-05-09 16:59:17,350 - INFO - Progress Cydia pomonella: Test=64, Train=640, Val=63
+2026-05-09 16:59:32,174 - INFO - Progress Tetranychus_urticae: Test=64, Train=640, Val=63
+2026-05-09 16:59:35,177 - WARNING - Failed URL https://data.nhm.ac.uk/media/791ee75f-f778-4f78-bd85-ab6d9d5f910d: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 16:59:37,466 - INFO - Progress Aphis gossypii: Test=64, Train=640, Val=63
+2026-05-09 16:59:40,705 - INFO - Progress Agrotis segetum: Test=64, Train=640, Val=63
+2026-05-09 16:59:43,356 - INFO - Progress Halyomorpha halys: Test=64, Train=640, Val=63
+2026-05-09 16:59:57,155 - INFO - Progress Calliptamus italicus: Test=64, Train=640, Val=63
+2026-05-09 17:00:00,869 - INFO - Progress Eriosoma lanigerum: Test=64, Train=640, Val=63
+2026-05-09 17:00:12,292 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=64, Train=640, Val=63
+2026-05-09 17:00:15,667 - INFO - Progress Thrips tabaci (Lindeman): Test=64, Train=640, Val=63
+2026-05-09 17:00:19,986 - INFO - Progress Zabrus tenebrioides: Test=64, Train=640, Val=63
+2026-05-09 17:00:23,462 - INFO - Progress Hyalopterus pruni: Test=64, Train=640, Val=63
+2026-05-09 17:00:37,701 - INFO - Progress Locusta migratoria L: Test=64, Train=640, Val=63
+2026-05-09 17:00:52,175 - INFO - Progress Spodoptera exigua: Test=64, Train=640, Val=63
+2026-05-09 17:01:16,521 - INFO - Progress Delia platura: Test=64, Train=640, Val=63
+2026-05-09 17:01:30,575 - INFO - === Round 65/100 ===
+2026-05-09 17:01:47,498 - INFO - Progress Helicoverpa armigera: Test=65, Train=650, Val=64
+2026-05-09 17:02:03,062 - INFO - Progress Cydia pomonella: Test=65, Train=650, Val=64
+2026-05-09 17:02:17,260 - INFO - Progress Tetranychus_urticae: Test=65, Train=650, Val=64
+2026-05-09 17:02:27,297 - WARNING - Failed URL https://data.nhm.ac.uk/media/9c5e933c-e6b6-49b6-adfd-e646add85a5c: The read operation timed out. Trying next...
+2026-05-09 17:02:37,343 - WARNING - Failed URL https://data.nhm.ac.uk/media/dd80406e-c036-44df-9ad1-2b6b5429966a: The read operation timed out. Trying next...
+2026-05-09 17:02:47,385 - WARNING - Failed URL https://data.nhm.ac.uk/media/005c841e-2fa5-40a8-9965-4bb3a9a4956c: The read operation timed out. Trying next...
+2026-05-09 17:02:50,662 - WARNING - Failed URL https://data.nhm.ac.uk/media/6ac1e9dd-79ea-47ae-9f99-b65f47f099ed: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 17:02:52,065 - INFO - Progress Aphis gossypii: Test=65, Train=650, Val=64
+2026-05-09 17:02:54,543 - INFO - Progress Agrotis segetum: Test=65, Train=650, Val=64
+2026-05-09 17:02:58,361 - INFO - Progress Halyomorpha halys: Test=65, Train=650, Val=64
+2026-05-09 17:03:09,645 - INFO - Progress Calliptamus italicus: Test=65, Train=650, Val=64
+2026-05-09 17:03:19,693 - WARNING - Failed URL https://data.nhm.ac.uk/media/dde490a0-d7af-44cc-a46a-c1daaa766acf: The read operation timed out. Trying next...
+2026-05-09 17:03:23,787 - INFO - Progress Eriosoma lanigerum: Test=65, Train=650, Val=64
+2026-05-09 17:03:34,887 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=65, Train=650, Val=64
+2026-05-09 17:03:38,178 - INFO - Progress Thrips tabaci (Lindeman): Test=65, Train=650, Val=64
+2026-05-09 17:03:48,611 - INFO - Progress Zabrus tenebrioides: Test=65, Train=650, Val=64
+2026-05-09 17:03:52,765 - INFO - Progress Hyalopterus pruni: Test=65, Train=650, Val=64
+2026-05-09 17:04:07,498 - INFO - Progress Locusta migratoria L: Test=65, Train=650, Val=64
+2026-05-09 17:04:22,133 - INFO - Progress Spodoptera exigua: Test=65, Train=650, Val=64
+2026-05-09 17:04:47,271 - INFO - Progress Delia platura: Test=65, Train=650, Val=64
+2026-05-09 17:05:02,064 - WARNING - Failed URL https://data.nhm.ac.uk/media/e65bebbd-bf40-427c-9a59-fb201197da80: The read operation timed out. Trying next...
+2026-05-09 17:05:13,666 - WARNING - Failed URL https://data.nhm.ac.uk/media/93e011de-9a7e-49ec-851c-48eb4b806e1a: The read operation timed out. Trying next...
+2026-05-09 17:05:21,079 - INFO - === Round 66/100 ===
+2026-05-09 17:05:34,342 - WARNING - Failed URL https://data.nhm.ac.uk/media/f2cf99f6-460e-49fd-8be4-db2401b48449: The read operation timed out. Trying next...
+2026-05-09 17:05:47,082 - INFO - Progress Helicoverpa armigera: Test=66, Train=660, Val=65
+2026-05-09 17:06:01,776 - INFO - Progress Cydia pomonella: Test=66, Train=660, Val=65
+2026-05-09 17:06:14,972 - INFO - Progress Tetranychus_urticae: Test=66, Train=660, Val=65
+2026-05-09 17:06:29,248 - WARNING - Failed URL https://data.nhm.ac.uk/media/62ec7f88-f520-408e-9363-c8714e8a37d1: The read operation timed out. Trying next...
+2026-05-09 17:06:30,704 - INFO - Progress Aphis gossypii: Test=66, Train=660, Val=65
+2026-05-09 17:06:34,139 - INFO - Progress Agrotis segetum: Test=66, Train=660, Val=65
+2026-05-09 17:06:37,371 - INFO - Progress Halyomorpha halys: Test=66, Train=660, Val=65
+2026-05-09 17:06:54,295 - INFO - Progress Calliptamus italicus: Test=66, Train=660, Val=65
+2026-05-09 17:06:57,989 - INFO - Progress Eriosoma lanigerum: Test=66, Train=660, Val=65
+2026-05-09 17:07:08,787 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=66, Train=660, Val=65
+2026-05-09 17:07:18,858 - WARNING - Failed URL https://data.nhm.ac.uk/media/20e6f3fb-efdf-4c4a-a449-8b8a6d59b468: The read operation timed out. Trying next...
+2026-05-09 17:07:22,567 - INFO - Progress Thrips tabaci (Lindeman): Test=66, Train=660, Val=65
+2026-05-09 17:07:31,895 - INFO - Progress Zabrus tenebrioides: Test=66, Train=660, Val=65
+2026-05-09 17:07:48,727 - WARNING - Failed URL https://data.nhm.ac.uk/media/a6bd42d9-0d6a-4467-a3ba-bbba04a80b2b: The read operation timed out. Trying next...
+2026-05-09 17:07:49,119 - INFO - Progress Hyalopterus pruni: Test=66, Train=660, Val=65
+2026-05-09 17:08:07,116 - INFO - Progress Locusta migratoria L: Test=66, Train=660, Val=65
+2026-05-09 17:08:22,249 - INFO - Progress Spodoptera exigua: Test=66, Train=660, Val=65
+2026-05-09 17:08:44,703 - INFO - Progress Delia platura: Test=66, Train=660, Val=65
+2026-05-09 17:09:00,429 - INFO - === Round 67/100 ===
+2026-05-09 17:09:18,017 - INFO - Progress Helicoverpa armigera: Test=67, Train=670, Val=66
+2026-05-09 17:09:24,431 - INFO - Progress Cydia pomonella: Test=67, Train=670, Val=66
+2026-05-09 17:09:38,332 - INFO - Progress Tetranychus_urticae: Test=67, Train=670, Val=66
+2026-05-09 17:09:41,814 - INFO - Progress Aphis gossypii: Test=67, Train=670, Val=66
+2026-05-09 17:09:45,660 - INFO - Progress Agrotis segetum: Test=67, Train=670, Val=66
+2026-05-09 17:09:48,992 - INFO - Progress Halyomorpha halys: Test=67, Train=670, Val=66
+2026-05-09 17:10:06,138 - INFO - Progress Calliptamus italicus: Test=67, Train=670, Val=66
+2026-05-09 17:10:10,055 - INFO - Progress Eriosoma lanigerum: Test=67, Train=670, Val=66
+2026-05-09 17:10:16,973 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=67, Train=670, Val=66
+2026-05-09 17:10:20,337 - INFO - Progress Thrips tabaci (Lindeman): Test=67, Train=670, Val=66
+2026-05-09 17:10:34,230 - INFO - Progress Zabrus tenebrioides: Test=67, Train=670, Val=66
+2026-05-09 17:10:44,741 - WARNING - Failed URL https://data.nhm.ac.uk/media/8a813b9a-315f-4b35-9d3d-a4998d4bffcb: The read operation timed out. Trying next...
+2026-05-09 17:10:48,311 - INFO - Progress Hyalopterus pruni: Test=67, Train=670, Val=66
+2026-05-09 17:11:03,726 - INFO - Progress Locusta migratoria L: Test=67, Train=670, Val=66
+2026-05-09 17:11:19,242 - INFO - Progress Spodoptera exigua: Test=67, Train=670, Val=66
+2026-05-09 17:11:46,633 - INFO - Progress Delia platura: Test=67, Train=670, Val=66
+2026-05-09 17:11:51,371 - WARNING - Failed URL https://6.ilstatic.hu/images/2017-03/r392119294032454_293.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 17:12:03,335 - INFO - === Round 68/100 ===
+2026-05-09 17:12:18,415 - WARNING - Failed URL https://data.nhm.ac.uk/media/e8792ebe-5d10-43d2-85ae-4d61853a622a: The read operation timed out. Trying next...
+2026-05-09 17:12:33,103 - INFO - Progress Helicoverpa armigera: Test=68, Train=680, Val=67
+2026-05-09 17:12:40,283 - INFO - Progress Cydia pomonella: Test=68, Train=680, Val=67
+2026-05-09 17:12:52,373 - INFO - Progress Tetranychus_urticae: Test=68, Train=680, Val=67
+2026-05-09 17:12:54,898 - WARNING - Failed URL https://data.nhm.ac.uk/media/d70ac95e-8a87-4296-b6bb-5b6d053148d3: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 17:12:58,271 - INFO - Progress Aphis gossypii: Test=68, Train=680, Val=67
+2026-05-09 17:13:02,776 - INFO - Progress Agrotis segetum: Test=68, Train=680, Val=67
+2026-05-09 17:13:06,293 - INFO - Progress Halyomorpha halys: Test=68, Train=680, Val=67
+2026-05-09 17:13:14,493 - INFO - Progress Calliptamus italicus: Test=68, Train=680, Val=67
+2026-05-09 17:13:25,002 - INFO - Progress Eriosoma lanigerum: Test=68, Train=680, Val=67
+2026-05-09 17:13:31,554 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=68, Train=680, Val=67
+2026-05-09 17:13:36,005 - INFO - Progress Thrips tabaci (Lindeman): Test=68, Train=680, Val=67
+2026-05-09 17:13:43,313 - INFO - Progress Zabrus tenebrioides: Test=68, Train=680, Val=67
+2026-05-09 17:13:50,737 - INFO - Progress Hyalopterus pruni: Test=68, Train=680, Val=67
+2026-05-09 17:14:12,598 - INFO - Progress Locusta migratoria L: Test=68, Train=680, Val=67
+2026-05-09 17:14:28,066 - INFO - Progress Spodoptera exigua: Test=68, Train=680, Val=67
+2026-05-09 17:14:56,760 - INFO - Progress Delia platura: Test=68, Train=680, Val=67
+2026-05-09 17:15:07,976 - INFO - === Round 69/100 ===
+2026-05-09 17:15:23,650 - INFO - Progress Helicoverpa armigera: Test=69, Train=690, Val=68
+2026-05-09 17:15:37,509 - INFO - Progress Cydia pomonella: Test=69, Train=690, Val=68
+2026-05-09 17:15:54,813 - INFO - Progress Tetranychus_urticae: Test=69, Train=690, Val=68
+2026-05-09 17:15:58,525 - INFO - Progress Aphis gossypii: Test=69, Train=690, Val=68
+2026-05-09 17:16:02,423 - INFO - Progress Agrotis segetum: Test=69, Train=690, Val=68
+2026-05-09 17:16:05,927 - INFO - Progress Halyomorpha halys: Test=69, Train=690, Val=68
+2026-05-09 17:16:13,738 - INFO - Progress Calliptamus italicus: Test=69, Train=690, Val=68
+2026-05-09 17:16:23,819 - WARNING - Failed URL https://data.nhm.ac.uk/media/b502cc9d-fbf7-429b-9f77-865e6e55381e: The read operation timed out. Trying next...
+2026-05-09 17:16:33,889 - WARNING - Failed URL https://data.nhm.ac.uk/media/ee5fdf88-8b78-478a-983b-bf20e0202085: The read operation timed out. Trying next...
+2026-05-09 17:16:43,961 - WARNING - Failed URL https://data.nhm.ac.uk/media/747b1753-f11a-4371-97a2-b0e39344f26b: The read operation timed out. Trying next...
+2026-05-09 17:16:54,018 - WARNING - Failed URL https://data.nhm.ac.uk/media/5cc8ba0e-b27d-4616-af95-ef7b509dc769: The read operation timed out. Trying next...
+2026-05-09 17:17:04,491 - WARNING - Failed URL https://data.nhm.ac.uk/media/d219f5a6-09cf-466a-beda-058c875de62b: The read operation timed out. Trying next...
+2026-05-09 17:17:14,921 - WARNING - Failed URL https://data.nhm.ac.uk/media/ec306189-6233-4c38-90e3-731253151a25: The read operation timed out. Trying next...
+2026-05-09 17:17:18,072 - INFO - Progress Eriosoma lanigerum: Test=69, Train=690, Val=68
+2026-05-09 17:17:22,306 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=69, Train=690, Val=68
+2026-05-09 17:17:25,665 - INFO - Progress Thrips tabaci (Lindeman): Test=69, Train=690, Val=68
+2026-05-09 17:17:41,223 - INFO - Progress Zabrus tenebrioides: Test=69, Train=690, Val=68
+2026-05-09 17:17:45,002 - INFO - Progress Hyalopterus pruni: Test=69, Train=690, Val=68
+2026-05-09 17:17:59,760 - INFO - Progress Locusta migratoria L: Test=69, Train=690, Val=68
+2026-05-09 17:18:14,316 - INFO - Progress Spodoptera exigua: Test=69, Train=690, Val=68
+2026-05-09 17:18:35,801 - INFO - Progress Delia platura: Test=69, Train=690, Val=68
+2026-05-09 17:18:51,316 - WARNING - Failed URL https://data.nhm.ac.uk/media/01890199-0aaf-45bc-8fa8-2da05028af1e: The read operation timed out. Trying next...
+2026-05-09 17:19:02,612 - WARNING - Failed URL https://data.nhm.ac.uk/media/84862503-64ad-4bb8-b9fc-554c56cb5bf2: The read operation timed out. Trying next...
+2026-05-09 17:19:08,926 - INFO - === Round 70/100 ===
+2026-05-09 17:19:25,454 - WARNING - Failed URL https://data.nhm.ac.uk/media/fc29394d-29cc-4043-a104-cc9dc251da49: The read operation timed out. Trying next...
+2026-05-09 17:19:37,228 - WARNING - Failed URL https://data.nhm.ac.uk/media/fa761597-a62f-4963-b565-b6a6f455cd94: The read operation timed out. Trying next...
+2026-05-09 17:19:49,229 - INFO - Progress Helicoverpa armigera: Test=70, Train=700, Val=69
+2026-05-09 17:20:02,859 - INFO - Progress Cydia pomonella: Test=70, Train=700, Val=69
+2026-05-09 17:20:15,343 - INFO - Progress Tetranychus_urticae: Test=70, Train=700, Val=69
+2026-05-09 17:20:18,990 - INFO - Progress Aphis gossypii: Test=70, Train=700, Val=69
+2026-05-09 17:20:22,585 - INFO - Progress Agrotis segetum: Test=70, Train=700, Val=69
+2026-05-09 17:20:26,334 - INFO - Progress Halyomorpha halys: Test=70, Train=700, Val=69
+2026-05-09 17:20:34,497 - INFO - Progress Calliptamus italicus: Test=70, Train=700, Val=69
+2026-05-09 17:20:36,111 - WARNING - Failed URL https://data.nhm.ac.uk/media/70a05139-e396-4e0b-b099-0a66ed8d9f13: HTTP Error 503: Service Unavailable. Trying next...
+2026-05-09 17:20:47,097 - WARNING - Failed URL https://data.nhm.ac.uk/media/7c9713a1-335d-44f9-91cc-4a2dd00e94c9: The read operation timed out. Trying next...
+2026-05-09 17:20:49,493 - INFO - Progress Eriosoma lanigerum: Test=70, Train=700, Val=69
+2026-05-09 17:21:02,096 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=70, Train=700, Val=69
+2026-05-09 17:21:12,519 - WARNING - Failed URL https://data.nhm.ac.uk/media/f4e9ee07-1e10-4ca4-90d3-77d3e9c60bbf: The read operation timed out. Trying next...
+2026-05-09 17:21:23,279 - WARNING - Failed URL https://data.nhm.ac.uk/media/38efe86a-6779-42a8-83ff-44391c03fde5: The read operation timed out. Trying next...
+2026-05-09 17:21:33,999 - WARNING - Failed URL https://data.nhm.ac.uk/media/e999684d-0f8f-4ed7-98d1-df986836a5db: The read operation timed out. Trying next...
+2026-05-09 17:21:44,073 - WARNING - Failed URL https://data.nhm.ac.uk/media/f83b5841-c1f6-4928-ac9d-9235754acadf: The read operation timed out. Trying next...
+2026-05-09 17:21:45,932 - INFO - Progress Thrips tabaci (Lindeman): Test=70, Train=700, Val=69
+2026-05-09 17:21:53,740 - INFO - Progress Zabrus tenebrioides: Test=70, Train=700, Val=69
+2026-05-09 17:22:00,034 - INFO - Progress Hyalopterus pruni: Test=70, Train=700, Val=69
+2026-05-09 17:22:15,656 - INFO - Progress Locusta migratoria L: Test=70, Train=700, Val=69
+2026-05-09 17:22:30,627 - INFO - Progress Spodoptera exigua: Test=70, Train=700, Val=69
+2026-05-09 17:23:03,357 - INFO - Progress Delia platura: Test=70, Train=700, Val=69
+2026-05-09 17:23:17,163 - WARNING - Failed URL https://data.nhm.ac.uk/media/15e2c5e9-97de-4ce5-a015-1da8d005b0a2: The read operation timed out. Trying next...
+2026-05-09 17:23:27,217 - WARNING - Failed URL https://data.nhm.ac.uk/media/ccaf439e-e6b2-422c-94d0-4e0fd18350e1: The read operation timed out. Trying next...
+2026-05-09 17:23:35,256 - INFO - === Round 71/100 ===
+2026-05-09 17:23:49,833 - WARNING - Failed URL https://data.nhm.ac.uk/media/5eb3b5d8-437f-419c-ad86-2a23c71c2061: The read operation timed out. Trying next...
+2026-05-09 17:23:59,896 - WARNING - Failed URL https://data.nhm.ac.uk/media/c108fca6-4011-454b-b512-5343b027b3b7: The read operation timed out. Trying next...
+2026-05-09 17:24:09,940 - WARNING - Failed URL https://data.nhm.ac.uk/media/df9e7a1f-0f3b-440a-91c0-4a96912bad72: The read operation timed out. Trying next...
+2026-05-09 17:24:20,699 - INFO - Progress Helicoverpa armigera: Test=71, Train=710, Val=70
+2026-05-09 17:24:35,170 - INFO - Progress Cydia pomonella: Test=71, Train=710, Val=70
+2026-05-09 17:24:43,563 - INFO - Progress Tetranychus_urticae: Test=71, Train=710, Val=70
+2026-05-09 17:24:54,726 - WARNING - Failed URL https://data.nhm.ac.uk/media/fefd0361-454f-4d4a-877b-ee844f8f26bf: The read operation timed out. Trying next...
+2026-05-09 17:25:06,156 - WARNING - Failed URL https://data.nhm.ac.uk/media/59cefb5d-a531-4d57-b322-d5053b6cb473: The read operation timed out. Trying next...
+2026-05-09 17:25:07,316 - INFO - Progress Aphis gossypii: Test=71, Train=710, Val=70
+2026-05-09 17:25:10,434 - INFO - Progress Agrotis segetum: Test=71, Train=710, Val=70
+2026-05-09 17:25:13,862 - INFO - Progress Halyomorpha halys: Test=71, Train=710, Val=70
+2026-05-09 17:25:22,493 - INFO - Progress Calliptamus italicus: Test=71, Train=710, Val=70
+2026-05-09 17:25:34,188 - WARNING - Failed URL https://data.nhm.ac.uk/media/08c8402b-2d93-49f9-8408-daefba81d28f: The read operation timed out. Trying next...
+2026-05-09 17:25:44,234 - WARNING - Failed URL https://data.nhm.ac.uk/media/e15274b5-70d1-450c-a90e-3238b2b03915: The read operation timed out. Trying next...
+2026-05-09 17:25:54,650 - WARNING - Failed URL https://data.nhm.ac.uk/media/1021dbf1-2e13-480c-9a68-eb4fd6de6772: The read operation timed out. Trying next...
+2026-05-09 17:26:04,725 - WARNING - Failed URL https://data.nhm.ac.uk/media/d8cc1031-5b40-431c-b954-08bc24cc7ba6: The read operation timed out. Trying next...
+2026-05-09 17:26:14,775 - WARNING - Failed URL https://data.nhm.ac.uk/media/cd10016a-b841-4b0c-b968-4d763c8ed7e1: The read operation timed out. Trying next...
+2026-05-09 17:26:16,949 - INFO - Progress Eriosoma lanigerum: Test=71, Train=710, Val=70
+2026-05-09 17:26:27,923 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=71, Train=710, Val=70
+2026-05-09 17:26:32,136 - INFO - Progress Thrips tabaci (Lindeman): Test=71, Train=710, Val=70
+2026-05-09 17:26:39,263 - INFO - Progress Zabrus tenebrioides: Test=71, Train=710, Val=70
+2026-05-09 17:26:43,316 - INFO - Progress Hyalopterus pruni: Test=71, Train=710, Val=70
+2026-05-09 17:26:57,972 - INFO - Progress Locusta migratoria L: Test=71, Train=710, Val=70
+2026-05-09 17:27:12,895 - INFO - Progress Spodoptera exigua: Test=71, Train=710, Val=70
+2026-05-09 17:27:36,582 - INFO - Progress Delia platura: Test=71, Train=710, Val=70
+2026-05-09 17:27:50,812 - WARNING - Failed URL https://data.nhm.ac.uk/media/f797addc-9150-416c-99af-cfef4db27685: The read operation timed out. Trying next...
+2026-05-09 17:28:02,323 - WARNING - Failed URL https://data.nhm.ac.uk/media/68bcbde1-bf7b-40bb-94be-d72002dd4cc6: The read operation timed out. Trying next...
+2026-05-09 17:28:13,604 - WARNING - Failed URL https://data.nhm.ac.uk/media/260e1b4d-bec8-4dce-87ca-cf0dce892412: The read operation timed out. Trying next...
+2026-05-09 17:28:17,775 - INFO - === Round 72/100 ===
+2026-05-09 17:28:32,202 - WARNING - Failed URL https://data.nhm.ac.uk/media/76662c03-c5ff-4b8d-b10e-e531aa93896c: The read operation timed out. Trying next...
+2026-05-09 17:28:42,485 - INFO - Progress Helicoverpa armigera: Test=72, Train=720, Val=71
+2026-05-09 17:28:56,821 - INFO - Progress Cydia pomonella: Test=72, Train=720, Val=71
+2026-05-09 17:29:05,066 - INFO - Progress Tetranychus_urticae: Test=72, Train=720, Val=71
+2026-05-09 17:29:08,785 - INFO - Progress Aphis gossypii: Test=72, Train=720, Val=71
+2026-05-09 17:29:12,726 - INFO - Progress Agrotis segetum: Test=72, Train=720, Val=71
+2026-05-09 17:29:15,996 - INFO - Progress Halyomorpha halys: Test=72, Train=720, Val=71
+2026-05-09 17:29:23,551 - INFO - Progress Calliptamus italicus: Test=72, Train=720, Val=71
+2026-05-09 17:29:27,408 - INFO - Progress Eriosoma lanigerum: Test=72, Train=720, Val=71
+2026-05-09 17:29:38,197 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=72, Train=720, Val=71
+2026-05-09 17:29:48,599 - WARNING - Failed URL https://data.nhm.ac.uk/media/da9a71b2-d69a-4114-b6a8-7f15fbdf62df: The read operation timed out. Trying next...
+2026-05-09 17:29:59,666 - WARNING - Failed URL https://data.nhm.ac.uk/media/fb9b4aac-6ab1-46ff-98cf-33e0f90addc0: The read operation timed out. Trying next...
+2026-05-09 17:30:10,450 - WARNING - Failed URL https://data.nhm.ac.uk/media/c52357f5-ea16-4d3b-aa65-a23a0dfd2a9a: The read operation timed out. Trying next...
+2026-05-09 17:30:11,841 - INFO - Progress Thrips tabaci (Lindeman): Test=72, Train=720, Val=71
+2026-05-09 17:30:25,272 - INFO - Progress Zabrus tenebrioides: Test=72, Train=720, Val=71
+2026-05-09 17:30:35,681 - WARNING - Failed URL https://data.nhm.ac.uk/media/8be58660-2515-41a7-9278-b7c25ec9d5df: The read operation timed out. Trying next...
+2026-05-09 17:30:45,933 - WARNING - Failed URL https://data.nhm.ac.uk/media/595c0056-33c0-4dbc-baf0-84876b9b0740: The read operation timed out. Trying next...
+2026-05-09 17:30:59,343 - WARNING - Failed URL https://data.nhm.ac.uk/media/9e7dfda4-846d-4058-8c60-282cd4bcf5ad: The read operation timed out. Trying next...
+2026-05-09 17:30:59,700 - INFO - Progress Hyalopterus pruni: Test=72, Train=720, Val=71
+2026-05-09 17:31:14,063 - INFO - Progress Locusta migratoria L: Test=72, Train=720, Val=71
+2026-05-09 17:31:32,138 - INFO - Progress Spodoptera exigua: Test=72, Train=720, Val=71
+2026-05-09 17:31:56,131 - INFO - Progress Delia platura: Test=72, Train=720, Val=71
+2026-05-09 17:32:10,672 - INFO - === Round 73/100 ===
+2026-05-09 17:32:30,222 - INFO - Progress Helicoverpa armigera: Test=73, Train=730, Val=72
+2026-05-09 17:32:44,819 - INFO - Progress Cydia pomonella: Test=73, Train=730, Val=72
+2026-05-09 17:32:53,082 - INFO - Progress Tetranychus_urticae: Test=73, Train=730, Val=72
+2026-05-09 17:32:56,722 - INFO - Progress Aphis gossypii: Test=73, Train=730, Val=72
+2026-05-09 17:32:59,651 - INFO - Progress Agrotis segetum: Test=73, Train=730, Val=72
+2026-05-09 17:33:02,889 - INFO - Progress Halyomorpha halys: Test=73, Train=730, Val=72
+2026-05-09 17:33:10,094 - INFO - Progress Calliptamus italicus: Test=73, Train=730, Val=72
+2026-05-09 17:33:23,317 - WARNING - Failed URL https://data.nhm.ac.uk/media/df122f1e-9f8c-40c6-b080-32c95bcb1e82: The read operation timed out. Trying next...
+2026-05-09 17:33:24,273 - INFO - Progress Eriosoma lanigerum: Test=73, Train=730, Val=72
+2026-05-09 17:33:35,125 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=73, Train=730, Val=72
+2026-05-09 17:33:39,300 - INFO - Progress Thrips tabaci (Lindeman): Test=73, Train=730, Val=72
+2026-05-09 17:33:53,439 - INFO - Progress Zabrus tenebrioides: Test=73, Train=730, Val=72
+2026-05-09 17:33:57,119 - INFO - Progress Hyalopterus pruni: Test=73, Train=730, Val=72
+2026-05-09 17:34:11,231 - INFO - Progress Locusta migratoria L: Test=73, Train=730, Val=72
+2026-05-09 17:34:25,098 - INFO - Progress Spodoptera exigua: Test=73, Train=730, Val=72
+2026-05-09 17:34:45,793 - INFO - Progress Delia platura: Test=73, Train=730, Val=72
+2026-05-09 17:35:03,467 - WARNING - Failed URL https://data.nhm.ac.uk/media/fabfc85e-34fc-4c7d-9a94-9ac950fd1c95: The read operation timed out. Trying next...
+2026-05-09 17:35:08,495 - INFO - === Round 74/100 ===
+2026-05-09 17:35:25,508 - WARNING - Failed URL https://data.nhm.ac.uk/media/5e99afd5-cde9-49a8-800e-fc8bdf34abe9: The read operation timed out. Trying next...
+2026-05-09 17:35:36,206 - INFO - Progress Helicoverpa armigera: Test=74, Train=740, Val=73
+2026-05-09 17:35:49,280 - INFO - Progress Cydia pomonella: Test=74, Train=740, Val=73
+2026-05-09 17:36:00,691 - INFO - Progress Tetranychus_urticae: Test=74, Train=740, Val=73
+2026-05-09 17:36:14,380 - WARNING - Failed URL https://data.nhm.ac.uk/media/87602bf4-9fb0-4ea2-8346-585b22451098: The read operation timed out. Trying next...
+2026-05-09 17:36:15,386 - INFO - Progress Aphis gossypii: Test=74, Train=740, Val=73
+2026-05-09 17:36:18,822 - INFO - Progress Agrotis segetum: Test=74, Train=740, Val=73
+2026-05-09 17:36:21,923 - INFO - Progress Halyomorpha halys: Test=74, Train=740, Val=73
+2026-05-09 17:36:29,715 - INFO - Progress Calliptamus italicus: Test=74, Train=740, Val=73
+2026-05-09 18:30:35,570 - INFO - Starting Dataset Build (Resume Optimized)...
+2026-05-09 18:30:36,113 - INFO - Selected 15 classes.
+2026-05-09 18:30:51,869 - INFO - === Round 1/100 ===
+2026-05-09 18:30:52,359 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/76856/5f5a6fe63c56a/pestfagerfly_revtangen_20200829_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:30:52,740 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/22427/92840/66e87f8e032e8/p9070387.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:30:53,071 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7773/50218/57d7f0ac5bce4/helicoverpa_armigera__pestfagerfly_-1.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:30:53,403 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/18394/89980/6513d895a8b8f/_e1a0884-cr3_web.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:30:53,765 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/50227/57d857e6e7206/pestfagerfly_revtangen_20160913_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:30:54,127 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/66307/5bb0d38a139da/pestfagerfly_revtangen_20160922_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:30:54,430 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/50305/57dafc78674b4/pestfagerfly_revtangen_20160915_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:30:54,741 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7125/4554/4989e3afd6372/1.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:30:55,100 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/55919/588cf97492b10/pestfagerfly_revtangen_20160919_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:34:29,338 - INFO - Starting Dataset Build (Resume Optimized)...
+2026-05-09 18:34:29,347 - INFO - Selected 15 classes.
+2026-05-09 18:34:44,111 - INFO - === Round 87/100 ===
+2026-05-09 18:34:57,701 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/76856/5f5a6fe63c56a/pestfagerfly_revtangen_20200829_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:34:58,040 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/22427/92840/66e87f8e032e8/p9070387.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:34:58,373 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7773/50218/57d7f0ac5bce4/helicoverpa_armigera__pestfagerfly_-1.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:34:58,728 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/18394/89980/6513d895a8b8f/_e1a0884-cr3_web.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:34:59,096 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/50227/57d857e6e7206/pestfagerfly_revtangen_20160913_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:34:59,441 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/66307/5bb0d38a139da/pestfagerfly_revtangen_20160922_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:34:59,786 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/50305/57dafc78674b4/pestfagerfly_revtangen_20160915_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:35:00,143 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7125/4554/4989e3afd6372/1.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:35:00,490 - WARNING - Failed URL https://www.miljolare.no/innsendt/bilder/7112/55919/588cf97492b10/pestfagerfly_revtangen_20160919_beh150.jpg: HTTP Error 403: Forbidden. Trying next...
+2026-05-09 18:35:03,288 - INFO - Progress Helicoverpa armigera: Test=87, Train=860, Val=84
+2026-05-09 18:35:15,407 - INFO - Progress Cydia pomonella: Test=87, Train=852, Val=84
+2026-05-09 18:35:31,421 - INFO - Progress Tetranychus_urticae: Test=87, Train=851, Val=84
+2026-05-09 18:35:47,213 - INFO - Progress Aphis gossypii: Test=87, Train=851, Val=84
+2026-05-09 18:36:02,811 - INFO - Progress Agrotis segetum: Test=87, Train=851, Val=84
+2026-05-09 18:36:05,248 - INFO - Progress Halyomorpha halys: Test=87, Train=851, Val=84
+2026-05-09 18:36:20,840 - INFO - Progress Calliptamus italicus: Test=87, Train=851, Val=84
+2026-05-09 18:36:36,595 - INFO - Progress Eriosoma lanigerum: Test=87, Train=851, Val=84
+2026-05-09 18:36:48,572 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=87, Train=851, Val=84
+2026-05-09 18:37:05,867 - INFO - Progress Thrips tabaci (Lindeman): Test=87, Train=851, Val=84
+2026-05-09 18:37:17,980 - INFO - Progress Zabrus tenebrioides: Test=87, Train=851, Val=84
+2026-05-09 18:37:32,887 - INFO - Progress Hyalopterus pruni: Test=87, Train=851, Val=84
+2026-05-09 18:37:46,660 - INFO - Progress Locusta migratoria L: Test=87, Train=851, Val=84
+2026-05-09 18:38:01,723 - INFO - Progress Spodoptera exigua: Test=87, Train=852, Val=84
+2026-05-09 18:38:05,275 - INFO - Progress Delia platura: Test=87, Train=851, Val=84
+2026-05-09 18:38:23,306 - INFO - === Round 88/100 ===
+2026-05-09 18:38:44,405 - INFO - Progress Helicoverpa armigera: Test=88, Train=870, Val=85
+2026-05-09 18:38:57,092 - INFO - Progress Cydia pomonella: Test=88, Train=862, Val=85
+2026-05-09 18:39:11,910 - INFO - Progress Tetranychus_urticae: Test=88, Train=861, Val=85
+2026-05-09 18:39:27,321 - INFO - Progress Aphis gossypii: Test=88, Train=861, Val=85
+2026-05-09 18:39:43,442 - INFO - Progress Agrotis segetum: Test=88, Train=861, Val=85
+2026-05-09 18:39:45,533 - INFO - Progress Halyomorpha halys: Test=88, Train=861, Val=85
+2026-05-09 18:39:58,886 - INFO - Progress Calliptamus italicus: Test=88, Train=861, Val=85
+2026-05-09 18:40:14,834 - INFO - Progress Eriosoma lanigerum: Test=88, Train=861, Val=85
+2026-05-09 18:40:30,343 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=88, Train=861, Val=85
+2026-05-09 18:40:42,734 - INFO - Progress Thrips tabaci (Lindeman): Test=88, Train=861, Val=85
+2026-05-09 18:40:59,378 - INFO - Progress Zabrus tenebrioides: Test=88, Train=861, Val=85
+2026-05-09 18:41:11,473 - INFO - Progress Hyalopterus pruni: Test=88, Train=861, Val=85
+2026-05-09 18:41:27,863 - INFO - Progress Locusta migratoria L: Test=88, Train=861, Val=85
+2026-05-09 18:41:44,196 - INFO - Progress Spodoptera exigua: Test=88, Train=862, Val=85
+2026-05-09 18:41:47,815 - INFO - Progress Delia platura: Test=88, Train=861, Val=85
+2026-05-09 18:42:06,866 - INFO - === Round 89/100 ===
+2026-05-09 18:42:28,499 - INFO - Progress Helicoverpa armigera: Test=89, Train=880, Val=86
+2026-05-09 18:42:43,451 - INFO - Progress Cydia pomonella: Test=89, Train=872, Val=86
+2026-05-09 18:42:59,008 - INFO - Progress Tetranychus_urticae: Test=89, Train=871, Val=86
+2026-05-09 18:43:16,927 - INFO - Progress Aphis gossypii: Test=89, Train=871, Val=86
+2026-05-09 18:43:33,510 - INFO - Progress Agrotis segetum: Test=89, Train=871, Val=86
+2026-05-09 18:43:36,695 - INFO - Progress Halyomorpha halys: Test=89, Train=871, Val=86
+2026-05-09 18:43:53,228 - INFO - Progress Calliptamus italicus: Test=89, Train=871, Val=86
+2026-05-09 18:44:09,697 - INFO - Progress Eriosoma lanigerum: Test=89, Train=871, Val=86
+2026-05-09 18:44:22,005 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=89, Train=871, Val=86
+2026-05-09 18:45:03,298 - INFO - Progress Thrips tabaci (Lindeman): Test=89, Train=871, Val=86
+2026-05-09 18:45:17,132 - INFO - Progress Zabrus tenebrioides: Test=89, Train=871, Val=86
+2026-05-09 18:45:29,437 - INFO - Progress Hyalopterus pruni: Test=89, Train=871, Val=86
+2026-05-09 18:45:45,771 - INFO - Progress Locusta migratoria L: Test=89, Train=871, Val=86
+2026-05-09 18:46:02,366 - INFO - Progress Spodoptera exigua: Test=89, Train=872, Val=86
+2026-05-09 18:46:16,444 - INFO - Progress Delia platura: Test=89, Train=871, Val=86
+2026-05-09 18:46:44,428 - INFO - === Round 90/100 ===
+2026-05-09 18:47:17,316 - INFO - Progress Helicoverpa armigera: Test=90, Train=890, Val=87
+2026-05-09 18:47:32,205 - INFO - Progress Cydia pomonella: Test=90, Train=882, Val=87
+2026-05-09 18:47:43,850 - INFO - Progress Tetranychus_urticae: Test=90, Train=881, Val=87
+2026-05-09 18:47:58,746 - INFO - Progress Aphis gossypii: Test=90, Train=881, Val=87
+2026-05-09 18:48:17,182 - INFO - Progress Agrotis segetum: Test=90, Train=881, Val=87
+2026-05-09 18:48:19,796 - INFO - Progress Halyomorpha halys: Test=90, Train=881, Val=87
+2026-05-09 18:48:34,299 - INFO - Progress Calliptamus italicus: Test=90, Train=881, Val=87
+2026-05-09 18:48:49,221 - INFO - Progress Eriosoma lanigerum: Test=90, Train=881, Val=87
+2026-05-09 18:49:00,682 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=90, Train=881, Val=87
+2026-05-09 18:49:37,899 - INFO - Progress Thrips tabaci (Lindeman): Test=90, Train=881, Val=87
+2026-05-09 18:49:53,184 - INFO - Progress Zabrus tenebrioides: Test=90, Train=881, Val=87
+2026-05-09 18:50:02,008 - INFO - Progress Hyalopterus pruni: Test=90, Train=881, Val=87
+2026-05-09 18:50:17,436 - INFO - Progress Locusta migratoria L: Test=90, Train=881, Val=87
+2026-05-09 18:50:34,136 - INFO - Progress Spodoptera exigua: Test=90, Train=882, Val=87
+2026-05-09 18:50:55,276 - INFO - Progress Delia platura: Test=90, Train=881, Val=87
+2026-05-09 18:51:13,737 - INFO - === Round 91/100 ===
+2026-05-09 18:51:37,980 - INFO - Progress Helicoverpa armigera: Test=91, Train=900, Val=88
+2026-05-09 18:51:48,148 - INFO - Progress Cydia pomonella: Test=91, Train=892, Val=88
+2026-05-09 18:52:01,784 - INFO - Progress Tetranychus_urticae: Test=91, Train=891, Val=88
+2026-05-09 18:52:13,642 - INFO - Progress Aphis gossypii: Test=91, Train=891, Val=88
+2026-05-09 18:52:28,743 - INFO - Progress Agrotis segetum: Test=91, Train=891, Val=88
+2026-05-09 18:52:31,146 - INFO - Progress Halyomorpha halys: Test=91, Train=891, Val=88
+2026-05-09 18:52:48,441 - INFO - Progress Calliptamus italicus: Test=91, Train=891, Val=88
+2026-05-09 18:53:02,794 - INFO - Progress Eriosoma lanigerum: Test=91, Train=891, Val=88
+2026-05-09 18:53:12,710 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=91, Train=891, Val=88
+2026-05-09 18:53:38,164 - INFO - Progress Thrips tabaci (Lindeman): Test=91, Train=891, Val=88
+2026-05-09 18:53:49,198 - INFO - Progress Zabrus tenebrioides: Test=91, Train=891, Val=88
+2026-05-09 18:53:59,524 - INFO - Progress Hyalopterus pruni: Test=91, Train=891, Val=88
+2026-05-09 18:54:17,074 - INFO - Progress Locusta migratoria L: Test=91, Train=891, Val=88
+2026-05-09 18:54:32,982 - INFO - Progress Spodoptera exigua: Test=91, Train=892, Val=88
+2026-05-09 18:54:51,681 - INFO - Progress Delia platura: Test=91, Train=891, Val=88
+2026-05-09 18:55:11,436 - INFO - === Round 92/100 ===
+2026-05-09 18:55:34,378 - INFO - Progress Helicoverpa armigera: Test=92, Train=910, Val=89
+2026-05-09 18:55:48,890 - INFO - Progress Cydia pomonella: Test=92, Train=902, Val=89
+2026-05-09 18:56:02,310 - INFO - Progress Tetranychus_urticae: Test=92, Train=901, Val=89
+2026-05-09 18:56:09,795 - INFO - Progress Aphis gossypii: Test=92, Train=901, Val=89
+2026-05-09 18:56:25,779 - INFO - Progress Agrotis segetum: Test=92, Train=901, Val=89
+2026-05-09 18:56:28,172 - INFO - Progress Halyomorpha halys: Test=92, Train=901, Val=89
+2026-05-09 18:56:40,105 - INFO - Progress Calliptamus italicus: Test=92, Train=901, Val=89
+2026-05-09 18:56:56,642 - INFO - Progress Eriosoma lanigerum: Test=92, Train=901, Val=89
+2026-05-09 18:57:20,224 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=92, Train=901, Val=89
+2026-05-09 18:57:46,060 - INFO - Progress Thrips tabaci (Lindeman): Test=92, Train=901, Val=89
+2026-05-09 18:57:59,462 - INFO - Progress Zabrus tenebrioides: Test=92, Train=901, Val=89
+2026-05-09 18:58:10,046 - INFO - Progress Hyalopterus pruni: Test=92, Train=901, Val=89
+2026-05-09 18:58:27,436 - INFO - Progress Locusta migratoria L: Test=92, Train=901, Val=89
+2026-05-09 18:58:43,009 - INFO - Progress Spodoptera exigua: Test=92, Train=902, Val=89
+2026-05-09 18:59:12,000 - INFO - Progress Delia platura: Test=92, Train=901, Val=89
+2026-05-09 18:59:33,143 - INFO - === Round 93/100 ===
+2026-05-09 18:59:57,623 - INFO - Progress Helicoverpa armigera: Test=93, Train=920, Val=90
+2026-05-09 19:00:11,342 - INFO - Progress Cydia pomonella: Test=93, Train=912, Val=90
+2026-05-09 19:00:24,952 - INFO - Progress Tetranychus_urticae: Test=93, Train=911, Val=90
+2026-05-09 19:00:38,966 - INFO - Progress Aphis gossypii: Test=93, Train=911, Val=90
+2026-05-09 19:00:54,422 - INFO - Progress Agrotis segetum: Test=93, Train=911, Val=90
+2026-05-09 19:00:57,791 - INFO - Progress Halyomorpha halys: Test=93, Train=911, Val=90
+2026-05-09 19:01:14,189 - INFO - Progress Calliptamus italicus: Test=93, Train=911, Val=90
+2026-05-09 19:01:29,194 - INFO - Progress Eriosoma lanigerum: Test=93, Train=911, Val=90
+2026-05-09 19:01:42,246 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=93, Train=911, Val=90
+2026-05-09 19:02:09,082 - INFO - Progress Thrips tabaci (Lindeman): Test=93, Train=911, Val=90
+2026-05-09 19:02:20,275 - INFO - Progress Zabrus tenebrioides: Test=93, Train=911, Val=90
+2026-05-09 19:02:29,376 - INFO - Progress Hyalopterus pruni: Test=93, Train=911, Val=90
+2026-05-09 19:02:45,799 - INFO - Progress Locusta migratoria L: Test=93, Train=911, Val=90
+2026-05-09 19:03:01,816 - INFO - Progress Spodoptera exigua: Test=93, Train=912, Val=90
+2026-05-09 19:03:31,111 - INFO - Progress Delia platura: Test=93, Train=911, Val=90
+2026-05-09 19:03:51,292 - INFO - === Round 94/100 ===
+2026-05-09 19:04:14,192 - INFO - Progress Helicoverpa armigera: Test=94, Train=930, Val=91
+2026-05-09 19:04:23,012 - INFO - Progress Cydia pomonella: Test=94, Train=922, Val=91
+2026-05-09 19:04:40,277 - INFO - Progress Tetranychus_urticae: Test=94, Train=921, Val=91
+2026-05-09 19:04:55,799 - INFO - Progress Aphis gossypii: Test=94, Train=921, Val=91
+2026-05-09 19:05:12,929 - INFO - Progress Agrotis segetum: Test=94, Train=921, Val=91
+2026-05-09 19:05:15,859 - INFO - Progress Halyomorpha halys: Test=94, Train=921, Val=91
+2026-05-09 19:05:34,076 - INFO - Progress Calliptamus italicus: Test=94, Train=921, Val=91
+2026-05-09 19:05:50,110 - INFO - Progress Eriosoma lanigerum: Test=94, Train=921, Val=91
+2026-05-09 19:06:03,632 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=94, Train=921, Val=91
+2026-05-09 19:06:34,700 - INFO - Progress Thrips tabaci (Lindeman): Test=94, Train=921, Val=91
+2026-05-09 19:06:47,684 - INFO - Progress Zabrus tenebrioides: Test=94, Train=921, Val=91
+2026-05-09 19:07:00,347 - INFO - Progress Hyalopterus pruni: Test=94, Train=921, Val=91
+2026-05-09 19:07:15,571 - INFO - Progress Locusta migratoria L: Test=94, Train=921, Val=91
+2026-05-09 19:07:31,052 - INFO - Progress Spodoptera exigua: Test=94, Train=922, Val=91
+2026-05-09 19:07:52,254 - INFO - Progress Delia platura: Test=94, Train=921, Val=91
+2026-05-09 19:08:11,373 - INFO - === Round 95/100 ===
+2026-05-09 19:08:36,836 - INFO - Progress Helicoverpa armigera: Test=95, Train=940, Val=92
+2026-05-09 19:08:50,260 - INFO - Progress Cydia pomonella: Test=95, Train=932, Val=92
+2026-05-09 19:09:05,370 - INFO - Progress Tetranychus_urticae: Test=95, Train=931, Val=92
+2026-05-09 19:09:12,481 - INFO - Progress Aphis gossypii: Test=95, Train=931, Val=92
+2026-05-09 19:09:27,147 - INFO - Progress Agrotis segetum: Test=95, Train=931, Val=92
+2026-05-09 19:09:29,430 - INFO - Progress Halyomorpha halys: Test=95, Train=931, Val=92
+2026-05-09 19:09:44,675 - INFO - Progress Calliptamus italicus: Test=95, Train=931, Val=92
+2026-05-09 19:10:02,795 - INFO - Progress Eriosoma lanigerum: Test=95, Train=931, Val=92
+2026-05-09 19:10:14,638 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=95, Train=931, Val=92
+2026-05-09 19:10:41,226 - INFO - Progress Thrips tabaci (Lindeman): Test=95, Train=931, Val=92
+2026-05-09 19:10:51,183 - INFO - Progress Zabrus tenebrioides: Test=95, Train=931, Val=92
+2026-05-09 19:11:18,605 - INFO - Progress Hyalopterus pruni: Test=95, Train=931, Val=92
+2026-05-09 19:11:36,225 - INFO - Progress Locusta migratoria L: Test=95, Train=931, Val=92
+2026-05-09 19:11:52,605 - INFO - Progress Spodoptera exigua: Test=95, Train=932, Val=92
+2026-05-09 19:12:19,162 - INFO - Progress Delia platura: Test=95, Train=931, Val=92
+2026-05-09 19:12:41,011 - INFO - === Round 96/100 ===
+2026-05-09 19:13:05,593 - INFO - Progress Helicoverpa armigera: Test=96, Train=950, Val=93
+2026-05-09 19:13:19,282 - INFO - Progress Cydia pomonella: Test=96, Train=942, Val=93
+2026-05-09 19:13:34,127 - INFO - Progress Tetranychus_urticae: Test=96, Train=941, Val=93
+2026-05-09 19:13:48,771 - INFO - Progress Aphis gossypii: Test=96, Train=941, Val=93
+2026-05-09 19:14:04,775 - INFO - Progress Agrotis segetum: Test=96, Train=941, Val=93
+2026-05-09 19:14:07,512 - INFO - Progress Halyomorpha halys: Test=96, Train=941, Val=93
+2026-05-09 19:14:23,362 - INFO - Progress Calliptamus italicus: Test=96, Train=941, Val=93
+2026-05-09 19:14:37,739 - INFO - Progress Eriosoma lanigerum: Test=96, Train=941, Val=93
+2026-05-09 19:14:51,396 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=96, Train=941, Val=93
+2026-05-09 19:15:16,064 - INFO - Progress Thrips tabaci (Lindeman): Test=96, Train=941, Val=93
+2026-05-09 19:15:25,834 - INFO - Progress Zabrus tenebrioides: Test=96, Train=941, Val=93
+2026-05-09 19:15:38,862 - INFO - Progress Hyalopterus pruni: Test=96, Train=941, Val=93
+2026-05-09 19:15:47,997 - INFO - Progress Locusta migratoria L: Test=96, Train=941, Val=93
+2026-05-09 19:16:03,837 - INFO - Progress Spodoptera exigua: Test=96, Train=942, Val=93
+2026-05-09 19:16:27,162 - INFO - Progress Delia platura: Test=96, Train=941, Val=93
+2026-05-09 19:16:48,881 - INFO - === Round 97/100 ===
+2026-05-09 19:17:10,782 - INFO - Progress Helicoverpa armigera: Test=97, Train=960, Val=94
+2026-05-09 19:17:31,974 - INFO - Progress Cydia pomonella: Test=97, Train=952, Val=94
+2026-05-09 19:17:49,756 - INFO - Progress Tetranychus_urticae: Test=97, Train=951, Val=94
+2026-05-09 19:18:04,055 - INFO - Progress Aphis gossypii: Test=97, Train=951, Val=94
+2026-05-09 19:18:48,807 - INFO - Progress Agrotis segetum: Test=97, Train=951, Val=94
+2026-05-09 19:18:51,362 - INFO - Progress Halyomorpha halys: Test=97, Train=951, Val=94
+2026-05-09 19:19:07,285 - INFO - Progress Calliptamus italicus: Test=97, Train=951, Val=94
+2026-05-09 19:19:22,876 - INFO - Progress Eriosoma lanigerum: Test=97, Train=951, Val=94
+2026-05-09 19:19:37,386 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=97, Train=951, Val=94
+2026-05-09 19:20:04,300 - INFO - Progress Thrips tabaci (Lindeman): Test=97, Train=951, Val=94
+2026-05-09 19:20:13,754 - INFO - Progress Zabrus tenebrioides: Test=97, Train=951, Val=94
+2026-05-09 19:20:26,926 - INFO - Progress Hyalopterus pruni: Test=97, Train=951, Val=94
+2026-05-09 19:20:35,120 - INFO - Progress Locusta migratoria L: Test=97, Train=951, Val=94
+2026-05-09 19:20:51,297 - INFO - Progress Spodoptera exigua: Test=97, Train=952, Val=94
+2026-05-09 19:21:15,700 - INFO - Progress Delia platura: Test=97, Train=951, Val=94
+2026-05-09 19:21:35,839 - INFO - === Round 98/100 ===
+2026-05-09 19:21:57,148 - INFO - Progress Helicoverpa armigera: Test=98, Train=970, Val=95
+2026-05-09 19:35:29,784 - INFO - Starting Dataset Build (Resume Optimized)...
+2026-05-09 19:35:30,346 - INFO - Selected 15 classes.
+2026-05-09 19:35:46,346 - INFO - === Round 99/100 ===
+2026-05-09 19:36:02,154 - INFO - Progress Helicoverpa armigera: Test=99, Train=989, Val=97
+2026-05-09 19:36:15,511 - INFO - Progress Cydia pomonella: Test=99, Train=981, Val=97
+2026-05-09 19:36:28,951 - INFO - Progress Tetranychus_urticae: Test=99, Train=980, Val=97
+2026-05-09 19:36:43,361 - INFO - Progress Aphis gossypii: Test=99, Train=980, Val=97
+2026-05-09 19:37:00,398 - INFO - Progress Agrotis segetum: Test=99, Train=980, Val=97
+2026-05-09 19:37:02,990 - INFO - Progress Halyomorpha halys: Test=99, Train=980, Val=97
+2026-05-09 19:37:21,324 - INFO - Progress Calliptamus italicus: Test=99, Train=980, Val=97
+2026-05-09 19:37:39,757 - INFO - Progress Eriosoma lanigerum: Test=99, Train=980, Val=97
+2026-05-09 19:37:53,957 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=99, Train=980, Val=97
+2026-05-09 19:38:19,199 - INFO - Progress Thrips tabaci (Lindeman): Test=99, Train=980, Val=97
+2026-05-09 19:38:26,139 - INFO - Progress Zabrus tenebrioides: Test=99, Train=980, Val=97
+2026-05-09 19:38:32,653 - INFO - Progress Hyalopterus pruni: Test=99, Train=980, Val=97
+2026-05-09 19:38:40,567 - INFO - Progress Locusta migratoria L: Test=99, Train=980, Val=97
+2026-05-09 19:38:56,254 - INFO - Progress Spodoptera exigua: Test=99, Train=981, Val=97
+2026-05-09 19:39:16,440 - INFO - Progress Delia platura: Test=99, Train=980, Val=97
+2026-05-09 19:39:34,873 - INFO - === Round 100/100 ===
+2026-05-09 19:40:07,706 - INFO - Progress Helicoverpa armigera: Test=100, Train=999, Val=98
+2026-05-09 19:40:20,373 - INFO - Progress Cydia pomonella: Test=100, Train=991, Val=98
+2026-05-09 19:40:34,807 - INFO - Progress Tetranychus_urticae: Test=100, Train=990, Val=98
+2026-05-09 19:40:48,679 - INFO - Progress Aphis gossypii: Test=100, Train=990, Val=98
+2026-05-09 19:41:05,127 - INFO - Progress Agrotis segetum: Test=100, Train=990, Val=98
+2026-05-09 19:41:07,507 - INFO - Progress Halyomorpha halys: Test=100, Train=990, Val=98
+2026-05-09 19:41:22,735 - INFO - Progress Calliptamus italicus: Test=100, Train=990, Val=98
+2026-05-09 19:41:39,395 - INFO - Progress Eriosoma lanigerum: Test=100, Train=990, Val=98
+2026-05-09 19:41:51,997 - INFO - Progress Anthonomus pomorum (Linnaeus): Test=100, Train=990, Val=98
+2026-05-09 19:42:20,029 - INFO - Progress Thrips tabaci (Lindeman): Test=100, Train=990, Val=98
+2026-05-09 19:42:33,474 - INFO - Progress Zabrus tenebrioides: Test=100, Train=990, Val=98
+2026-05-09 19:42:45,375 - INFO - Progress Hyalopterus pruni: Test=100, Train=990, Val=98
+2026-05-09 19:42:54,133 - INFO - Progress Locusta migratoria L: Test=100, Train=990, Val=98
+2026-05-09 19:43:09,979 - INFO - Progress Spodoptera exigua: Test=100, Train=991, Val=98
+2026-05-09 19:43:36,299 - INFO - Progress Delia platura: Test=100, Train=990, Val=98
+2026-05-09 19:43:57,559 - INFO - Dataset build completed!
+2026-05-09 19:43:57,561 - INFO - Final Helicoverpa armigera: {'train': 999, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,563 - INFO - Final Cydia pomonella: {'train': 991, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,564 - INFO - Final Tetranychus_urticae: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,565 - INFO - Final Aphis gossypii: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,566 - INFO - Final Agrotis segetum: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,569 - INFO - Final Halyomorpha halys: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,570 - INFO - Final Calliptamus italicus: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,573 - INFO - Final Eriosoma lanigerum: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,576 - INFO - Final Anthonomus pomorum (Linnaeus): {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,578 - INFO - Final Thrips tabaci (Lindeman): {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,580 - INFO - Final Zabrus tenebrioides: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,583 - INFO - Final Hyalopterus pruni: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,584 - INFO - Final Locusta migratoria L: {'train': 990, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,586 - INFO - Final Spodoptera exigua: {'train': 991, 'val': 99, 'test': 100}
+2026-05-09 19:43:57,589 - INFO - Final Delia platura: {'train': 990, 'val': 99, 'test': 100}

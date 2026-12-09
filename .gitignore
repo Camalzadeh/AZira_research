@@ -1,0 +1,36 @@
+# Images and prepared datasets (licences: ~45 % non-commercial; never commit)
+*.jpg
+*.jpeg
+*.png
+*.webp
+dataset/
+datasets/
+data/images/
+
+# Raw GBIF exports (77 MB, one file is 41 MB). Local copy of Google Drive "Pest Detection/<species>".
+data/gbif-exports/
+
+# Model weights and exports
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.tflite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Experiment trackers
+wandb/
+mlruns/
+lightning_logs/
+
+# OS
+desktop.ini
+.DS_Store
+Thumbs.db

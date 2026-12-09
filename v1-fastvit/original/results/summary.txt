@@ -1,0 +1,44 @@
+Training results summary:
+
+Model:
+FastViT-T12 with pretrained weights
+
+Dataset:
+
+* Original dataset: 18,000 images
+* After skipping corrupted/unreadable images:
+
+  * Train: 14,391 images
+  * Validation: 1,798 images
+  * Test: 1,797 images
+* Number of classes: 15
+
+Training setup:
+
+* Epochs: 20
+* Batch size: 32
+* Image size: 224
+* Loss function: CrossEntropyLoss
+* Optimizer: AdamW
+* Learning rate: 0.0003
+* Device: AMD RX 6700 XT through DirectML
+
+Final epoch results:
+
+* Epoch 20 train loss: 0.0627
+* Epoch 20 train accuracy: 98.06%
+* Epoch 20 validation loss: 0.0536
+* Epoch 20 validation accuracy: 98.55%
+
+Final test evaluation:
+
+* Test loss: 0.0563
+* Test accuracy: 98.55%
+* Test samples: 1,797
+
+Important files:
+
+* `metrics.csv` shows accuracy/loss improvement for every epoch.
+* `best.pt` is the best PyTorch checkpoint.
+* `fastvit_t12_pest_float16.tflite` is the mobile app model.
+* `classes.txt` contains the class order.
