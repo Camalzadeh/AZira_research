@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "azira-pest-engine"
+version = "2.0.0.dev0"
+description = "Guardian-X / AZira pest recognition engine v2: DINOv3 backbones, open-set recognition, calibration, export."
+readme = "README.md"
+requires-python = ">=3.10"
+# PyTorch is listed but should be installed first from the CUDA wheel index (see README).
+dependencies = [
+    "torch>=2.5",
+    "torchvision>=0.20",
+    "timm>=1.0.20",            # first release with DINOv3 ViT / ConvNeXt weights
+    "huggingface_hub>=0.24",
+    "safetensors>=0.4",
+    "numpy>=2.0",              # np.bitwise_count (near-duplicate search)
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.3",
+    "scipy>=1.10",             # temperature fitting, Mahalanobis (imported directly)
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+export = ["onnx>=1.16", "onnxruntime>=1.18", "onnxscript>=0.1"]
+official = ["transformers>=4.56"]   # only for scripts/verify_checkpoints.py --compare-official
+tensorboard = ["tensorboard>=2.15"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "slow: end-to-end smoke tests (seconds to a few minutes on CPU)",
+    "network: needs internet access (downloads pretrained checkpoints)",
+    "gpu: needs a CUDA device",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]

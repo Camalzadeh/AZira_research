@@ -1,0 +1,188 @@
+# Base configuration for training, calibration, evaluation, benchmarking and export.
+#
+# Every key used by the code is listed here with its default. Model configs inherit from this
+# file via `_base_` and may only override existing keys (typos raise an error). An empty mapping
+# ({}) or null value marks a free-form entry. Relative paths are resolved against the v2/ folder.
+# CLI overrides: --set train.batch_size=32 --set train.stages.0.epochs=2
+
+experiment:
+  name: default                 # run folder: <output_root>/<YYYY-MM-DD>_<name>
+  output_root: runs
+  seed: 42
+  deterministic: false          # true = cudnn deterministic (slower)
+  notes: ""                     # free text, only stored with the run's config.yaml
+
+data:
+  prepared_dir: prepared/gbif15_holdout3   # output of scripts/prepare_data.py (same for every model)
+  image_roots: {}               # optional override of image root folders, keyed by source name
+  input_size: 224               # same for both backbones (fair comparison); null = backbone default
+  interpolation: null           # null = backbone pretrained config (bicubic for DINOv3)
+  mean: null                    # null = backbone pretrained config
+  std: null
+  crop_pct: null                # eval: resize to input_size / crop_pct, then center crop
+  num_workers: 4                # training; validation uses half (each worker is a separate process with its own torch)
+  pin_memory: true
+  persistent_workers: true
+  sampler: none                 # none | class_balanced | sqrt_balanced
+  augment:
+    random_resized_crop_scale: [0.35, 1.0]
+    random_resized_crop_ratio: [0.75, 1.3333]
+    hflip_p: 0.5
+    vflip_p: 0.5
+    rot90: true                 # random multiples of 90 degrees (insects photographed from any side)
+    rotation_degrees: 15        # extra small rotation
+    color_jitter_p: 0.8
+    brightness: 0.3
+    contrast: 0.3
+    saturation: 0.25
+    hue: 0.02                   # kept small: colour is a species cue
+    blur_p: 0.15                # out-of-focus phone photos
+    blur_sigma: [0.1, 2.0]
+    jpeg_p: 0.25                # messenger / phone compression
+    jpeg_quality: [35, 95]
+    noise_p: 0.1                # low-light sensor noise
+    noise_sigma: 0.03
+    perspective_p: 0.1
+    perspective_distortion: 0.2
+    erasing_p: 0.1              # occlusion by leaves / fingers
+
+model:
+  backbone:
+    name: null                  # timm architecture, e.g. vit_small_patch16_dinov3
+    pretrained: true            # true = load the pinned checkpoint below or fail (never a silent fallback)
+    allow_random_init: false    # must be true to run with pretrained: false (tests only)
+    hf_repo: null               # pinned Hugging Face repo holding timm-format weights
+    revision: null              # pinned commit of hf_repo
+    filename: model.safetensors
+    sha256: null                # expected SHA-256 of the weights file
+    official_repo: null         # Meta's gated repo, used by verify_checkpoints.py --compare-official
+    license: dinov3-license
+    global_pool: null           # null = timm default for the architecture
+    drop_path_rate: 0.1
+    grad_checkpointing: false
+    kwargs: {}                  # extra timm.create_model kwargs (tests use tiny dims)
+  embedding_dim: 256            # projection neck size; null = use backbone features directly
+  neck_dropout: 0.0
+  species_head: linear          # linear | cosine
+  cosine_scale: 16.0
+
+loss:
+  presence_weight: 1.0
+  presence_pos_weight: auto     # auto = n_negative / n_positive on train; null = 1
+  species_weight: 1.0
+  label_smoothing: 0.1
+  class_weighting: none         # none | inverse | sqrt_inverse | effective_number
+  effective_number_beta: 0.999
+  outlier_exposure_weight: 0.0  # >0: push species logits of other-organism images to uniform
+  supcon:                       # optional experimental supervised contrastive term
+    enabled: false
+    weight: 0.1
+    temperature: 0.1
+
+train:
+  device: auto                  # auto | cuda | cuda:0 | cpu
+  amp: true
+  amp_dtype: auto               # auto (bf16 if supported, else fp16) | bfloat16 | float16
+  batch_size: 64
+  eval_batch_size: 128
+  grad_accum_steps: 1
+  grad_clip_norm: 1.0
+  channels_last: false
+  log_every_steps: 50
+  max_steps_per_epoch: null     # debug / smoke tests only
+  monitor: val/species_macro_f1 # metric for best checkpoint and early stopping
+  monitor_mode: max
+  early_stopping_patience: 4
+  early_stopping_min_delta: 0.001
+  init_from_previous: best      # each stage starts from the previous stage's best | last weights
+  tensorboard: false
+  # backbone_trainable_fraction: 0 = frozen, 1 = all; in between = last fraction of timm layer groups.
+  stages:
+    - name: heads
+      epochs: 8
+      backbone_trainable_fraction: 0.0
+      lr: 1.0e-3                # heads / neck learning rate
+      backbone_lr_mult: 0.0
+      layer_decay: null         # e.g. 0.75 = layer-wise lr decay inside the backbone
+      weight_decay: 0.05
+      warmup_epochs: 1
+      min_lr_ratio: 0.01
+    - name: partial
+      epochs: 10
+      backbone_trainable_fraction: 0.35
+      lr: 3.0e-4
+      backbone_lr_mult: 0.1
+      layer_decay: null
+      weight_decay: 0.05
+      warmup_epochs: 1
+      min_lr_ratio: 0.01
+    - name: full
+      epochs: 15
+      backbone_trainable_fraction: 1.0
+      lr: 1.0e-4
+      backbone_lr_mult: 0.1
+      layer_decay: 0.75
+      weight_decay: 0.05
+      warmup_epochs: 1
+      min_lr_ratio: 0.01
+
+ood:
+  methods: [prototype, mahalanobis, knn, energy, msp]   # all are fitted / scored and evaluated
+  primary: prototype            # method used for the rejection decision
+  secondary: null               # optional second method; reject if either rejects
+  knn_k: 10
+  mahalanobis_shrinkage: auto   # auto = Ledoit-Wolf; or a float in [0, 1]
+  energy_temperature: 1.0
+  fit_max_samples: null         # subsample train embeddings for fitting (null = all)
+
+calibration:
+  species_temperature: true     # temperature scaling on validation known-species images
+  presence_temperature: true
+  presence_target_recall: 0.98  # pest images: at most 2 % declared pest-free (sets the 'absent' threshold)
+  presence_target_fpr: 0.05     # pest-free images: at most 5 % declared pest (sets the 'present' threshold)
+  ood_target_tpr: 0.95          # known species accepted by the OOD gate on validation
+  species_target_selective_accuracy: 0.95   # min accuracy among accepted validation predictions
+  species_min_confidence: 0.0   # floor for the confidence threshold
+  overrides: {}                 # optional hand-set thresholds, e.g. {ood_threshold: 0.4}
+
+decision:
+  quality_check: true           # apply the image-quality gate below ('retake'); false = never retake
+  use_presence: auto            # auto = only if the presence head was trained (pest-free data present)
+  min_margin: 0.0               # optional top1 - top2 probability margin for 'uncertain'
+  top_k: 3
+
+quality:                        # heuristic image quality gate (computed on the original image)
+  analysis_max_side: 512        # image is downscaled to this size before analysis
+  min_side: 160                 # smaller originals -> retake
+  min_laplacian_var: 25.0       # blur (variance of Laplacian on 0-255 grey, at analysis size)
+  min_brightness: 0.12          # mean luminance in [0, 1]
+  max_brightness: 0.92
+  max_clipped_fraction: 0.35    # pixels at <=2 or >=253
+  min_contrast: 0.04            # luminance std in [0, 1]
+
+evaluation:
+  split: test
+  ece_bins: 15
+  save_predictions: true
+  save_plots: true
+
+benchmark:
+  devices: [cpu, cuda]
+  batch_sizes: [1, 32]
+  warmup: 10
+  iters: 50
+  cpu_threads: null
+
+export:
+  opset: 18
+  dynamic_batch: true
+  validate_samples: 64
+  atol: 1.0e-3
+  quantize_dynamic: true        # ONNX Runtime dynamic INT8 (weights)
+  int8_keep_mlp_down_proj_float: true   # keep the GELU-fed MLP down-projection MatMuls in float in
+                                        # INT8 models (DINOv3's large MLP activations ruin their
+                                        # per-tensor int8 quantization; bigger file, much closer to fp32)
+  quantize_static: false        # ONNX Runtime static INT8 (QDQ) with validation-image calibration
+  static_calibration_samples: 128
+  tflite: false                 # fp16 TFLite (ONNX -> onnx2tf -> litert-quantizer); needs the TFLite
+                                # environment (docs/mobile_deployment.md), skipped elsewhere

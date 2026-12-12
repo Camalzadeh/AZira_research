@@ -20,7 +20,9 @@ experiments and results only. The paper is kept elsewhere; the mobile app is
   photos in train (`data/reports/dataset_audit.md`). The original training code and `best.pt` are
   not here (they were on another machine, `Student_LED`).
 - **v1 fix:** not started. Task list in `v1-fastvit/fix/README.md`.
-- **v2:** not started. The architecture goes in `v2/README.md`.
+- **v2:** pipeline implemented, not trained yet (the images are not on the development machine).
+  DINOv3 ViT-S/16 vs ConvNeXt-Tiny with open-set rejection, calibration and ONNX/TFLite export;
+  architecture, data protocol and commands in `v2/README.md`. No v2 results exist yet.
 
 ## Rules
 

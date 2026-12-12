@@ -1,0 +1,15 @@
+﻿# DINOv3 ConvNeXt-Tiny (distilled from DINOv3 7B, LVD-1689M), timm-format weights pinned by commit and SHA-256.
+# Verify with: python scripts/verify_checkpoints.py --config configs/dinov3_convnext_tiny.yaml
+_base_: base.yaml
+
+experiment:
+  name: dinov3_convnext_tiny
+
+model:
+  backbone:
+    name: convnext_tiny.dinov3_lvd1689m   # the tag matters: untagged convnext_tiny maps to in12k preprocessing
+    hf_repo: timm/convnext_tiny.dinov3_lvd1689m
+    revision: 39c7bb32f83c11bbb13cb23058f8852a4dac88ed
+    filename: model.safetensors
+    sha256: a7637753a2e85d709d1a5474e13382d39e7bc581a35868b477585c970f36847f
+    official_repo: facebook/dinov3-convnext-tiny-pretrain-lvd1689m

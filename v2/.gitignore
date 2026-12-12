@@ -1,0 +1,13 @@
+# v2-specific ignores (the repository root .gitignore already excludes images, *.pt, *.onnx, *.tflite,
+# *.safetensors, virtual environments, __pycache__/, .pytest_cache/ and *.egg-info/).
+# Small run outputs (config.yaml, *.json, *.md, *.csv, metrics.jsonl, train.log) ARE committed.
+
+.pytest_cache/
+*.egg-info/
+
+# scripts/investigate_tflite.py by-products (onnx2tf reports and staging copies)
+runs/*_tflite_investigation/
+*.tmp
+
+# best checkpoint not yet confirmed by last.pt (left only by a crash; settled on resume)
+*.pt.pending

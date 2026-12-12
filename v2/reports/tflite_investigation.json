@@ -1,0 +1,1468 @@
+{
+  "generated_by": "scripts/investigate_tflite.py",
+  "argv": [
+    "--all-methods",
+    "--probe-pip",
+    "litert-torch",
+    "--probe-pip",
+    "ai-edge-torch",
+    "--probe-pip",
+    "litert-converter"
+  ],
+  "environment": {
+    "timestamp": "2026-12-12T07:59:10",
+    "python": "3.14.6",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda": "12.8",
+    "git_commit": null,
+    "timm": "1.0.32",
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "executable": "D:\\azira-pest\\.venv-tflite\\Scripts\\python.exe",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu_count": 12,
+    "packages": {
+      "numpy": "2.5.1",
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "timm": "1.0.32",
+      "onnx": "1.23.2",
+      "onnxruntime": "1.32.0",
+      "onnxscript": "0.7.2",
+      "onnx-ir": "1.2.0",
+      "onnxsim": "0.8.1",
+      "onnx2tf": "2.6.9",
+      "sng4onnx": "2.0.1",
+      "sne4onnx": "2.0.1",
+      "tensorflow": "2.22.0",
+      "tf-keras": "2.22.0",
+      "ai-edge-litert": "2.4.1",
+      "litert-quantizer": "0.12.0",
+      "flatbuffers": "25.12.19",
+      "ml-dtypes": "0.7.0",
+      "protobuf": "7.35.1",
+      "psutil": "7.2.2",
+      "tqdm": "4.68.4",
+      "pillow": "13.0.0",
+      "matplotlib": "3.11.2",
+      "pytest": "9.2.0",
+      "scikit-learn": "1.9.0",
+      "scipy": "1.18.0",
+      "PyYAML": "6.0.3"
+    },
+    "requirements": {
+      "onnx2tf": [
+        "numpy==2.2.6",
+        "onnx==1.20.1",
+        "onnxruntime==1.26.0",
+        "opencv-python==4.13.0.92",
+        "onnxsim==0.6.5",
+        "onnxoptimizer==0.4.2",
+        "onnxscript==0.6.2",
+        "ai-edge-litert==2.1.2",
+        "sne4onnx==2.0.1",
+        "sng4onnx==2.0.1",
+        "psutil==5.9.5",
+        "protobuf==7.35.1",
+        "h5py==3.14.0",
+        "ml-dtypes==0.5.4",
+        "setuptools==81.0.0",
+        "flatbuffers==25.12.19",
+        "tqdm==4.67.1",
+        "pytest==9.0.2",
+        "tensorflow==2.21.0 ; extra == 'tensorflow'",
+        "tf-keras==2.21.0 ; extra == 'tensorflow'",
+        "keras==3.15.0 ; extra == 'tensorflow'",
+        "torch==2.11.0 ; extra == 'torch'"
+      ]
+    },
+    "pip_check": {
+      "returncode": 1,
+      "output": [
+        "onnx2tf 2.6.9 requires onnxoptimizer, which is not installed.",
+        "onnx2tf 2.6.9 requires opencv-python, which is not installed.",
+        "onnx2tf 2.6.9 has requirement ai-edge-litert==2.1.2, but you have ai-edge-litert 2.4.1.",
+        "onnx2tf 2.6.9 has requirement h5py==3.14.0, but you have h5py 3.15.1.",
+        "onnx2tf 2.6.9 has requirement ml-dtypes==0.5.4, but you have ml-dtypes 0.7.0.",
+        "onnx2tf 2.6.9 has requirement numpy==2.2.6, but you have numpy 2.5.1.",
+        "onnx2tf 2.6.9 has requirement onnx==1.20.1, but you have onnx 1.23.2.",
+        "onnx2tf 2.6.9 has requirement onnxruntime==1.26.0, but you have onnxruntime 1.32.0.",
+        "onnx2tf 2.6.9 has requirement onnxscript==0.6.2, but you have onnxscript 0.7.2.",
+        "onnx2tf 2.6.9 has requirement onnxsim==0.6.5, but you have onnxsim 0.8.1.",
+        "onnx2tf 2.6.9 has requirement psutil==5.9.5, but you have psutil 7.2.2.",
+        "onnx2tf 2.6.9 has requirement pytest==9.0.2, but you have pytest 9.2.0.",
+        "onnx2tf 2.6.9 has requirement setuptools==81.0.0, but you have setuptools 78.1.0.",
+        "onnx2tf 2.6.9 has requirement tqdm==4.67.1, but you have tqdm 4.68.4."
+      ]
+    }
+  },
+  "converters": {
+    "packages": {
+      "litert_torch": null,
+      "ai_edge_torch": null,
+      "onnx2tf": "2.6.9",
+      "tensorflow": "2.22.0",
+      "tf_keras": "2.22.0",
+      "ai_edge_litert": "2.4.1",
+      "litert_quantizer": "0.12.0",
+      "ai_edge_quantizer": null,
+      "onnx": "1.23.2",
+      "onnxruntime": "1.32.0",
+      "onnxsim": "0.8.1"
+    },
+    "methods": {
+      "litert_torch": false,
+      "onnx2tf": true,
+      "onnx2tf_tf": true
+    },
+    "quantizer": true,
+    "interpreter": "ai_edge_litert"
+  },
+  "install_probes": {
+    "litert-torch": {
+      "command": "python -m pip install --dry-run --disable-pip-version-check litert-torch",
+      "returncode": 1,
+      "installable": false,
+      "output_tail": [
+        "Collecting ai-edge-quantizer==0.6.* (from litert-torch)",
+        "  Using cached ai_edge_quantizer-0.6.0-py3-none-any.whl.metadata (16 kB)",
+        "INFO: pip is still looking at multiple versions of litert-torch to determine which version is compatible with other requirements. This could take a while.",
+        "Collecting litert-torch",
+        "  Using cached litert_torch-0.8.0-py3-none-any.whl.metadata (2.5 kB)",
+        "Collecting torch<2.10.0,>=2.4.0 (from litert-torch)",
+        "  Using cached torch-2.9.1-cp314-cp314-win_amd64.whl.metadata (30 kB)",
+        "The conflict is caused by:",
+        "    litert-torch 0.11.1 depends on litert-converter==0.6.*",
+        "    litert-torch 0.11.0 depends on litert-converter==0.6.*",
+        "    litert-torch 0.10.0 depends on litert-converter==0.5.*",
+        "    litert-torch 0.9.4 depends on litert-converter==0.4.*",
+        "    litert-torch 0.9.3 depends on litert-converter==0.3.*",
+        "    litert-torch 0.9.2 depends on litert-converter==0.3.*",
+        "    litert-torch 0.9.1 depends on litert-converter==0.2.*",
+        "    litert-torch 0.9.0 depends on litert-converter==0.1.*",
+        "    litert-torch 0.8.0 depends on ai-edge-tensorflow==2.21.0.dev20251110",
+        "Additionally, some packages in these conflicts have no matching distributions available for your environment:",
+        "    ai-edge-tensorflow",
+        "    litert-converter",
+        "To fix this you could try to:",
+        "1. loosen the range of package versions you've specified",
+        "2. remove package versions to allow pip to attempt to solve the dependency conflict",
+        "ERROR: Cannot install litert-torch==0.10.0, litert-torch==0.11.0, litert-torch==0.11.1, litert-torch==0.8.0, litert-torch==0.9.0, litert-torch==0.9.1, litert-torch==0.9.2, litert-torch==0.9.3 and litert-torch==0.9.4 because these package versions have conflicting dependencies.",
+        "ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts"
+      ]
+    },
+    "ai-edge-torch": {
+      "command": "python -m pip install --dry-run --disable-pip-version-check ai-edge-torch",
+      "returncode": 1,
+      "installable": false,
+      "output_tail": [
+        "INFO: pip is looking at multiple versions of ai-edge-torch to determine which version is compatible with other requirements. This could take a while.",
+        "  Using cached ai_edge_torch-0.7.0-py3-none-any.whl.metadata (2.4 kB)",
+        "  Using cached ai_edge_torch-0.6.0-py3-none-any.whl.metadata (2.1 kB)",
+        "  Using cached ai_edge_torch-0.5.0-py3-none-any.whl.metadata (2.1 kB)",
+        "  Using cached ai_edge_torch-0.4.0-py3-none-any.whl.metadata (1.9 kB)",
+        "  Using cached ai_edge_torch-0.3.0-py3-none-any.whl.metadata (2.0 kB)",
+        "INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.",
+        "The conflict is caused by:",
+        "    litert-torch 0.11.1 depends on litert-converter==0.6.*",
+        "    litert-torch 0.11.0 depends on litert-converter==0.6.*",
+        "    litert-torch 0.10.0 depends on litert-converter==0.5.*",
+        "    litert-torch 0.9.4 depends on litert-converter==0.4.*",
+        "    litert-torch 0.9.3 depends on litert-converter==0.3.*",
+        "    litert-torch 0.9.2 depends on litert-converter==0.3.*",
+        "    litert-torch 0.9.1 depends on litert-converter==0.2.*",
+        "    litert-torch 0.9.0 depends on litert-converter==0.1.*",
+        "    litert-torch 0.8.0 depends on ai-edge-tensorflow==2.21.0.dev20251110",
+        "Additionally, some packages in these conflicts have no matching distributions available for your environment:",
+        "    ai-edge-tensorflow",
+        "    litert-converter",
+        "To fix this you could try to:",
+        "1. loosen the range of package versions you've specified",
+        "2. remove package versions to allow pip to attempt to solve the dependency conflict",
+        "ERROR: Cannot install ai-edge-torch because these package versions have conflicting dependencies.",
+        "ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts"
+      ]
+    },
+    "litert-converter": {
+      "command": "python -m pip install --dry-run --disable-pip-version-check litert-converter",
+      "returncode": 1,
+      "installable": false,
+      "output_tail": [
+        "ERROR: Could not find a version that satisfies the requirement litert-converter (from versions: none)",
+        "ERROR: No matching distribution found for litert-converter"
+      ]
+    }
+  },
+  "settings": {
+    "config": null,
+    "set": [],
+    "methods": [
+      "litert_torch",
+      "onnx2tf",
+      "onnx2tf_tf"
+    ],
+    "all_methods": true,
+    "precisions": [
+      "fp32",
+      "fp16",
+      "dynamic_int8"
+    ],
+    "quantizers": [
+      "litert_quantizer",
+      "native"
+    ],
+    "nchw": false,
+    "no_prototypes": false,
+    "num_species": 15,
+    "num_images": 8,
+    "warmup": 5,
+    "iters": 30,
+    "threads": 4,
+    "seed": 0,
+    "work_dir": null,
+    "out": "reports/tflite_investigation.json"
+  },
+  "work_dir": "runs/2026-12-12_tflite_investigation",
+  "backbones": {
+    "vit_small_patch16_dinov3.lvd1689m": {
+      "name": "vit_small_patch16_dinov3.lvd1689m",
+      "config": "configs/dinov3_vits16.yaml",
+      "pretrained": true,
+      "hf_repo": "timm/vit_small_patch16_dinov3.lvd1689m",
+      "revision": "3bf4720a82ec2066db88137180ff1f83a675cef0",
+      "sha256": "2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040",
+      "num_features": 384,
+      "data_config": {
+        "input_size": 224,
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "interpolation": "bicubic",
+        "crop_pct": 1.0
+      },
+      "num_species": 15,
+      "embedding_dim": 256,
+      "params": {
+        "total": 21690128,
+        "backbone": 21586944,
+        "heads": 103184,
+        "trainable": 21690128
+      },
+      "prototypes": true,
+      "heads": "random init (conversion test only)",
+      "reference_latency": [
+        {
+          "backend": "pytorch",
+          "device": "cpu",
+          "batch_size": 1,
+          "precision": "fp32",
+          "median_ms": 35.920400001486996,
+          "p90_ms": 50.58107000513701,
+          "mean_ms": 38.732486667625686,
+          "images_per_s": 27.839333636557583,
+          "iters": 30,
+          "threads": 4
+        },
+        {
+          "backend": "onnxruntime",
+          "device": "cpu",
+          "batch_size": 1,
+          "precision": "fp32",
+          "median_ms": 38.80705000483431,
+          "p90_ms": 45.57820000263746,
+          "mean_ms": 37.888683333585504,
+          "images_per_s": 25.768513707571874,
+          "iters": 30,
+          "threads": 4
+        }
+      ],
+      "onnx_export": {
+        "path": "runs/2026-12-12_tflite_investigation/vit_small_patch16_dinov3.lvd1689m/model.onnx",
+        "size_mb": 83.98618984222412,
+        "seconds": 5.9527238000009675,
+        "opset": 18
+      }
+    },
+    "convnext_tiny.dinov3_lvd1689m": {
+      "name": "convnext_tiny.dinov3_lvd1689m",
+      "config": "configs/dinov3_convnext_tiny.yaml",
+      "pretrained": true,
+      "hf_repo": "timm/convnext_tiny.dinov3_lvd1689m",
+      "revision": "39c7bb32f83c11bbb13cb23058f8852a4dac88ed",
+      "sha256": "a7637753a2e85d709d1a5474e13382d39e7bc581a35868b477585c970f36847f",
+      "num_features": 768,
+      "data_config": {
+        "input_size": 224,
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "interpolation": "bicubic",
+        "crop_pct": 1.0
+      },
+      "num_species": 15,
+      "embedding_dim": 256,
+      "params": {
+        "total": 28021616,
+        "backbone": 27820128,
+        "heads": 201488,
+        "trainable": 28021616
+      },
+      "prototypes": true,
+      "heads": "random init (conversion test only)",
+      "reference_latency": [
+        {
+          "backend": "pytorch",
+          "device": "cpu",
+          "batch_size": 1,
+          "precision": "fp32",
+          "median_ms": 37.15520000332617,
+          "p90_ms": 52.98826999787707,
+          "mean_ms": 38.73943333310308,
+          "images_per_s": 26.914133147190135,
+          "iters": 30,
+          "threads": 4
+        },
+        {
+          "backend": "onnxruntime",
+          "device": "cpu",
+          "batch_size": 1,
+          "precision": "fp32",
+          "median_ms": 33.059550001780735,
+          "p90_ms": 39.356800001405645,
+          "mean_ms": 34.74999666723306,
+          "images_per_s": 30.248445606372,
+          "iters": 30,
+          "threads": 4
+        }
+      ],
+      "onnx_export": {
+        "path": "runs/2026-12-12_tflite_investigation/convnext_tiny.dinov3_lvd1689m/model.onnx",
+        "size_mb": 107.71940326690674,
+        "seconds": 3.2208410000021104,
+        "opset": 18
+      }
+    }
+  },
+  "results": [
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "litert_torch",
+      "precision": "fp32",
+      "quantizer": null,
+      "status": "failed",
+      "stage": "convert",
+      "error": "ImportError: None of litert_torch, ai_edge_torch is installed in D:\\azira-pest\\.venv-tflite\\Scripts\\python.exe. Install litert-torch (its dependency litert-converter has no Windows wheels as of 0.11.1)."
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "litert_torch",
+      "precision": "fp16",
+      "quantizer": "litert_quantizer",
+      "status": "failed",
+      "stage": "convert",
+      "error": "litert_torch conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "litert_torch",
+      "precision": "fp16",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "convert",
+      "error": "litert_torch conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "litert_torch",
+      "precision": "dynamic_int8",
+      "quantizer": "litert_quantizer",
+      "status": "failed",
+      "stage": "convert",
+      "error": "litert_torch conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "litert_torch",
+      "precision": "dynamic_int8",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "convert",
+      "error": "litert_torch conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf",
+      "precision": "fp32",
+      "quantizer": null,
+      "status": "ok",
+      "stage": null,
+      "error": null,
+      "convert_seconds": 22.901373699998658,
+      "path": "runs/2026-12-12_tflite_investigation/vit_small_patch16_dinov3.lvd1689m/onnx2tf/model_float32.tflite",
+      "size_mb": 83.05965805053711,
+      "input": {
+        "name": "images",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float32",
+        "layout": "NHWC"
+      },
+      "outputs": [
+        {
+          "name": "embedding",
+          "maps_to": "embedding",
+          "shape": [
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "presence_logit",
+          "maps_to": "presence_logit",
+          "shape": [
+            1
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "species_logits",
+          "maps_to": "species_logits",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "prototype_similarity",
+          "maps_to": "prototype_similarity",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        }
+      ],
+      "analysis": {
+        "ops": {
+          "ABS": 12,
+          "ADD": 172,
+          "BATCH_MATMUL": 37,
+          "CONCATENATION": 49,
+          "CONV_2D": 1,
+          "DIV": 39,
+          "EXP": 12,
+          "FULLY_CONNECTED": 39,
+          "GATHER": 1,
+          "MEAN": 52,
+          "MUL": 332,
+          "NEG": 24,
+          "RELU": 1,
+          "RESHAPE": 122,
+          "SIGN": 12,
+          "SLICE": 96,
+          "SOFTMAX": 12,
+          "SPLIT": 12,
+          "SQRT": 27,
+          "SQUEEZE": 1,
+          "SUB": 38,
+          "SUM": 1,
+          "TRANSPOSE": 36
+        },
+        "gpu_delegate_check": {
+          "compatible": true,
+          "warnings": [],
+          "tool": "tf.lite.experimental.Analyzer (tensorflow 2.22.0)"
+        }
+      },
+      "output_mapping": "by_name",
+      "all_finite": true,
+      "max_abs_diff": {
+        "embedding": 8.702278137207031e-06,
+        "presence_logit": 1.6689300537109375e-06,
+        "species_logits": 4.947185516357422e-06,
+        "prototype_similarity": 3.7439167499542236e-07
+      },
+      "mean_abs_diff": {
+        "embedding": 1.6891948026453996e-06,
+        "presence_logit": 5.960464477539062e-07,
+        "species_logits": 9.959466600169738e-07,
+        "prototype_similarity": 1.134038029704243e-07
+      },
+      "output_errors": null,
+      "top1_agreement": 1.0,
+      "embedding_cosine_min": 0.9999999999956507,
+      "latency": {
+        "backend": "tflite",
+        "device": "cpu",
+        "batch_size": 1,
+        "precision": "fp32",
+        "median_ms": 66.78615000055288,
+        "p90_ms": 67.59312000431237,
+        "mean_ms": 66.87365999896429,
+        "images_per_s": 14.973164346076569,
+        "iters": 30,
+        "threads": 4
+      }
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf",
+      "precision": "fp16",
+      "quantizer": "litert_quantizer",
+      "status": "ok",
+      "stage": null,
+      "error": null,
+      "convert_seconds": null,
+      "quantize_seconds": 0.5731680000026245,
+      "path": "runs/2026-12-12_tflite_investigation/vit_small_patch16_dinov3.lvd1689m/onnx2tf/model_fp16_litert_quantizer.tflite",
+      "size_mb": 51.9326171875,
+      "input": {
+        "name": "images",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float32",
+        "layout": "NHWC"
+      },
+      "outputs": [
+        {
+          "name": "embedding",
+          "maps_to": "embedding",
+          "shape": [
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "presence_logit",
+          "maps_to": "presence_logit",
+          "shape": [
+            1
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "species_logits",
+          "maps_to": "species_logits",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "prototype_similarity",
+          "maps_to": "prototype_similarity",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        }
+      ],
+      "analysis": {
+        "ops": {
+          "ABS": 12,
+          "ADD": 172,
+          "BATCH_MATMUL": 37,
+          "CONCATENATION": 49,
+          "CONV_2D": 1,
+          "DEQUANTIZE": 40,
+          "DIV": 39,
+          "EXP": 12,
+          "FULLY_CONNECTED": 39,
+          "GATHER": 1,
+          "MEAN": 52,
+          "MUL": 332,
+          "NEG": 24,
+          "RELU": 1,
+          "RESHAPE": 122,
+          "SIGN": 12,
+          "SLICE": 96,
+          "SOFTMAX": 12,
+          "SPLIT": 12,
+          "SQRT": 27,
+          "SQUEEZE": 1,
+          "SUB": 38,
+          "SUM": 1,
+          "TRANSPOSE": 36
+        },
+        "gpu_delegate_check": {
+          "compatible": true,
+          "warnings": [],
+          "tool": "tf.lite.experimental.Analyzer (tensorflow 2.22.0)"
+        }
+      },
+      "output_mapping": "by_name",
+      "all_finite": true,
+      "max_abs_diff": {
+        "embedding": 0.0021567940711975098,
+        "presence_logit": 0.00027507543563842773,
+        "species_logits": 0.0005719661712646484,
+        "prototype_similarity": 0.00011306256055831909
+      },
+      "mean_abs_diff": {
+        "embedding": 0.0005289478743588649,
+        "presence_logit": 0.00013465434312820435,
+        "species_logits": 0.0001851674906599025,
+        "prototype_similarity": 3.504441095477281e-05
+      },
+      "output_errors": null,
+      "top1_agreement": 1.0,
+      "embedding_cosine_min": 0.9999997384453698,
+      "latency": {
+        "backend": "tflite",
+        "device": "cpu",
+        "batch_size": 1,
+        "precision": "fp16",
+        "median_ms": 66.68379999973695,
+        "p90_ms": 67.61303000312182,
+        "mean_ms": 66.83309666574739,
+        "images_per_s": 14.996145990539603,
+        "iters": 30,
+        "threads": 4
+      }
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf",
+      "precision": "fp16",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "validate",
+      "error": "RuntimeError: Unsupported datatype for sign output: FLOAT16Node number 68 (SIGN) failed to invoke.",
+      "convert_seconds": 22.901373699998658,
+      "path": "runs/2026-12-12_tflite_investigation/vit_small_patch16_dinov3.lvd1689m/onnx2tf/model_float16.tflite",
+      "size_mb": 41.6390266418457,
+      "input": {
+        "name": "images",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float16",
+        "layout": "NHWC"
+      },
+      "outputs": [
+        {
+          "name": "embedding",
+          "maps_to": "embedding",
+          "shape": [
+            1,
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "presence_logit",
+          "maps_to": "presence_logit",
+          "shape": [
+            1
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "species_logits",
+          "maps_to": "species_logits",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "prototype_similarity",
+          "maps_to": "prototype_similarity",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float16"
+        }
+      ],
+      "analysis": {
+        "ops": {
+          "ABS": 12,
+          "ADD": 172,
+          "BATCH_MATMUL": 37,
+          "CONCATENATION": 49,
+          "CONV_2D": 1,
+          "DIV": 39,
+          "EXP": 12,
+          "FULLY_CONNECTED": 39,
+          "GATHER": 1,
+          "MEAN": 52,
+          "MUL": 332,
+          "NEG": 24,
+          "RELU": 1,
+          "RESHAPE": 122,
+          "SIGN": 12,
+          "SLICE": 96,
+          "SOFTMAX": 12,
+          "SPLIT": 12,
+          "SQRT": 27,
+          "SQUEEZE": 1,
+          "SUB": 38,
+          "SUM": 1,
+          "TRANSPOSE": 36
+        },
+        "gpu_delegate_check": {
+          "compatible": true,
+          "warnings": [],
+          "tool": "tf.lite.experimental.Analyzer (tensorflow 2.22.0)"
+        }
+      }
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf",
+      "precision": "dynamic_int8",
+      "quantizer": "litert_quantizer",
+      "status": "ok",
+      "stage": null,
+      "error": null,
+      "convert_seconds": null,
+      "quantize_seconds": 0.34649930000159657,
+      "path": "runs/2026-12-12_tflite_investigation/vit_small_patch16_dinov3.lvd1689m/onnx2tf/model_dynamic_int8_litert_quantizer.tflite",
+      "size_mb": 21.647689819335938,
+      "input": {
+        "name": "images",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float32",
+        "layout": "NHWC"
+      },
+      "outputs": [
+        {
+          "name": "embedding",
+          "maps_to": "embedding",
+          "shape": [
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "presence_logit",
+          "maps_to": "presence_logit",
+          "shape": [
+            1
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "species_logits",
+          "maps_to": "species_logits",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "prototype_similarity",
+          "maps_to": "prototype_similarity",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        }
+      ],
+      "analysis": {
+        "ops": {
+          "ABS": 12,
+          "ADD": 172,
+          "BATCH_MATMUL": 37,
+          "CONCATENATION": 49,
+          "CONV_2D": 1,
+          "DIV": 39,
+          "EXP": 12,
+          "FULLY_CONNECTED": 39,
+          "GATHER": 1,
+          "MEAN": 52,
+          "MUL": 332,
+          "NEG": 24,
+          "RELU": 1,
+          "RESHAPE": 122,
+          "SIGN": 12,
+          "SLICE": 96,
+          "SOFTMAX": 12,
+          "SPLIT": 12,
+          "SQRT": 27,
+          "SQUEEZE": 1,
+          "SUB": 38,
+          "SUM": 1,
+          "TRANSPOSE": 36
+        },
+        "gpu_delegate_check": {
+          "compatible": true,
+          "warnings": [],
+          "tool": "tf.lite.experimental.Analyzer (tensorflow 2.22.0)"
+        }
+      },
+      "output_mapping": "by_name",
+      "all_finite": true,
+      "max_abs_diff": {
+        "embedding": 0.20787878334522247,
+        "presence_logit": 0.03503936529159546,
+        "species_logits": 0.08655920624732971,
+        "prototype_similarity": 0.008674591779708862
+      },
+      "mean_abs_diff": {
+        "embedding": 0.04461851281957396,
+        "presence_logit": 0.01837223768234253,
+        "species_logits": 0.02612602625352641,
+        "prototype_similarity": 0.0023971923386852723
+      },
+      "output_errors": null,
+      "top1_agreement": 1.0,
+      "embedding_cosine_min": 0.9977686014242282,
+      "latency": {
+        "backend": "tflite",
+        "device": "cpu",
+        "batch_size": 1,
+        "precision": "dynamic_int8",
+        "median_ms": 45.43020000346587,
+        "p90_ms": 46.51381000148831,
+        "mean_ms": 45.59871333258343,
+        "images_per_s": 22.011789512784667,
+        "iters": 30,
+        "threads": 4
+      }
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf",
+      "precision": "dynamic_int8",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "load",
+      "error": "RuntimeError: tflite/kernels/conv.cc:773 affine_quantization->quantized_dimension != 0 (3 != 0)Node number 0 (CONV_2D) failed to prepare.",
+      "convert_seconds": 22.901373699998658,
+      "path": "runs/2026-12-12_tflite_investigation/vit_small_patch16_dinov3.lvd1689m/onnx2tf/model_dynamic_range_quant.tflite",
+      "size_mb": 36.575416564941406
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "fp32",
+      "quantizer": null,
+      "status": "failed",
+      "stage": "convert",
+      "error": "RuntimeError: onnx2tf (tf_converter) failed: ValueError: Exception encountered when calling layer \"tf.norm\" (type TFOpLambda).\n\n'axis' must be None, an integer, or a tuple of 2 unique integers, got 1\n\nCall arguments received by layer \"tf.norm\" (type TFOpLambda):\n  • tensor=tf.Tensor(shape=(1, 256), dtype=float32)\n  • ord=2\n  • axis=np.int64(1)\n  • keepdims=True\n  • name=None\n        ^^^^^^^^^^^\nValueError: Exception encountered when calling layer \"tf.norm\" (type TFOpLambda).\n'axis' must be None, an integer, or a tuple of 2 unique integers, got 1\nCall arguments received by layer \"tf.norm\" (type TFOpLambda):\n  • tensor=tf.Tensor(shape=(1, 256), dtype=float32)\n  • ord=2\n  • axis=np.int64(1)\n  • keepdims=True\n  • name=None\nERROR: input_onnx_file_path: D:\\azira-pest\\v2\\runs\\2026-12-12_tflite_investigation\\vit_small_patch16_dinov3.lvd1689m\\onnx2tf_tf\\model.onnx\nERROR: onnx_op_name: node_linalg_vector_norm\nERROR: Read this and deal with it. https://github.com/PINTO0309/onnx2tf#parameter-replacement\nERROR: Alternatively, if the input OP has a dynamic dimension, use the -sh or -b or -ois option to rewrite it to a static shape and try again.\nERROR: If the input OP of ONNX before conversion is NHWC or an irregular channel arrangement other than NCHW, use the -kt or -kat option.\nERROR: Also, for models that include NonMaxSuppression in the post-processing, try the -onwdt option."
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "fp16",
+      "quantizer": "litert_quantizer",
+      "status": "failed",
+      "stage": "convert",
+      "error": "onnx2tf_tf conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "fp16",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "convert",
+      "error": "onnx2tf_tf conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "dynamic_int8",
+      "quantizer": "litert_quantizer",
+      "status": "failed",
+      "stage": "convert",
+      "error": "onnx2tf_tf conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "vit_small_patch16_dinov3.lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "dynamic_int8",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "convert",
+      "error": "onnx2tf_tf conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "litert_torch",
+      "precision": "fp32",
+      "quantizer": null,
+      "status": "failed",
+      "stage": "convert",
+      "error": "ImportError: None of litert_torch, ai_edge_torch is installed in D:\\azira-pest\\.venv-tflite\\Scripts\\python.exe. Install litert-torch (its dependency litert-converter has no Windows wheels as of 0.11.1)."
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "litert_torch",
+      "precision": "fp16",
+      "quantizer": "litert_quantizer",
+      "status": "failed",
+      "stage": "convert",
+      "error": "litert_torch conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "litert_torch",
+      "precision": "fp16",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "convert",
+      "error": "litert_torch conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "litert_torch",
+      "precision": "dynamic_int8",
+      "quantizer": "litert_quantizer",
+      "status": "failed",
+      "stage": "convert",
+      "error": "litert_torch conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "litert_torch",
+      "precision": "dynamic_int8",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "convert",
+      "error": "litert_torch conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf",
+      "precision": "fp32",
+      "quantizer": null,
+      "status": "ok",
+      "stage": null,
+      "error": null,
+      "convert_seconds": 18.94627870000113,
+      "path": "runs/2026-12-12_tflite_investigation/convnext_tiny.dinov3_lvd1689m/onnx2tf/model_float32.tflite",
+      "size_mb": 107.05466079711914,
+      "input": {
+        "name": "images",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float32",
+        "layout": "NHWC"
+      },
+      "outputs": [
+        {
+          "name": "embedding",
+          "maps_to": "embedding",
+          "shape": [
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "presence_logit",
+          "maps_to": "presence_logit",
+          "shape": [
+            1
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "species_logits",
+          "maps_to": "species_logits",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "prototype_similarity",
+          "maps_to": "prototype_similarity",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        }
+      ],
+      "analysis": {
+        "ops": {
+          "ABS": 18,
+          "ADD": 174,
+          "BATCH_MATMUL": 1,
+          "CONV_2D": 4,
+          "DEPTHWISE_CONV_2D": 18,
+          "DIV": 43,
+          "EXP": 18,
+          "FULLY_CONNECTED": 39,
+          "GATHER": 1,
+          "MEAN": 49,
+          "MUL": 326,
+          "RELU": 1,
+          "RESHAPE": 39,
+          "SIGN": 18,
+          "SQRT": 25,
+          "SQUEEZE": 1,
+          "SUB": 42,
+          "SUM": 1,
+          "TRANSPOSE": 2
+        },
+        "gpu_delegate_check": {
+          "compatible": true,
+          "warnings": [],
+          "tool": "tf.lite.experimental.Analyzer (tensorflow 2.22.0)"
+        }
+      },
+      "output_mapping": "by_name",
+      "all_finite": true,
+      "max_abs_diff": {
+        "embedding": 5.424022674560547e-06,
+        "presence_logit": 1.7657876014709473e-06,
+        "species_logits": 2.6226043701171875e-06,
+        "prototype_similarity": 2.6263296604156494e-07
+      },
+      "mean_abs_diff": {
+        "embedding": 1.0472172959907766e-06,
+        "presence_logit": 5.727633833885193e-07,
+        "species_logits": 6.961471323544781e-07,
+        "prototype_similarity": 6.664777174592018e-08
+      },
+      "output_errors": null,
+      "top1_agreement": 1.0,
+      "embedding_cosine_min": 0.9999999999984198,
+      "latency": {
+        "backend": "tflite",
+        "device": "cpu",
+        "batch_size": 1,
+        "precision": "fp32",
+        "median_ms": 101.55400000076042,
+        "p90_ms": 103.29498999853968,
+        "mean_ms": 101.76719666706049,
+        "images_per_s": 9.846977962389587,
+        "iters": 30,
+        "threads": 4
+      }
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf",
+      "precision": "fp16",
+      "quantizer": "litert_quantizer",
+      "status": "ok",
+      "stage": null,
+      "error": null,
+      "convert_seconds": null,
+      "quantize_seconds": 0.3420752000020002,
+      "path": "runs/2026-12-12_tflite_investigation/convnext_tiny.dinov3_lvd1689m/onnx2tf/model_fp16_litert_quantizer.tflite",
+      "size_mb": 53.73939514160156,
+      "input": {
+        "name": "images",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float32",
+        "layout": "NHWC"
+      },
+      "outputs": [
+        {
+          "name": "embedding",
+          "maps_to": "embedding",
+          "shape": [
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "presence_logit",
+          "maps_to": "presence_logit",
+          "shape": [
+            1
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "species_logits",
+          "maps_to": "species_logits",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "prototype_similarity",
+          "maps_to": "prototype_similarity",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        }
+      ],
+      "analysis": {
+        "ops": {
+          "ABS": 18,
+          "ADD": 174,
+          "BATCH_MATMUL": 1,
+          "CONV_2D": 4,
+          "DEPTHWISE_CONV_2D": 18,
+          "DEQUANTIZE": 61,
+          "DIV": 43,
+          "EXP": 18,
+          "FULLY_CONNECTED": 39,
+          "GATHER": 1,
+          "MEAN": 49,
+          "MUL": 326,
+          "RELU": 1,
+          "RESHAPE": 39,
+          "SIGN": 18,
+          "SQRT": 25,
+          "SQUEEZE": 1,
+          "SUB": 42,
+          "SUM": 1,
+          "TRANSPOSE": 2
+        },
+        "gpu_delegate_check": {
+          "compatible": true,
+          "warnings": [],
+          "tool": "tf.lite.experimental.Analyzer (tensorflow 2.22.0)"
+        }
+      },
+      "output_mapping": "by_name",
+      "all_finite": true,
+      "max_abs_diff": {
+        "embedding": 0.0026496052742004395,
+        "presence_logit": 0.0006780698895454407,
+        "species_logits": 0.0011609196662902832,
+        "prototype_similarity": 0.00011823326349258423
+      },
+      "mean_abs_diff": {
+        "embedding": 0.0005832416473552371,
+        "presence_logit": 0.0003875565016642213,
+        "species_logits": 0.00032147864112630486,
+        "prototype_similarity": 3.6037996566543976e-05
+      },
+      "output_errors": null,
+      "top1_agreement": 1.0,
+      "embedding_cosine_min": 0.9999996631989914,
+      "latency": {
+        "backend": "tflite",
+        "device": "cpu",
+        "batch_size": 1,
+        "precision": "fp16",
+        "median_ms": 101.46394999901531,
+        "p90_ms": 102.52104000101099,
+        "mean_ms": 101.60311666719888,
+        "images_per_s": 9.855717227741525,
+        "iters": 30,
+        "threads": 4
+      }
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf",
+      "precision": "fp16",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "validate",
+      "error": "RuntimeError: Unsupported datatype for sign output: FLOAT16Node number 26 (SIGN) failed to invoke.",
+      "convert_seconds": 18.94627870000113,
+      "path": "runs/2026-12-12_tflite_investigation/convnext_tiny.dinov3_lvd1689m/onnx2tf/model_float16.tflite",
+      "size_mb": 53.60450744628906,
+      "input": {
+        "name": "images",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float16",
+        "layout": "NHWC"
+      },
+      "outputs": [
+        {
+          "name": "embedding",
+          "maps_to": "embedding",
+          "shape": [
+            1,
+            256
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "presence_logit",
+          "maps_to": "presence_logit",
+          "shape": [
+            1
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "species_logits",
+          "maps_to": "species_logits",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float16"
+        },
+        {
+          "name": "prototype_similarity",
+          "maps_to": "prototype_similarity",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float16"
+        }
+      ],
+      "analysis": {
+        "ops": {
+          "ABS": 18,
+          "ADD": 174,
+          "BATCH_MATMUL": 1,
+          "CONV_2D": 4,
+          "DEPTHWISE_CONV_2D": 18,
+          "DIV": 43,
+          "EXP": 18,
+          "FULLY_CONNECTED": 39,
+          "GATHER": 1,
+          "MEAN": 49,
+          "MUL": 326,
+          "RELU": 1,
+          "RESHAPE": 39,
+          "SIGN": 18,
+          "SQRT": 25,
+          "SQUEEZE": 1,
+          "SUB": 42,
+          "SUM": 1,
+          "TRANSPOSE": 2
+        },
+        "gpu_delegate_check": {
+          "compatible": true,
+          "warnings": [],
+          "tool": "tf.lite.experimental.Analyzer (tensorflow 2.22.0)"
+        }
+      }
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf",
+      "precision": "dynamic_int8",
+      "quantizer": "litert_quantizer",
+      "status": "ok",
+      "stage": null,
+      "error": null,
+      "convert_seconds": null,
+      "quantize_seconds": 0.3171555000008084,
+      "path": "runs/2026-12-12_tflite_investigation/convnext_tiny.dinov3_lvd1689m/onnx2tf/model_dynamic_int8_litert_quantizer.tflite",
+      "size_mb": 27.537033081054688,
+      "input": {
+        "name": "images",
+        "shape": [
+          1,
+          224,
+          224,
+          3
+        ],
+        "dtype": "float32",
+        "layout": "NHWC"
+      },
+      "outputs": [
+        {
+          "name": "embedding",
+          "maps_to": "embedding",
+          "shape": [
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "presence_logit",
+          "maps_to": "presence_logit",
+          "shape": [
+            1
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "species_logits",
+          "maps_to": "species_logits",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        },
+        {
+          "name": "prototype_similarity",
+          "maps_to": "prototype_similarity",
+          "shape": [
+            1,
+            15
+          ],
+          "dtype": "float32"
+        }
+      ],
+      "analysis": {
+        "ops": {
+          "ABS": 18,
+          "ADD": 174,
+          "BATCH_MATMUL": 1,
+          "CONV_2D": 4,
+          "DEPTHWISE_CONV_2D": 18,
+          "DIV": 43,
+          "EXP": 18,
+          "FULLY_CONNECTED": 39,
+          "GATHER": 1,
+          "MEAN": 49,
+          "MUL": 326,
+          "RELU": 1,
+          "RESHAPE": 39,
+          "SIGN": 18,
+          "SQRT": 25,
+          "SQUEEZE": 1,
+          "SUB": 42,
+          "SUM": 1,
+          "TRANSPOSE": 2
+        },
+        "gpu_delegate_check": {
+          "compatible": true,
+          "warnings": [],
+          "tool": "tf.lite.experimental.Analyzer (tensorflow 2.22.0)"
+        }
+      },
+      "output_mapping": "by_name",
+      "all_finite": true,
+      "max_abs_diff": {
+        "embedding": 1.7158186733722687,
+        "presence_logit": 0.22341051697731018,
+        "species_logits": 0.6291354894638062,
+        "prototype_similarity": 0.059837255626916885
+      },
+      "mean_abs_diff": {
+        "embedding": 0.34471562902411534,
+        "presence_logit": 0.08173294551670551,
+        "species_logits": 0.19823584526020568,
+        "prototype_similarity": 0.0176570650820698
+      },
+      "output_errors": null,
+      "top1_agreement": 1.0,
+      "embedding_cosine_min": 0.8864580655395002,
+      "latency": {
+        "backend": "tflite",
+        "device": "cpu",
+        "batch_size": 1,
+        "precision": "dynamic_int8",
+        "median_ms": 334.3886000002385,
+        "p90_ms": 349.3854999971518,
+        "mean_ms": 334.29408333273994,
+        "images_per_s": 2.9905325719814813,
+        "iters": 30,
+        "threads": 4
+      }
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf",
+      "precision": "dynamic_int8",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "load",
+      "error": "RuntimeError: tflite/kernels/conv.cc:773 affine_quantization->quantized_dimension != 0 (3 != 0)Node number 0 (CONV_2D) failed to prepare.",
+      "convert_seconds": 18.94627870000113,
+      "path": "runs/2026-12-12_tflite_investigation/convnext_tiny.dinov3_lvd1689m/onnx2tf/model_dynamic_range_quant.tflite",
+      "size_mb": 27.586776733398438
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "fp32",
+      "quantizer": null,
+      "status": "failed",
+      "stage": "convert",
+      "error": "RuntimeError: onnx2tf (tf_converter) failed: ValueError: Exception encountered when calling layer \"tf.math.multiply_376\" (type TFOpLambda).\n\nDimensions must be equal, but are 56 and 96 for '{{node tf.math.multiply_376/Mul}} = Mul[T=DT_FLOAT](Placeholder, tf.math.multiply_376/Mul/y)' with input shapes: [1,56,96,56], [96].\n\nCall arguments received by layer \"tf.math.multiply_376\" (type TFOpLambda):\n  • x=tf.Tensor(shape=(1, 56, 96, 56), dtype=float32)\n  • y=tf.Tensor(shape=(96,), dtype=float32)\n  • name=None\n  File \"D:\\azira-pest\\.venv-tflite\\Lib\\site-packages\\tf_keras\\src\\utils\\traceback_utils.py\", line 72, in error_handler\n    del filtered_tb\n        ^^^^^^^^^^^\nValueError: Exception encountered when calling layer \"tf.math.multiply_376\" (type TFOpLambda).\nDimensions must be equal, but are 56 and 96 for '{{node tf.math.multiply_376/Mul}} = Mul[T=DT_FLOAT](Placeholder, tf.math.multiply_376/Mul/y)' with input shapes: [1,56,96,56], [96].\nCall arguments received by layer \"tf.math.multiply_376\" (type TFOpLambda):\n  • x=tf.Tensor(shape=(1, 56, 96, 56), dtype=float32)\n  • y=tf.Tensor(shape=(96,), dtype=float32)\n  • name=None\nERROR: input_onnx_file_path: D:\\azira-pest\\v2\\runs\\2026-12-12_tflite_investigation\\convnext_tiny.dinov3_lvd1689m\\onnx2tf_tf\\model.onnx\nERROR: onnx_op_name: node_layer_norm\nERROR: Read this and deal with it. https://github.com/PINTO0309/onnx2tf#parameter-replacement\nERROR: Alternatively, if the input OP has a dynamic dimension, use the -sh or -b or -ois option to rewrite it to a static shape and try again.\nERROR: If the input OP of ONNX before conversion is NHWC or an irregular channel arrangement other than NCHW, use the -kt or -kat option.\nERROR: Also, for models that include NonMaxSuppression in the post-processing, try the -onwdt option."
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "fp16",
+      "quantizer": "litert_quantizer",
+      "status": "failed",
+      "stage": "convert",
+      "error": "onnx2tf_tf conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "fp16",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "convert",
+      "error": "onnx2tf_tf conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "dynamic_int8",
+      "quantizer": "litert_quantizer",
+      "status": "failed",
+      "stage": "convert",
+      "error": "onnx2tf_tf conversion failed (see the fp32 entry)"
+    },
+    {
+      "backbone": "convnext_tiny.dinov3_lvd1689m",
+      "method": "onnx2tf_tf",
+      "precision": "dynamic_int8",
+      "quantizer": "native",
+      "status": "failed",
+      "stage": "convert",
+      "error": "onnx2tf_tf conversion failed (see the fp32 entry)"
+    }
+  ],
+  "summary_markdown": "| backbone | method | precision | quantizer | status | size MB | max abs diff species logits | max abs diff embedding | top-1 agreement | CPU median ms |\n|---|---|---|---|---|---|---|---|---|---|\n| vit_small_patch16_dinov3.lvd1689m | litert_torch | fp32 | - | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | litert_torch | fp16 | litert_quantizer | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | litert_torch | fp16 | native | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | litert_torch | dynamic_int8 | litert_quantizer | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | litert_torch | dynamic_int8 | native | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf | fp32 | - | ok | 83.1 | 4.95e-06 | 8.70e-06 | 1.000 | 66.8 |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf | fp16 | litert_quantizer | ok | 51.9 | 5.72e-04 | 2.16e-03 | 1.000 | 66.7 |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf | fp16 | native | failed (validate) | 41.6 | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf | dynamic_int8 | litert_quantizer | ok | 21.6 | 8.66e-02 | 2.08e-01 | 1.000 | 45.4 |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf | dynamic_int8 | native | failed (load) | 36.6 | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf_tf | fp32 | - | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf_tf | fp16 | litert_quantizer | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf_tf | fp16 | native | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf_tf | dynamic_int8 | litert_quantizer | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| vit_small_patch16_dinov3.lvd1689m | onnx2tf_tf | dynamic_int8 | native | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | litert_torch | fp32 | - | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | litert_torch | fp16 | litert_quantizer | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | litert_torch | fp16 | native | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | litert_torch | dynamic_int8 | litert_quantizer | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | litert_torch | dynamic_int8 | native | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf | fp32 | - | ok | 107.1 | 2.62e-06 | 5.42e-06 | 1.000 | 101.6 |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf | fp16 | litert_quantizer | ok | 53.7 | 1.16e-03 | 2.65e-03 | 1.000 | 101.5 |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf | fp16 | native | failed (validate) | 53.6 | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf | dynamic_int8 | litert_quantizer | ok | 27.5 | 6.29e-01 | 1.72e+00 | 1.000 | 334.4 |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf | dynamic_int8 | native | failed (load) | 27.6 | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf_tf | fp32 | - | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf_tf | fp16 | litert_quantizer | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf_tf | fp16 | native | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf_tf | dynamic_int8 | litert_quantizer | failed (convert) | n/a | n/a | n/a | n/a | n/a |\n| convnext_tiny.dinov3_lvd1689m | onnx2tf_tf | dynamic_int8 | native | failed (convert) | n/a | n/a | n/a | n/a | n/a |"
+}

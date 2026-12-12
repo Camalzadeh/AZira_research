@@ -1,0 +1,15 @@
+# Deployment protocol: all species known. Open-set evaluation then relies on extra sources
+# (unknown_species, other_organisms) - without them only closed-set metrics are available.
+_base_: base.yaml
+
+name: gbif15_all_known
+output_dir: prepared/gbif15_all_known
+
+sources:
+  species:
+    root: "G:/My Drive/Pest Detection/dataset"
+  unknown_species:
+    root: "G:/My Drive/Pest Detection/images/app_preview_images"   # minor-species previews, if present
+
+holdout:
+  auto_count: 0

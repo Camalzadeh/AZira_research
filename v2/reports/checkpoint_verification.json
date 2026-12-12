@@ -1,0 +1,243 @@
+{
+  "generated_by": "scripts/verify_checkpoints.py",
+  "project_root": "D:\\azira-pest\\v2",
+  "environment": {
+    "timestamp": "2026-12-12T08:30:19",
+    "python": "3.14.6",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "cuda": "12.8",
+    "git_commit": null,
+    "timm": "1.0.32",
+    "gpu": "NVIDIA GeForce RTX 5060"
+  },
+  "compare_official": false,
+  "all_ok": true,
+  "backbones": [
+    {
+      "config": "configs/dinov3_vits16.yaml",
+      "name": "vit_small_patch16_dinov3.lvd1689m",
+      "hf_repo": "timm/vit_small_patch16_dinov3.lvd1689m",
+      "revision": "3bf4720a82ec2066db88137180ff1f83a675cef0",
+      "filename": "model.safetensors",
+      "expected_sha256": "2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040",
+      "timm": "1.0.32",
+      "license_config": "dinov3-license",
+      "weights": {
+        "path": "C:\\Users\\user\\.cache\\huggingface\\hub\\models--timm--vit_small_patch16_dinov3.lvd1689m\\snapshots\\3bf4720a82ec2066db88137180ff1f83a675cef0\\model.safetensors",
+        "size_bytes": 86362376,
+        "size_mb": 82.36,
+        "sha256": "2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040"
+      },
+      "hf_metadata": {
+        "repo": "timm/vit_small_patch16_dinov3.lvd1689m",
+        "requested_revision": "3bf4720a82ec2066db88137180ff1f83a675cef0",
+        "sha": "3bf4720a82ec2066db88137180ff1f83a675cef0",
+        "gated": false,
+        "license": "other",
+        "license_name": "dinov3-license",
+        "license_link": "https://ai.meta.com/resources/models-and-libraries/dinov3-license",
+        "license_tags": [
+          "license:other"
+        ]
+      },
+      "official_metadata": {
+        "repo": "facebook/dinov3-vits16-pretrain-lvd1689m",
+        "requested_revision": null,
+        "sha": "114c1379950215c8b35dfcd4e90a5c251dde0d32",
+        "gated": "manual",
+        "license": "other",
+        "license_name": "dinov3-license",
+        "license_link": "https://ai.meta.com/resources/models-and-libraries/dinov3-license",
+        "license_tags": [
+          "license:other"
+        ]
+      },
+      "license_file": {
+        "file": "LICENSE.md",
+        "revision": "3bf4720a82ec2066db88137180ff1f83a675cef0",
+        "sha256": "25d122eb8f5b880fd23c736fb6ea8018ee45c12237e00b8a86d14c653904999e",
+        "size_bytes": 7503
+      },
+      "num_params": 21586944,
+      "num_features": 384,
+      "timm_kwargs": {
+        "drop_path_rate": 0.1,
+        "global_pool": "token",
+        "img_size": 224
+      },
+      "pretrained_cfg": {
+        "input_size": [
+          3,
+          256,
+          256
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "interpolation": "bicubic",
+        "crop_pct": 1.0,
+        "crop_mode": "center",
+        "license": "dinov3-license"
+      },
+      "data_config": {
+        "input_size": 224,
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "interpolation": "bicubic",
+        "crop_pct": 1.0
+      },
+      "forward": {
+        "input_shape": [
+          2,
+          3,
+          224,
+          224
+        ],
+        "output_shape": [
+          2,
+          384
+        ],
+        "expected_shape": [
+          2,
+          384
+        ],
+        "finite": true,
+        "output_std": 0.5201452374458313
+      },
+      "checks": {
+        "sha256": true,
+        "forward": true,
+        "license_file": true
+      },
+      "ok": true
+    },
+    {
+      "config": "configs/dinov3_convnext_tiny.yaml",
+      "name": "convnext_tiny.dinov3_lvd1689m",
+      "hf_repo": "timm/convnext_tiny.dinov3_lvd1689m",
+      "revision": "39c7bb32f83c11bbb13cb23058f8852a4dac88ed",
+      "filename": "model.safetensors",
+      "expected_sha256": "a7637753a2e85d709d1a5474e13382d39e7bc581a35868b477585c970f36847f",
+      "timm": "1.0.32",
+      "license_config": "dinov3-license",
+      "weights": {
+        "path": "C:\\Users\\user\\.cache\\huggingface\\hub\\models--timm--convnext_tiny.dinov3_lvd1689m\\snapshots\\39c7bb32f83c11bbb13cb23058f8852a4dac88ed\\model.safetensors",
+        "size_bytes": 111298008,
+        "size_mb": 106.14,
+        "sha256": "a7637753a2e85d709d1a5474e13382d39e7bc581a35868b477585c970f36847f"
+      },
+      "hf_metadata": {
+        "repo": "timm/convnext_tiny.dinov3_lvd1689m",
+        "requested_revision": "39c7bb32f83c11bbb13cb23058f8852a4dac88ed",
+        "sha": "39c7bb32f83c11bbb13cb23058f8852a4dac88ed",
+        "gated": false,
+        "license": "other",
+        "license_name": "dinov3-license",
+        "license_link": "https://ai.meta.com/resources/models-and-libraries/dinov3-license",
+        "license_tags": [
+          "license:other"
+        ]
+      },
+      "official_metadata": {
+        "repo": "facebook/dinov3-convnext-tiny-pretrain-lvd1689m",
+        "requested_revision": null,
+        "sha": "10d30274b4d445111e2d5bf75ac93bbd94db274b",
+        "gated": "manual",
+        "license": "other",
+        "license_name": "dinov3-license",
+        "license_link": "https://ai.meta.com/resources/models-and-libraries/dinov3-license",
+        "license_tags": [
+          "license:other"
+        ]
+      },
+      "license_file": {
+        "file": "LICENSE.md",
+        "revision": "39c7bb32f83c11bbb13cb23058f8852a4dac88ed",
+        "sha256": "25d122eb8f5b880fd23c736fb6ea8018ee45c12237e00b8a86d14c653904999e",
+        "size_bytes": 7503
+      },
+      "num_params": 27820128,
+      "num_features": 768,
+      "timm_kwargs": {
+        "drop_path_rate": 0.1
+      },
+      "pretrained_cfg": {
+        "input_size": [
+          3,
+          224,
+          224
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "interpolation": "bicubic",
+        "crop_pct": 1.0,
+        "crop_mode": "center",
+        "license": "dinov3-license"
+      },
+      "data_config": {
+        "input_size": 224,
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "interpolation": "bicubic",
+        "crop_pct": 1.0
+      },
+      "forward": {
+        "input_shape": [
+          2,
+          3,
+          224,
+          224
+        ],
+        "output_shape": [
+          2,
+          768
+        ],
+        "expected_shape": [
+          2,
+          768
+        ],
+        "finite": true,
+        "output_std": 1.8538005352020264
+      },
+      "checks": {
+        "sha256": true,
+        "forward": true,
+        "license_file": true
+      },
+      "ok": true
+    }
+  ]
+}

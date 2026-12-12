@@ -1,0 +1,16 @@
+﻿# DINOv3 ViT-S/16 (LVD-1689M pretraining), timm-format weights pinned by commit and SHA-256.
+# Verify with: python scripts/verify_checkpoints.py --config configs/dinov3_vits16.yaml
+_base_: base.yaml
+
+experiment:
+  name: dinov3_vits16
+
+model:
+  backbone:
+    name: vit_small_patch16_dinov3.lvd1689m   # timm name incl. pretrained tag (selects preprocessing cfg)
+    hf_repo: timm/vit_small_patch16_dinov3.lvd1689m
+    revision: 3bf4720a82ec2066db88137180ff1f83a675cef0
+    filename: model.safetensors
+    sha256: 2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040
+    official_repo: facebook/dinov3-vits16-pretrain-lvd1689m
+    global_pool: token          # normalized CLS token, as in upstream DINOv3 (timm default would be 'avg')

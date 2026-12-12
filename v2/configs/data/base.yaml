@@ -1,0 +1,54 @@
+# Base configuration for scripts/prepare_data.py (scan -> audit -> dedup -> group -> split).
+# Dataset configs inherit from this file via `_base_` and may only override existing keys.
+# Relative paths are resolved against the v2/ folder; image roots are usually absolute.
+
+name: dataset
+output_dir: prepared/dataset     # manifest.csv, class_map.json, audit.{json,md}, splits.tsv, ...
+seed: 42
+num_workers: 8                   # processes for image checking / hashing
+extensions: [".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tif", ".tiff"]
+
+sources:
+  species:                       # one sub-folder per known pest species (folder name = class name)
+    root: null
+    split_subdirs: [train, val, test]   # if root/<train|val|test>/<class>/ exists, these are merged
+                                        # (the old split is ignored and re-made by group)
+    exclude_classes: []
+  pest_free:                     # images with no pest visible (flat folder or any sub-folders)
+    root: null
+    exclude_classes: []          # first-level sub-folders to skip
+  other_organisms:               # non-target insects / other organisms (flat or per-taxon folders)
+    root: null
+    exclude_classes: []
+  unknown_species:               # extra species never used for training: open-set test only
+    root: null
+    exclude_classes: []          # sub-folders with a known species name are always skipped
+
+holdout:                         # species from `sources.species` reserved as genuinely unseen
+  unknown_classes: []            # explicit folder names (test only)
+  auto_count: 0                  # if unknown_classes is empty: pick this many at random (seeded)
+  val_unknown_classes: []        # optional, disjoint: held-out species placed in val for calibration
+                                 # diagnostics only (never trained on, never used to fit a temperature,
+                                 # threshold or INT8 calibration range, never in test)
+  min_images_per_class: 30       # known species with fewer usable images are excluded (reported)
+
+audit:
+  min_side: 32                   # smaller images are excluded as unusable
+  max_aspect_ratio: 8.0
+  compute_quality: true          # image-quality statistics for the audit report
+
+grouping:
+  filename_regex: '^(\d+)_'      # group id from file name; GBIF files are <gbifID>_<hash>.<ext>.
+                                 # null = one group per image. Groups never cross splits.
+
+dedup:
+  near_duplicates: true
+  hash_size: 8                   # dHash bits = hash_size^2
+  max_hamming: 4                 # near-duplicate if Hamming distance <= this
+  action: group                  # group = keep all copies in one split | drop = keep one per cluster
+  drop_label_conflicts: true     # duplicates carrying different labels are excluded
+
+split:
+  ratios: {train: 0.8, val: 0.1, test: 0.1}
+  existing_split_file: null      # optional TSV with columns split, class, filename to reuse
+  other_organisms_in_train: true # false = other organisms only in val/test

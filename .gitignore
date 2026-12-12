@@ -22,8 +22,11 @@ data/gbif-exports/
 __pycache__/
 *.pyc
 .venv/
+.venv-*/
 venv/
 .ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
 
 # Experiment trackers
 wandb/

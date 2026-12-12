@@ -1,0 +1,19 @@
+# Benchmark protocol: the GBIF pest dataset with 3 species held out as genuinely unseen (open-set test).
+# Edit the roots to where the images are on your machine. The old train/val/test sub-folders are
+# merged and re-split by GBIF occurrence (gbifID), see ../../../data/README.md.
+_base_: base.yaml
+
+name: gbif15_holdout3
+output_dir: prepared/gbif15_holdout3
+
+sources:
+  species:
+    root: "G:/My Drive/Pest Detection/dataset"
+  unknown_species:
+    # Optional: preview images of minor species (Tuta absoluta, ...) downloaded by
+    # data/pipeline/download_minor_previews.py. Sub-folders of known species are skipped.
+    root: null
+
+holdout:
+  unknown_classes: []            # set explicit names to choose the held-out species yourself
+  auto_count: 3
