@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1010" viewBox="-10 -60 980 1010">
+<style>
+text{font-family:"Segoe UI",system-ui,sans-serif;fill:#1c2b22}
+.t1{font-size:15px;font-weight:700}.t2{font-size:12.5px;fill:#3d4a42}.tl{font-size:12px;fill:#5d6b62;font-style:italic}
+.tag{font-size:11px;font-weight:700;fill:#ffffff}.h{font-size:20px;font-weight:700}
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7b8a80"/>
+  </marker>
+</defs>
+<rect x="-10" y="-60" width="980" height="1010" fill="#ffffff"/>
+<text x="10" y="-25" class="h">v2 (combined): team sketch + Hüseyn's engine</text>
+
+<!-- arrows -->
+<g stroke="#7b8a80" stroke-width="1.8" fill="none" marker-end="url(#a)">
+  <line x1="480" y1="76" x2="480" y2="106"/>
+  <line x1="630" y1="140" x2="716" y2="140"/>
+  <line x1="480" y1="170" x2="480" y2="201"/>
+  <line x1="660" y1="237" x2="716" y2="237"/>
+  <line x1="480" y1="269" x2="480" y2="301"/>
+  <path d="M480,375 L480,398 L230,398 L230,416"/>
+  <path d="M480,398 L730,398 L730,416"/>
+  <path d="M230,504 L230,530 L380,530 L380,556"/>
+  <path d="M730,504 L730,530 L580,530 L580,556"/>
+  <line x1="480" y1="630" x2="480" y2="666"/>
+  <line x1="480" y1="740" x2="480" y2="766"/>
+</g>
+<g stroke="#7b8a80" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#a)">
+  <line x1="120" y1="364" x2="120" y2="416"/>
+  <line x1="840" y1="364" x2="840" y2="416"/>
+</g>
+<text x="672" y="132" class="tl">fail</text>
+<text x="667" y="229" class="tl">nothing found</text>
+<text x="492" y="290" class="tl">cropped pest</text>
+
+<!-- bus + outputs -->
+<g stroke="#7b8a80" stroke-width="1.8" fill="none"><line x1="116" y1="770" x2="844" y2="770"/></g>
+<g stroke="#7b8a80" stroke-width="1.8" fill="none" marker-end="url(#a)">
+  <line x1="116" y1="770" x2="116" y2="790"/><line x1="298" y1="770" x2="298" y2="790"/>
+  <line x1="480" y1="770" x2="480" y2="790"/><line x1="662" y1="770" x2="662" y2="790"/>
+  <line x1="844" y1="770" x2="844" y2="790"/>
+</g>
+
+<!-- photo -->
+<rect x="330" y="20" width="300" height="56" rx="12" fill="#eceff1" stroke="#9aa7b0"/>
+<text x="480" y="44" text-anchor="middle" class="t1">Photo</text>
+<text x="480" y="64" text-anchor="middle" class="t2">user photo · EXIF · RGB</text>
+
+<!-- quality gate -->
+<rect x="330" y="110" width="300" height="60" rx="12" fill="#fdf1dc" stroke="#d9a650"/>
+<text x="480" y="135" text-anchor="middle" class="t1">Image-quality gate</text>
+<text x="480" y="156" text-anchor="middle" class="t2">size · blur · exposure · contrast</text>
+<rect x="720" y="120" width="180" height="40" rx="20" fill="#fbe4e1" stroke="#c0392b"/>
+<text x="810" y="145" text-anchor="middle" class="t1" style="fill:#c0392b">retake</text>
+
+<!-- detector -->
+<rect x="300" y="205" width="360" height="64" rx="12" fill="#e3eefa" stroke="#2b6cb0" stroke-dasharray="6 4"/>
+<text x="480" y="231" text-anchor="middle" class="t1">Find and crop the pest (detector)</text>
+<text x="480" y="252" text-anchor="middle" class="t2">for small pests: aphids, mites, thrips · phase 3</text>
+<rect x="720" y="217" width="180" height="40" rx="20" fill="#e3eefa" stroke="#2b6cb0"/>
+<text x="810" y="242" text-anchor="middle" class="t1" style="fill:#2b6cb0">no_pest</text>
+
+<!-- encoder -->
+<rect x="250" y="305" width="460" height="70" rx="14" fill="#e3f1e8" stroke="#4f9d72"/>
+<text x="480" y="332" text-anchor="middle" class="t1">Image encoder (BioCLIP-style)</text>
+<text x="480" y="354" text-anchor="middle" class="t2">images and text share one space → one embedding</text>
+
+<!-- gallery & text knowledge -->
+<rect x="20" y="300" width="200" height="64" rx="10" fill="#fafcfa" stroke="#9aa7b0"/>
+<text x="120" y="324" text-anchor="middle" class="t1">Gallery</text>
+<text x="120" y="345" text-anchor="middle" class="t2">per species: 5–50 verified photos</text>
+<rect x="740" y="300" width="200" height="64" rx="10" fill="#fafcfa" stroke="#9aa7b0"/>
+<text x="840" y="324" text-anchor="middle" class="t1">Species knowledge</text>
+<text x="840" y="345" text-anchor="middle" class="t2">Latin name + description (pests.csv)</text>
+
+<!-- branches -->
+<rect x="80" y="420" width="300" height="84" rx="12" fill="#e3eefa" stroke="#6b9bd2"/>
+<text x="230" y="446" text-anchor="middle" class="t1">Few-shot: compare with photos</text>
+<text x="230" y="467" text-anchor="middle" class="t2">kNN · prototype (cosine)</text>
+<text x="230" y="487" text-anchor="middle" class="t2">p_fs: species with a gallery</text>
+
+<rect x="580" y="420" width="300" height="84" rx="12" fill="#eee8fb" stroke="#9179d6"/>
+<text x="730" y="446" text-anchor="middle" class="t1">Zero-shot: compare with text</text>
+<text x="730" y="467" text-anchor="middle" class="t2">cosine(image, text embedding)</text>
+<text x="730" y="487" text-anchor="middle" class="t2">p_zs: every species in the library</text>
+
+<!-- fusion -->
+<rect x="280" y="560" width="400" height="70" rx="12" fill="#eee8fb" stroke="#6b46c1"/>
+<text x="480" y="587" text-anchor="middle" class="t1">Fusion</text>
+<text x="480" y="609" text-anchor="middle" class="t2">p = w·p_fs + (1−w)·p_zs · branch agreement check</text>
+
+<!-- decision -->
+<rect x="230" y="670" width="500" height="70" rx="14" fill="#1e3a2c"/>
+<text x="480" y="698" text-anchor="middle" class="t1" style="fill:#ffffff">Calibrated decision</text>
+<text x="480" y="720" text-anchor="middle" class="t2" style="fill:#cfe3d6">temperatures, w and all thresholds fitted on validation only</text>
+
+<!-- outputs -->
+<rect x="31" y="794" width="170" height="62" rx="12" fill="#e3f1e8" stroke="#1f7a4a"/>
+<text x="116" y="819" text-anchor="middle" class="t1" style="fill:#1f7a4a">known_pest</text>
+<text x="116" y="840" text-anchor="middle" class="t2">species + source (photo/text)</text>
+<rect x="213" y="794" width="170" height="62" rx="12" fill="#fdf1dc" stroke="#b7791f"/>
+<text x="298" y="819" text-anchor="middle" class="t1" style="fill:#b7791f">unknown_organism</text>
+<text x="298" y="840" text-anchor="middle" class="t2">neither branch matches</text>
+<rect x="395" y="794" width="170" height="62" rx="12" fill="#e3eefa" stroke="#2b6cb0"/>
+<text x="480" y="819" text-anchor="middle" class="t1" style="fill:#2b6cb0">no_pest</text>
+<text x="480" y="840" text-anchor="middle" class="t2">no pest found</text>
+<rect x="577" y="794" width="170" height="62" rx="12" fill="#eceff1" stroke="#5f6b75"/>
+<text x="662" y="819" text-anchor="middle" class="t1" style="fill:#5f6b75">uncertain</text>
+<text x="662" y="840" text-anchor="middle" class="t2">branches disagree / weak</text>
+<rect x="759" y="794" width="170" height="62" rx="12" fill="#fbe4e1" stroke="#c0392b"/>
+<text x="844" y="819" text-anchor="middle" class="t1" style="fill:#c0392b">retake</text>
+<text x="844" y="840" text-anchor="middle" class="t2">poor photo</text>
+
+<!-- source tags -->
+<g>
+  <rect x="556" y="100" width="70" height="20" rx="10" fill="#1f7a4a"/><text x="591" y="114" text-anchor="middle" class="tag">Hüseyn</text>
+  <rect x="586" y="195" width="70" height="20" rx="10" fill="#2b6cb0"/><text x="621" y="209" text-anchor="middle" class="tag">sketch</text>
+  <rect x="636" y="295" width="70" height="20" rx="10" fill="#6b46c1"/><text x="671" y="309" text-anchor="middle" class="tag">new</text>
+  <rect x="306" y="410" width="70" height="20" rx="10" fill="#2b6cb0"/><text x="341" y="424" text-anchor="middle" class="tag">sketch</text>
+  <rect x="806" y="410" width="70" height="20" rx="10" fill="#2b6cb0"/><text x="841" y="424" text-anchor="middle" class="tag">sketch</text>
+  <rect x="606" y="550" width="70" height="20" rx="10" fill="#6b46c1"/><text x="641" y="564" text-anchor="middle" class="tag">new</text>
+  <rect x="656" y="660" width="70" height="20" rx="10" fill="#1f7a4a"/><text x="691" y="674" text-anchor="middle" class="tag">Hüseyn</text>
+</g>
+
+<!-- legend -->
+<g>
+  <rect x="20" y="890" width="70" height="20" rx="10" fill="#2b6cb0"/><text x="55" y="904" text-anchor="middle" class="tag">sketch</text>
+  <text x="100" y="905" class="t2">from the team sketch</text>
+  <rect x="260" y="890" width="70" height="20" rx="10" fill="#1f7a4a"/><text x="295" y="904" text-anchor="middle" class="tag">Hüseyn</text>
+  <text x="340" y="905" class="t2">reused from Hüseyn's code</text>
+  <rect x="560" y="890" width="70" height="20" rx="10" fill="#6b46c1"/><text x="595" y="904" text-anchor="middle" class="tag">new</text>
+  <text x="640" y="905" class="t2">added to join the two</text>
+  <text x="20" y="935" class="t2">Dashed box: later phase. Dashed arrow: prepared offline, shipped as a data file.</text>
+</g>
+</svg>
