@@ -1,0 +1,45 @@
+class_name,latin_name,common_name,taxonomy,description,include,needs_review,origin
+Helicoverpa armigera,Helicoverpa armigera,,,,yes,,class_map
+Cydia pomonella,Cydia pomonella,,,,yes,,class_map
+Tetranychus_urticae,Tetranychus urticae,,,,yes,,class_map
+Aphis gossypii,Aphis gossypii,,,,yes,,class_map
+Agrotis segetum,Agrotis segetum,,,,yes,,class_map
+Halyomorpha halys,Halyomorpha halys,,,,yes,,class_map
+Calliptamus italicus,Calliptamus italicus,,,,yes,,class_map
+Eriosoma lanigerum,Eriosoma lanigerum,,,,yes,,class_map
+Anthonomus pomorum (Linnaeus),Anthonomus pomorum,,,,yes,,class_map
+Thrips tabaci (Lindeman),Thrips tabaci,,,,yes,,class_map
+Zabrus tenebrioides,Zabrus tenebrioides,,,,yes,,class_map
+Hyalopterus pruni,Hyalopterus pruni,,,,yes,,class_map
+Locusta migratoria L,Locusta migratoria,,,,yes,,class_map
+Spodoptera exigua,Spodoptera exigua,,,,yes,,class_map
+Delia platura,Delia platura,,,,yes,,class_map
+Tuta absoluta,Tuta absoluta,,,,yes,,pests.csv
+Quadraspidiotus perniciosus,Quadraspidiotus perniciosus,,,,yes,,pests.csv
+Microtus arvalis,Microtus arvalis,,,,yes,yes,pests.csv
+Eurygaster integriceps,Eurygaster integriceps,,,,yes,,pests.csv
+Grapholitha molesta,Grapholitha molesta,,,,yes,,pests.csv
+Grapholita funebrana,Grapholita funebrana,,,,yes,,pests.csv
+Schizaphis graminum,Schizaphis graminum,,,,yes,,pests.csv
+Aphis pomi,Aphis pomi,,,,yes,,pests.csv
+Panonychus ulmi,Panonychus ulmi,,,,yes,,pests.csv
+Agriotes spp,Agriotes spp,,,,yes,yes,pests.csv
+Balanius nucum,Balanius nucum,,,,yes,,pests.csv
+Anisoplia major,Anisoplia major,,,,yes,,pests.csv
+Psylla pyri,Psylla pyri,,,,yes,,pests.csv
+Pyrausta nubilalis,Pyrausta nubilalis,,,,yes,,pests.csv
+Cydia pyrivora,Cydia pyrivora,,,,yes,,pests.csv
+Pectinophora malvella,Pectinophora malvella,,,,yes,,pests.csv
+Pistacia fruit,Pistacia fruit,,,,yes,yes,pests.csv
+Saissetia oleae,Saissetia oleae,,,,yes,,pests.csv
+Malacosoma neustria,Malacosoma neustria,,,,yes,,pests.csv
+Parlatoria oleae,Parlatoria oleae,,,,yes,,pests.csv
+Hyphantria cunea,Hyphantria cunea,,,,yes,,pests.csv
+Anacridium aegyptium,Anacridium aegyptium,,,,yes,,pests.csv
+Balaninus elephas,Balaninus elephas,,,,yes,,pests.csv
+Xanthomonas arboricola,Xanthomonas arboricola,,,,yes,yes,pests.csv
+Xanthomonos juglandis,Xanthomonos juglandis,,,,yes,yes,pests.csv
+Eriophyes tristriatus,Eriophyes tristriatus,,,,yes,yes,pests.csv
+Lepidosaphes ulmi,Lepidosaphes ulmi,,,,yes,,pests.csv
+Ceroplastes japonicus,Ceroplastes japonicus,,,,yes,,pests.csv
+Pectinophora gossypiella,Pectinophora gossypiella,,,,yes,,pests.csv

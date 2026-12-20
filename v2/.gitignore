@@ -11,3 +11,8 @@ runs/*_tflite_investigation/
 
 # best checkpoint not yet confirmed by last.pt (left only by a crash; settled on resume)
 *.pt.pending
+
+# hybrid runs: cached image embeddings, banks and phone banks are large and derived from the images
+runs/*/embeddings/
+runs/*/banks/
+runs/*/export/*.bin

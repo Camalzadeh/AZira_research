@@ -1,0 +1,133 @@
+# Hybrid recogniser (architecture "v2 combined", ../../architectures/v2-birlesmis/):
+# few-shot gallery + zero-shot species text on one image-text encoder, inside the open-set
+# decision of pest_engine. This file is its own schema (no _base_): every key used by
+# pest_engine.hybrid is listed here with its default. Relative paths are resolved against v2/.
+#
+#   python scripts/hybrid_build.py     --config configs/hybrid/bioclip.yaml
+#   python scripts/hybrid_calibrate.py --run runs/<date>_hybrid_bioclip
+#   python scripts/hybrid_evaluate.py  --run runs/<date>_hybrid_bioclip
+
+experiment:
+  name: hybrid_bioclip
+  output_root: runs
+  seed: 42
+  notes: ""
+
+data:
+  prepared_dir: prepared/gbif15_holdout3   # same prepared split as the DINOv3 runs (comparable numbers)
+  image_roots: {}                           # optional override of image roots, keyed by source
+  batch_size: 64
+  num_workers: 4
+  pin_memory: true
+
+encoder:
+  library: open_clip
+  arch: ViT-B-16                # open_clip architecture name of the checkpoint
+  hf_repo: imageomics/bioclip   # Hugging Face repo with open_clip weights
+  revision: null                # pin a commit before any reported run
+  filename: open_clip_pytorch_model.bin
+  sha256: null                  # pin together with the revision; null = unverified (warning)
+  weights_path: null            # local file instead of hf_repo
+  visual_checkpoint: null       # fine-tuned image tower (scripts/hybrid_finetune.py output)
+  input_size: null              # null = the checkpoint's preprocess config
+  interpolation: null
+  mean: null
+  std: null
+  device: auto
+  amp: true                     # autocast for embedding extraction (CUDA only); banks are stored in fp32
+
+knowledge:
+  # One row per species the app should be able to name (see scripts/hybrid_make_knowledge.py).
+  # Required columns: class_name, latin_name. Optional: common_name, taxonomy, description.
+  # class_name must equal the species name in class_map.json for species that have photos.
+  csv: knowledge/species_knowledge.csv
+  templates:                    # one text embedding per template; a template is skipped if a field is empty
+    - "a photo of {latin_name}."
+    - "a photo of {taxonomy} {latin_name}."
+    - "a photo of {latin_name}, {common_name}."
+    - "a photo of {latin_name}: {description}"
+  exclude_holdout: true         # true: held-out species stay unknown (open-set benchmark)
+                                # false: held-out species get text only (measures text-only recognition)
+  batch_size: 64
+
+gallery:
+  max_per_class: null           # cap gallery photos per species (null = all train photos)
+  selection: random             # random | spread (farthest-point sampling in embedding space)
+  mode: knn_mean                # prototype | knn_mean | max
+  knn_k: 5
+
+presence:
+  enabled: auto                 # auto = only if train and val both have pest-free photos
+  c: 1.0                        # inverse L2 strength of the logistic-regression probe
+
+fusion:
+  weight_grid: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]   # candidates for w (val NLL)
+  weight: null                  # fixed w instead of the grid search
+
+calibration:
+  ood_target_tpr: 0.95          # known species accepted by each branch's similarity gate (val)
+  species_target_selective_accuracy: 0.95
+  text_only_target_selective_accuracy: 0.90
+  presence_target_recall: 0.98
+  presence_target_fpr: 0.05
+  species_min_confidence: 0.0
+  overrides: {}                 # hand-set values, e.g. {t_fs: 0.25, confidence_threshold: 0.6}
+
+decision:
+  quality_check: true
+  use_presence: auto
+  disagreement_min_prob: 0.5    # both branches at least this sure of different species -> uncertain
+  min_margin: 0.0
+  top_k: 3
+
+quality:                        # same gate and defaults as configs/base.yaml
+  analysis_max_side: 512
+  min_side: 160
+  min_laplacian_var: 25.0
+  min_brightness: 0.12
+  max_brightness: 0.92
+  max_clipped_fraction: 0.35
+  min_contrast: 0.04
+
+detector:
+  enabled: false                # phase 3; no detector is trained yet
+  margin: 0.15                  # relative margin around a detected box
+  min_score: 0.3
+
+finetune:                       # phase 2: contrastive fine-tuning of the image tower against species text
+  epochs: 10
+  batch_size: 32
+  lr: 1.0e-5
+  weight_decay: 0.05
+  trainable_fraction: 0.35      # last fraction of the visual transformer blocks
+  logit_scale: 100.0            # fixed CLIP temperature for the image-text loss
+  warmup_epochs: 1
+  early_stopping_patience: 3
+  augment:                      # same augmentation keys as configs/base.yaml data.augment
+    random_resized_crop_scale: [0.35, 1.0]
+    random_resized_crop_ratio: [0.75, 1.3333]
+    hflip_p: 0.5
+    vflip_p: 0.5
+    rot90: true
+    rotation_degrees: 15
+    color_jitter_p: 0.8
+    brightness: 0.3
+    contrast: 0.3
+    saturation: 0.25
+    hue: 0.02
+    blur_p: 0.15
+    blur_sigma: [0.1, 2.0]
+    jpeg_p: 0.25
+    jpeg_quality: [35, 95]
+    noise_p: 0.1
+    noise_sigma: 0.03
+    perspective_p: 0.1
+    perspective_distortion: 0.2
+    erasing_p: 0.1
+
+evaluation:
+  split: test
+
+export:
+  opset: 18
+  bank_dtype: float16           # gallery.bin / text.bin precision on the phone

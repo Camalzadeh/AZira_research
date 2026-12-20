@@ -22,6 +22,10 @@ backbones are compared on the same grouped split: **ViT-S/16** (`configs/dinov3_
 
 Next step for the team: copy the dataset in, edit the data config roots, run the commands below.
 
+A second recogniser, the hybrid image-text design (few-shot gallery + zero-shot species text on a
+BioCLIP-style encoder), lives in `src/pest_engine/hybrid/`; see `docs/hybrid.md`. It is written
+but has not been run.
+
 ## Architecture
 
 ```

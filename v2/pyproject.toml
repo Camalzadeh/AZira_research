@@ -27,6 +27,7 @@ dependencies = [
 export = ["onnx>=1.16", "onnxruntime>=1.18", "onnxscript>=0.1"]
 official = ["transformers>=4.56"]   # only for scripts/verify_checkpoints.py --compare-official
 tensorboard = ["tensorboard>=2.15"]
+hybrid = ["open_clip_torch>=2.24"]   # pest_engine.hybrid (BioCLIP-style image-text encoder)
 dev = ["pytest>=8"]
 
 [tool.setuptools.packages.find]

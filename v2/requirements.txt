@@ -17,5 +17,7 @@ matplotlib>=3.8
 onnx>=1.16
 onnxruntime>=1.18
 onnxscript>=0.1
+# hybrid recogniser (pest_engine.hybrid, configs/hybrid/)
+open_clip_torch>=2.24
 # dev
 pytest>=8
