@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="680" viewBox="-20 -60 940 680">
+<style>
+text{font-family:"Segoe UI",system-ui,sans-serif;fill:#1c2b22}
+.t1{font-size:15px;font-weight:700}.t2{font-size:12.5px;fill:#3d4a42}.tl{font-size:12px;fill:#5d6b62;font-style:italic}
+.h{font-size:20px;font-weight:700}
+</style>
+<rect x="-20" y="-60" width="940" height="680" fill="#ffffff"/>
+<text x="0" y="-25" class="h">v1 (Hüseyn): decision order</text>
+
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7b8a80"/>
+    </marker>
+  </defs>
+  <g stroke="#7b8a80" stroke-width="1.8" fill="none" marker-end="url(#b)">
+    <line x1="560" y1="48" x2="636" y2="48"/><line x1="560" y1="138" x2="636" y2="138"/>
+    <line x1="560" y1="228" x2="636" y2="228"/><line x1="560" y1="318" x2="636" y2="318"/>
+    <line x1="560" y1="408" x2="636" y2="408"/><line x1="560" y1="498" x2="636" y2="498"/>
+    <line x1="310" y1="78" x2="310" y2="104"/><line x1="310" y1="168" x2="310" y2="194"/>
+    <line x1="310" y1="258" x2="310" y2="284"/><line x1="310" y1="348" x2="310" y2="374"/>
+    <line x1="310" y1="438" x2="310" y2="464"/>
+  </g>
+  <g class="tl">
+    <text x="598" y="40" text-anchor="middle">yes</text><text x="598" y="130" text-anchor="middle">yes</text>
+    <text x="598" y="220" text-anchor="middle">yes</text><text x="598" y="310" text-anchor="middle">yes</text>
+    <text x="598" y="400" text-anchor="middle">yes</text>
+    <text x="326" y="96">no</text><text x="326" y="186">no</text><text x="326" y="276">no</text>
+    <text x="326" y="366">no</text><text x="326" y="456">no</text>
+  </g>
+
+  <g>
+    <rect x="60" y="18" width="500" height="60" rx="12" fill="#fff" stroke="#9aa7b0"/>
+    <text x="80" y="44" class="t1">1. Is the photo too poor?</text>
+    <text x="80" y="64" class="t2">too small, blurred, too dark or too bright</text>
+    <rect x="640" y="28" width="200" height="40" rx="20" fill="#fbe4e1" stroke="#c0392b"/>
+    <text x="740" y="53" text-anchor="middle" class="t1" style="fill:#c0392b">retake</text>
+
+    <rect x="60" y="108" width="500" height="60" rx="12" fill="#fff" stroke="#9aa7b0"/>
+    <text x="80" y="134" class="t1">2. Presence probability below the "absent" threshold? *</text>
+    <text x="80" y="154" class="t2">the presence head says there is no organism</text>
+    <rect x="640" y="118" width="200" height="40" rx="20" fill="#e3eefa" stroke="#2b6cb0"/>
+    <text x="740" y="143" text-anchor="middle" class="t1" style="fill:#2b6cb0">no_pest</text>
+
+    <rect x="60" y="198" width="500" height="60" rx="12" fill="#fff" stroke="#9aa7b0"/>
+    <text x="80" y="224" class="t1">3. Presence probability between the two thresholds? *</text>
+    <text x="80" y="244" class="t2">not clear whether anything is there</text>
+    <rect x="640" y="208" width="200" height="40" rx="20" fill="#eceff1" stroke="#5f6b75"/>
+    <text x="740" y="233" text-anchor="middle" class="t1" style="fill:#5f6b75">uncertain</text>
+
+    <rect x="60" y="288" width="500" height="60" rx="12" fill="#fff" stroke="#9aa7b0"/>
+    <text x="80" y="314" class="t1">4. OOD score below its threshold?</text>
+    <text x="80" y="334" class="t2">the embedding is far from every known species</text>
+    <rect x="640" y="298" width="200" height="40" rx="20" fill="#fdf1dc" stroke="#b7791f"/>
+    <text x="740" y="323" text-anchor="middle" class="t1" style="fill:#b7791f">unknown_organism</text>
+
+    <rect x="60" y="378" width="500" height="60" rx="12" fill="#fff" stroke="#9aa7b0"/>
+    <text x="80" y="404" class="t1">5. Calibrated top-1 probability below the confidence threshold?</text>
+    <text x="80" y="424" class="t2">or top-1 minus top-2 below the minimum margin</text>
+    <rect x="640" y="388" width="200" height="40" rx="20" fill="#eceff1" stroke="#5f6b75"/>
+    <text x="740" y="413" text-anchor="middle" class="t1" style="fill:#5f6b75">uncertain</text>
+
+    <rect x="60" y="468" width="500" height="60" rx="12" fill="#e3f1e8" stroke="#4f9d72"/>
+    <text x="80" y="494" class="t1">6. Otherwise</text>
+    <text x="80" y="514" class="t2">species = top-1 class</text>
+    <rect x="640" y="478" width="200" height="40" rx="20" fill="#e3f1e8" stroke="#1f7a4a"/>
+    <text x="740" y="503" text-anchor="middle" class="t1" style="fill:#1f7a4a">known_pest</text>
+  </g>
+  <text x="60" y="570" class="t2">* Rules 2 and 3 apply only if the presence head was trained on pest-free images. The GBIF dataset has none,</text>
+  <text x="60" y="590" class="t2">so without extra data the "no_pest" answer cannot occur.</text>
+
+</svg>

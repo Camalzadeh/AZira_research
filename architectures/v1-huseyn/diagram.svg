@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="1000" viewBox="-20 -60 940 1000">
+<style>
+text{font-family:"Segoe UI",system-ui,sans-serif;fill:#1c2b22}
+.t1{font-size:15px;font-weight:700}.t2{font-size:12.5px;fill:#3d4a42}.tl{font-size:12px;fill:#5d6b62;font-style:italic}
+.h{font-size:20px;font-weight:700}
+</style>
+<rect x="-20" y="-60" width="940" height="1000" fill="#ffffff"/>
+<text x="0" y="-25" class="h">v1 (Hüseyn): how one photo is processed</text>
+
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7b8a80"/>
+    </marker>
+  </defs>
+  <g stroke="#7b8a80" stroke-width="1.8" fill="none" marker-end="url(#a)">
+    <line x1="450" y1="76" x2="450" y2="106"/>
+    <line x1="450" y1="174" x2="450" y2="206"/>
+    <line x1="600" y1="142" x2="676" y2="142"/>
+    <line x1="450" y1="274" x2="450" y2="306"/>
+    <line x1="450" y1="430" x2="450" y2="461"/>
+    <path d="M450,525 L450,548 L165,548 L165,576"/>
+    <line x1="450" y1="525" x2="450" y2="576"/>
+    <path d="M450,548 L735,548 L735,576"/>
+    <path d="M165,664 L165,690 L300,690 L300,706"/>
+    <line x1="450" y1="664" x2="450" y2="706"/>
+    <path d="M735,664 L735,690 L600,690 L600,706"/>
+    <path d="M450,780 L450,806"/>
+  </g>
+  <g stroke="#7b8a80" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#a)">
+    <line x1="575" y1="636" x2="606" y2="636"/>
+  </g>
+  <g stroke="#7b8a80" stroke-width="1.8" fill="none">
+    <line x1="106" y1="806" x2="794" y2="806"/>
+  </g>
+  <g stroke="#7b8a80" stroke-width="1.8" fill="none" marker-end="url(#a)">
+    <line x1="106" y1="806" x2="106" y2="826"/><line x1="278" y1="806" x2="278" y2="826"/>
+    <line x1="450" y1="806" x2="450" y2="826"/><line x1="622" y1="806" x2="622" y2="826"/>
+    <line x1="794" y1="806" x2="794" y2="826"/>
+  </g>
+
+  <!-- photo -->
+  <rect x="300" y="20" width="300" height="56" rx="12" fill="#eceff1" stroke="#9aa7b0"/>
+  <text x="450" y="44" text-anchor="middle" class="t1">Photo</text>
+  <text x="450" y="64" text-anchor="middle" class="t2">any size · EXIF orientation · RGB</text>
+
+  <!-- quality gate -->
+  <rect x="300" y="110" width="300" height="64" rx="12" fill="#fdf1dc" stroke="#d9a650"/>
+  <text x="450" y="136" text-anchor="middle" class="t1">Image-quality gate</text>
+  <text x="450" y="157" text-anchor="middle" class="t2">size · blur · exposure · contrast (on the original)</text>
+  <text x="638" y="134" text-anchor="middle" class="tl">fail</text>
+  <rect x="680" y="122" width="190" height="40" rx="20" fill="#fbe4e1" stroke="#c0392b"/>
+  <text x="775" y="147" text-anchor="middle" class="t1" style="fill:#c0392b">retake</text>
+
+  <!-- preprocessing -->
+  <rect x="220" y="210" width="460" height="64" rx="12" fill="#e3eefa" stroke="#6b9bd2"/>
+  <text x="450" y="236" text-anchor="middle" class="t1">Preprocessing</text>
+  <text x="450" y="257" text-anchor="middle" class="t2">shorter side → 224 px (bicubic) · center crop 224×224 · ImageNet mean/std</text>
+
+  <!-- backbone -->
+  <rect x="140" y="310" width="620" height="120" rx="14" fill="#e3f1e8" stroke="#4f9d72"/>
+  <text x="450" y="334" text-anchor="middle" class="t1">DINOv3 backbone</text>
+  <text x="450" y="352" text-anchor="middle" class="t2">pinned weights, SHA-256 verified (timm)</text>
+  <rect x="170" y="362" width="260" height="56" rx="10" fill="#fff" stroke="#4f9d72"/>
+  <text x="300" y="385" text-anchor="middle" class="t1">ViT-S/16</text>
+  <text x="300" y="405" text-anchor="middle" class="t2">CLS token · 384-d</text>
+  <text x="450" y="395" text-anchor="middle" class="tl">or</text>
+  <rect x="470" y="362" width="260" height="56" rx="10" fill="#fff" stroke="#4f9d72"/>
+  <text x="600" y="385" text-anchor="middle" class="t1">ConvNeXt-Tiny</text>
+  <text x="600" y="405" text-anchor="middle" class="t2">pooled features · 768-d</text>
+
+  <!-- neck -->
+  <rect x="290" y="465" width="320" height="60" rx="12" fill="#e0f2f1" stroke="#4fa3a4"/>
+  <text x="450" y="490" text-anchor="middle" class="t1">Neck: Linear → LayerNorm</text>
+  <text x="450" y="511" text-anchor="middle" class="t2">embedding · 256-d</text>
+
+  <!-- heads -->
+  <rect x="40" y="580" width="250" height="84" rx="12" fill="#eee8fb" stroke="#9179d6"/>
+  <text x="165" y="606" text-anchor="middle" class="t1">Presence head</text>
+  <text x="165" y="627" text-anchor="middle" class="t2">"is any organism visible?"</text>
+  <text x="165" y="647" text-anchor="middle" class="t2">1 logit</text>
+
+  <rect x="325" y="580" width="250" height="84" rx="12" fill="#eee8fb" stroke="#9179d6"/>
+  <text x="450" y="606" text-anchor="middle" class="t1">Species head</text>
+  <text x="450" y="627" text-anchor="middle" class="t2">"which known species?"</text>
+  <text x="450" y="647" text-anchor="middle" class="t2">C logits</text>
+
+  <rect x="610" y="580" width="250" height="84" rx="12" fill="#eee8fb" stroke="#9179d6"/>
+  <text x="735" y="606" text-anchor="middle" class="t1">OOD scorers</text>
+  <text x="735" y="627" text-anchor="middle" class="t2">prototype · Mahalanobis · kNN</text>
+  <text x="735" y="647" text-anchor="middle" class="t2">+ energy · MSP (from logits)</text>
+
+  <!-- decision -->
+  <rect x="200" y="710" width="500" height="70" rx="14" fill="#1e3a2c"/>
+  <text x="450" y="738" text-anchor="middle" class="t1" style="fill:#fff">Calibrated decision</text>
+  <text x="450" y="760" text-anchor="middle" class="t2" style="fill:#cfe3d6">temperatures + thresholds (fitted on validation only)</text>
+
+  <!-- outputs -->
+  <g>
+    <rect x="26" y="830" width="160" height="62" rx="12" fill="#e3f1e8" stroke="#1f7a4a"/>
+    <text x="106" y="855" text-anchor="middle" class="t1" style="fill:#1f7a4a">known_pest</text>
+    <text x="106" y="876" text-anchor="middle" class="t2">species name</text>
+    <rect x="198" y="830" width="160" height="62" rx="12" fill="#fdf1dc" stroke="#b7791f"/>
+    <text x="278" y="855" text-anchor="middle" class="t1" style="fill:#b7791f">unknown_organism</text>
+    <text x="278" y="876" text-anchor="middle" class="t2">unseen organism</text>
+    <rect x="370" y="830" width="160" height="62" rx="12" fill="#e3eefa" stroke="#2b6cb0"/>
+    <text x="450" y="855" text-anchor="middle" class="t1" style="fill:#2b6cb0">no_pest</text>
+    <text x="450" y="876" text-anchor="middle" class="t2">nothing there</text>
+    <rect x="542" y="830" width="160" height="62" rx="12" fill="#eceff1" stroke="#5f6b75"/>
+    <text x="622" y="855" text-anchor="middle" class="t1" style="fill:#5f6b75">uncertain</text>
+    <text x="622" y="876" text-anchor="middle" class="t2">not confident</text>
+    <rect x="714" y="830" width="160" height="62" rx="12" fill="#fbe4e1" stroke="#c0392b"/>
+    <text x="794" y="855" text-anchor="middle" class="t1" style="fill:#c0392b">retake</text>
+    <text x="794" y="876" text-anchor="middle" class="t2">take a new photo</text>
+  </g>
+
+</svg>
