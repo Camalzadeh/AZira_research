@@ -1,0 +1,60 @@
+# Small CI for the research repo.
+#   push to main (incl. merged branches / PRs) -> repo guard + full v2 test suite
+#   pull request (any branch)                  -> repo guard + fast v2 tests (no `slow` end-to-end runs)
+# CPU only; no dataset, no downloads (tests use random-init tiny models and synthetic images).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    name: Repo rules (no images / models / raw exports)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check tracked files
+        run: |
+          bad=$(git ls-files | grep -iE '\.(png|jpe?g|webp|pt|pth|ckpt|onnx|tflite|safetensors)$|^data/gbif-exports/' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::Images, checkpoints, exported models or raw GBIF exports must not be committed (see CLAUDE.md):"
+            echo "$bad"
+            exit 1
+          fi
+          echo "OK: no images / models / raw exports tracked"
+
+  tests:
+    name: v2 tests (${{ github.event_name == 'pull_request' && 'fast' || 'full' }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: v2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: v2/pyproject.toml
+      - name: Install (CPU PyTorch first, then pest_engine)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -e ".[export,dev]"
+      - name: Byte-compile sources and scripts
+        run: python -m compileall -q src scripts tests
+      - name: Pytest
+        env:
+          MARKERS: ${{ github.event_name == 'pull_request' && 'not slow and not network and not gpu' || 'not network and not gpu' }}
+        run: python -m pytest -q -m "$MARKERS" --durations=10
