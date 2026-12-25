@@ -1,0 +1,116 @@
+[
+  {
+    "model": "V1",
+    "image_model_params_m": 6.6,
+    "cpu_ms_per_photo": 68.5,
+    "input_size": 256,
+    "accuracy": 0.9529764882441221,
+    "macro_f1": 0.9468965295089552,
+    "accuracy_no_copies": 0.9520833333333333,
+    "test_copies": 79,
+    "recent_photos": 1551,
+    "accuracy_recent": 0.9542230818826564,
+    "rejection_method": "energy",
+    "auroc_dev_all_methods": {
+      "msp": 0.8040394206790715,
+      "energy": 0.8163600613849991,
+      "prototype": 0.781209476309227,
+      "mahalanobis": 0.7576501055054672,
+      "knn": 0.793715710723192
+    },
+    "auroc_unknown": 0.8807551273441813,
+    "auroc_by_group": {
+      "lookalike": 0.8273959526736229,
+      "other_insect": 0.9534233783558446,
+      "plant": 0.8911955977988995
+    },
+    "known_accepted": 0.9559779889944973,
+    "accuracy_when_accepted": 0.9748822605965463,
+    "false_pest_rate": 0.5329236172080772,
+    "false_pest_by_group": {
+      "lookalike": 0.6659707724425887,
+      "other_insect": 0.32,
+      "plant": 0.5333333333333333
+    }
+  },
+  {
+    "model": "V2-BioCLIP",
+    "image_model_params_m": 86.2,
+    "cpu_ms_per_photo": 221.1,
+    "input_size": 224,
+    "accuracy_photos_only": 0.9514757378689345,
+    "accuracy_text_only": 0.8544272136068034,
+    "photo_weight": 1.0,
+    "accuracy": 0.9514757378689345,
+    "macro_f1": 0.9417679709004481,
+    "accuracy_no_copies": 0.9494791666666667,
+    "test_copies": 79,
+    "recent_photos": 1551,
+    "accuracy_recent": 0.9555125725338491,
+    "rejection_method": "s_zs",
+    "auroc_dev_all_methods": {
+      "msp": 0.8274084020717437,
+      "s_fs": 0.8022558987147516,
+      "s_zs": 0.860648858622674,
+      "prototype": 0.8234788029925186,
+      "mahalanobis": 0.7484624976021486,
+      "knn": 0.7927968540187992
+    },
+    "auroc_unknown": 0.8929996165773842,
+    "auroc_by_group": {
+      "lookalike": 0.7900808441799188,
+      "other_insect": 0.9725312656328163,
+      "plant": 0.96366238674893
+    },
+    "known_accepted": 0.951975987993997,
+    "accuracy_when_accepted": 0.955333683657383,
+    "false_pest_rate": 0.4556628621597893,
+    "false_pest_by_group": {
+      "lookalike": 0.8079331941544885,
+      "other_insect": 0.16666666666666666,
+      "plant": 0.22777777777777777
+    },
+    "vs_v1": [
+      -0.014507616852993347,
+      0.011353402547467367
+    ]
+  },
+  {
+    "model": "V2-DINO",
+    "image_model_params_m": 21.6,
+    "cpu_ms_per_photo": 75.0,
+    "input_size": 224,
+    "accuracy": 0.951975987993997,
+    "macro_f1": 0.9421929876952116,
+    "accuracy_no_copies": 0.9536458333333333,
+    "test_copies": 79,
+    "recent_photos": 1551,
+    "accuracy_recent": 0.9638942617666022,
+    "rejection_method": "knn",
+    "auroc_dev_all_methods": {
+      "msp": 0.800351045463265,
+      "energy": 0.8058651448302321,
+      "prototype": 0.8469796662190677,
+      "mahalanobis": 0.8381891425282947,
+      "knn": 0.8505965854594284
+    },
+    "auroc_unknown": 0.8804597645618243,
+    "auroc_by_group": {
+      "lookalike": 0.7972373451861631,
+      "other_insect": 0.931922627980657,
+      "plant": 0.948306097493191
+    },
+    "known_accepted": 0.9504752376188094,
+    "accuracy_when_accepted": 0.9705263157894737,
+    "false_pest_rate": 0.45390693590869186,
+    "false_pest_by_group": {
+      "lookalike": 0.6701461377870563,
+      "other_insect": 0.37666666666666665,
+      "plant": 0.23055555555555557
+    },
+    "vs_v1": [
+      -0.011646259173521155,
+      0.009806225805512691
+    ]
+  }
+]

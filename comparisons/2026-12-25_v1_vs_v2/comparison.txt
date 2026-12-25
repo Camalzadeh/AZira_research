@@ -1,0 +1,19 @@
+                                                V1      V2-BioCLIP         V2-DINO
+known test photos: accuracy                  95.3%           95.1%           95.2%
+known test photos: macro F1                  0.947           0.942           0.942
+accuracy without copied photos               95.2%           94.9%           95.4%
+accuracy, photos from 2024 on                95.4%           95.6%           96.4%
+accuracy minus V1 (95% range)                    -    -1.5 to +1.1    -1.2 to +1.0
+unknown detection (AUROC)                    0.881           0.893           0.880
+known photos accepted                        95.6%           95.2%           95.0%
+accuracy when accepted                       97.5%           95.5%           97.1%
+unknown photo called a pest                  53.3%           45.6%           45.4%
+   lookalike                                 66.6%           80.8%           67.0%
+   other_insect                              32.0%           16.7%           37.7%
+   plant                                     53.3%           22.8%           23.1%
+rejection method                            energy            s_zs             knn
+image model, million params                    6.6            86.2            21.6
+CPU ms per photo (Kaggle)                     68.5           221.1            75.0
+
+known test photos 1999, of which 1551 from 2024 on and 79 with a copy in train/val; unknown test photos 1139
+BioCLIP photos only 95.1%, text only 85.4%, photo weight 1.0
