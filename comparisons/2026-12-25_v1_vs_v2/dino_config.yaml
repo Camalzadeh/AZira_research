@@ -1,0 +1,183 @@
+experiment:
+  name: dinov3_vits16
+  output_root: /tmp/cmp/runs
+  seed: 42
+  deterministic: false
+  notes: ''
+data:
+  prepared_dir: /tmp/cmp/prepared
+  image_roots: {}
+  input_size: 224
+  interpolation: null
+  mean: null
+  std: null
+  crop_pct: null
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
+  sampler: none
+  augment:
+    random_resized_crop_scale:
+    - 0.35
+    - 1.0
+    random_resized_crop_ratio:
+    - 0.75
+    - 1.3333
+    hflip_p: 0.5
+    vflip_p: 0.5
+    rot90: true
+    rotation_degrees: 15
+    color_jitter_p: 0.8
+    brightness: 0.3
+    contrast: 0.3
+    saturation: 0.25
+    hue: 0.02
+    blur_p: 0.15
+    blur_sigma:
+    - 0.1
+    - 2.0
+    jpeg_p: 0.25
+    jpeg_quality:
+    - 35
+    - 95
+    noise_p: 0.1
+    noise_sigma: 0.03
+    perspective_p: 0.1
+    perspective_distortion: 0.2
+    erasing_p: 0.1
+model:
+  backbone:
+    name: vit_small_patch16_dinov3.lvd1689m
+    pretrained: true
+    allow_random_init: false
+    hf_repo: timm/vit_small_patch16_dinov3.lvd1689m
+    revision: 3bf4720a82ec2066db88137180ff1f83a675cef0
+    filename: model.safetensors
+    sha256: 2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040
+    official_repo: facebook/dinov3-vits16-pretrain-lvd1689m
+    license: dinov3-license
+    global_pool: token
+    drop_path_rate: 0.1
+    grad_checkpointing: false
+    kwargs: {}
+  embedding_dim: 256
+  neck_dropout: 0.0
+  species_head: linear
+  cosine_scale: 16.0
+loss:
+  presence_weight: 1.0
+  presence_pos_weight: auto
+  species_weight: 1.0
+  label_smoothing: 0.1
+  class_weighting: none
+  effective_number_beta: 0.999
+  outlier_exposure_weight: 0.0
+  supcon:
+    enabled: false
+    weight: 0.1
+    temperature: 0.1
+train:
+  device: auto
+  amp: true
+  amp_dtype: float16
+  batch_size: 64
+  eval_batch_size: 128
+  grad_accum_steps: 1
+  grad_clip_norm: 1.0
+  channels_last: false
+  log_every_steps: 50
+  max_steps_per_epoch: null
+  monitor: val/species_macro_f1
+  monitor_mode: max
+  early_stopping_patience: 4
+  early_stopping_min_delta: 0.001
+  init_from_previous: best
+  tensorboard: false
+  stages:
+  - name: heads
+    epochs: 8
+    backbone_trainable_fraction: 0.0
+    lr: 0.001
+    backbone_lr_mult: 0.0
+    layer_decay: null
+    weight_decay: 0.05
+    warmup_epochs: 1
+    min_lr_ratio: 0.01
+  - name: partial
+    epochs: 10
+    backbone_trainable_fraction: 0.35
+    lr: 0.0003
+    backbone_lr_mult: 0.1
+    layer_decay: null
+    weight_decay: 0.05
+    warmup_epochs: 1
+    min_lr_ratio: 0.01
+  - name: full
+    epochs: 15
+    backbone_trainable_fraction: 1.0
+    lr: 0.0001
+    backbone_lr_mult: 0.1
+    layer_decay: 0.75
+    weight_decay: 0.05
+    warmup_epochs: 1
+    min_lr_ratio: 0.01
+ood:
+  methods:
+  - prototype
+  - mahalanobis
+  - knn
+  - energy
+  - msp
+  primary: prototype
+  secondary: null
+  knn_k: 10
+  mahalanobis_shrinkage: auto
+  energy_temperature: 1.0
+  fit_max_samples: null
+calibration:
+  species_temperature: true
+  presence_temperature: true
+  presence_target_recall: 0.98
+  presence_target_fpr: 0.05
+  ood_target_tpr: 0.95
+  species_target_selective_accuracy: 0.95
+  species_min_confidence: 0.0
+  overrides: {}
+decision:
+  quality_check: true
+  use_presence: auto
+  min_margin: 0.0
+  top_k: 3
+quality:
+  analysis_max_side: 512
+  min_side: 160
+  min_laplacian_var: 25.0
+  min_brightness: 0.12
+  max_brightness: 0.92
+  max_clipped_fraction: 0.35
+  min_contrast: 0.04
+evaluation:
+  split: test
+  ece_bins: 15
+  save_predictions: true
+  save_plots: true
+benchmark:
+  devices:
+  - cpu
+  - cuda
+  batch_sizes:
+  - 1
+  - 32
+  warmup: 10
+  iters: 50
+  cpu_threads: null
+export:
+  opset: 18
+  dynamic_batch: true
+  validate_samples: 64
+  atol: 0.001
+  quantize_dynamic: true
+  int8_keep_mlp_down_proj_float: true
+  quantize_static: false
+  static_calibration_samples: 128
+  tflite: false

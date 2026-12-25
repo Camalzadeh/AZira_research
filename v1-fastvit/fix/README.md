@@ -4,6 +4,9 @@ Goal: an honest v1 number that v2 can be compared against, on the same split.
 
 ## Tasks
 
+Status 2026-12-25: a 21-class baseline on field photos is done (`runs/`, grouped by gbifID,
+split in `splits/field21_seed42.csv`). Items below that it does not cover are still open.
+
 1. [ ] Grouped split: 80/10/10 by GBIF occurrence (gbifID), stratified by class, fixed seed.
    Save the file list as `splits/grouped_seed42.tsv` and use it for v1 and v2 alike.
    Better still: group by observer (`recordedBy` from `occurrence.txt`, which is on Drive).
