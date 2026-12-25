@@ -1,0 +1,6 @@
+{
+  "model": "fastvit_t12.apple_dist_in1k", "pretrained": true, "classes": 21,
+  "epochs": 20, "batch_size": 32, "lr": 0.0003, "min_lr": 1e-06, "weight_decay": 0.05, "seed": 42,
+  "optimizer": "AdamW", "scheduler": "cosine", "loss": "cross entropy, inverse class frequency weights",
+  "augmentation": "timm create_transform defaults for training", "split": "../../splits/field21_seed42.csv"
+}
