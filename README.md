@@ -11,18 +11,18 @@ experiments and results only. The paper is kept elsewhere; the mobile app is
 | `data/` | Dataset shared by all models: GBIF download/build scripts, split lists, class list, licences, audit. Images are **not** in git. See `data/README.md`. |
 | `v1-fastvit/original/` | The first model (FastViT-T12, May 2026), as it was: results, training args, TFLite models (local only). Read-only. |
 | `v1-fastvit/fix/` | Corrected v1: fixes the problems found in the audit (leaky split, no per-class metrics, no baselines). |
+| `comparisons/` | Runs that test several models on the same photos. |
 | `v2/` | The new architecture. This is the main line of work. |
 
-## Where things stand (2026-12-09)
+## Where things stand (2026-12-25)
 
-- **v1 result:** FastViT-T12, 15 classes, **98.55 % test accuracy** (`v1-fastvit/original/results/`).
-  This number is too optimistic: 40–55 % of test images come from a GBIF observation that also has
-  photos in train (`data/reports/dataset_audit.md`). The original training code and `best.pt` are
-  not here (they were on another machine, `Student_LED`).
-- **v1 fix:** not started. Task list in `v1-fastvit/fix/README.md`.
-- **v2:** pipeline implemented, not trained yet (the images are not on the development machine).
-  DINOv3 ViT-S/16 vs ConvNeXt-Tiny with open-set rejection, calibration and ONNX/TFLite export;
-  architecture, data protocol and commands in `v2/README.md`. No v2 results exist yet.
+Step-by-step history: [`PROGRESS.md`](PROGRESS.md).
+
+- **Old v1 (15 classes):** its test accuracy was inflated by a leaky split
+  (`data/reports/dataset_audit.md`).
+- **New v1 baseline:** 21 classes, field photos, split grouped by gbifID
+  (`v1-fastvit/fix/runs/2026-12-25_fastvit_t12_field/results.txt`).
+- **v1 vs v2:** compared on the same photos (`comparisons/2026-12-25_v1_vs_v2/`).
 
 ## Rules
 
