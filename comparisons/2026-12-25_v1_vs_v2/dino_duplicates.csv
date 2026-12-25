@@ -1,0 +1,916 @@
+cluster_id,kind,hamming,source,relpath,label,action
+0,exact,0,species,Agrotis segetum/6485873820_m00.jpg,Agrotis segetum,kept
+0,exact,0,species,Agrotis segetum/6486749438_m00.jpg,Agrotis segetum,exact_duplicate
+1,exact,0,species,Aphis gossypii/4931856216_m00.jpg,Aphis gossypii,kept
+1,exact,0,species,Aphis gossypii/4932355696_m00.jpg,Aphis gossypii,exact_duplicate
+1,exact,0,species,Aphis gossypii/4932695339_m00.jpg,Aphis gossypii,exact_duplicate
+2,exact,0,species,Aphis gossypii/6870634302_m01.jpg,Aphis gossypii,kept
+2,exact,0,species,Aphis gossypii/6870833266_m01.jpg,Aphis gossypii,exact_duplicate
+2,exact,0,species,Aphis gossypii/6871498619_m01.jpg,Aphis gossypii,exact_duplicate
+3,exact,0,species,Calliptamus italicus/6447548948_m00.jpg,Calliptamus italicus,kept
+3,exact,0,species,Calliptamus italicus/6447691191_m00.jpg,Calliptamus italicus,exact_duplicate
+4,exact,0,species,Calliptamus italicus/6447614297_m00.jpg,Calliptamus italicus,kept
+4,exact,0,species,Calliptamus italicus/6448706397_m00.jpg,Calliptamus italicus,exact_duplicate
+5,exact,0,species,Curculio nucum/4171462297_m00.jpg,Curculio nucum,kept
+5,exact,0,species,Curculio nucum/4440677840_m00.jpg,Curculio nucum,exact_duplicate
+6,exact,0,species,Delia platura/6131323923_m01.jpg,Delia platura,kept
+6,exact,0,species,Delia platura/6131323923_m02.jpg,Delia platura,exact_duplicate
+7,exact,0,species,Delia platura/6334478713_m01.jpg,Delia platura,kept
+7,exact,0,species,Delia platura/6334971690_m01.jpg,Delia platura,exact_duplicate
+8,exact,0,species,Dociostaurus maroccanus/2833032486_m00.jpg,Dociostaurus maroccanus,kept
+8,exact,0,species,Dociostaurus maroccanus/2833032486_m02.jpg,Dociostaurus maroccanus,exact_duplicate
+9,exact,0,species,Dociostaurus maroccanus/2836394597_m00.jpg,Dociostaurus maroccanus,kept
+9,exact,0,species,Dociostaurus maroccanus/2840574757_m00.jpg,Dociostaurus maroccanus,exact_duplicate
+10,exact,0,species,Dociostaurus maroccanus/5166992933_m00.jpg,Dociostaurus maroccanus,kept
+10,exact,0,species,Dociostaurus maroccanus/5168009329_m00.jpg,Dociostaurus maroccanus,exact_duplicate
+11,exact,0,species,Dociostaurus maroccanus/6352373399_m00.jpg,Dociostaurus maroccanus,kept
+11,exact,0,species,Dociostaurus maroccanus/6352403884_m00.jpg,Dociostaurus maroccanus,exact_duplicate
+12,exact,0,species,Eurygaster integriceps/5216188525_m00.jpg,Eurygaster integriceps,kept
+12,exact,0,species,Eurygaster integriceps/5216188525_m01.jpg,Eurygaster integriceps,exact_duplicate
+13,exact,0,species,Halyomorpha halys/6129686794_m00.jpg,Halyomorpha halys,kept
+13,exact,0,species,Halyomorpha halys/6129686794_m01.jpg,Halyomorpha halys,exact_duplicate
+14,exact,0,species,Helicoverpa armigera/6185577212_m01.jpg,Helicoverpa armigera,kept
+14,exact,0,species,Helicoverpa armigera/6236159559_m00.jpg,Helicoverpa armigera,exact_duplicate
+15,exact,0,species,Helicoverpa armigera/6870340920_m00.jpg,Helicoverpa armigera,kept
+15,exact,0,species,Helicoverpa armigera/6885315883_m00.jpg,Helicoverpa armigera,exact_duplicate
+16,exact,0,species,Hyphantria cunea/6178382979_m01.jpg,Hyphantria cunea,kept
+16,exact,0,species,Hyphantria cunea/6178882858_m01.jpg,Hyphantria cunea,exact_duplicate
+17,exact,0,species,Hyphantria cunea/6178382979_m02.jpg,Hyphantria cunea,kept
+17,exact,0,species,Hyphantria cunea/6178882858_m02.jpg,Hyphantria cunea,exact_duplicate
+18,exact,0,species,Hyphantria cunea/6178674938_m01.jpg,Hyphantria cunea,kept
+18,exact,0,species,Hyphantria cunea/6179383307_m01.jpg,Hyphantria cunea,exact_duplicate
+19,exact,0,species,Hyphantria cunea/6178904459_m00.jpg,Hyphantria cunea,kept
+19,exact,0,species,Hyphantria cunea/6195307067_m00.jpg,Hyphantria cunea,exact_duplicate
+20,exact,0,species,Hyphantria cunea/6179457019_m00.jpg,Hyphantria cunea,kept
+20,exact,0,species,Hyphantria cunea/6195703124_m00.jpg,Hyphantria cunea,exact_duplicate
+21,exact,0,species,Hyphantria cunea/6179457019_m01.jpg,Hyphantria cunea,kept
+21,exact,0,species,Hyphantria cunea/6195703124_m01.jpg,Hyphantria cunea,exact_duplicate
+22,exact,0,species,Hyphantria cunea/6184938948_m00.jpg,Hyphantria cunea,kept
+22,exact,0,species,Hyphantria cunea/6185219089_m00.jpg,Hyphantria cunea,exact_duplicate
+23,exact,0,species,Hyphantria cunea/6273514529_m00.jpg,Hyphantria cunea,kept
+23,exact,0,species,Hyphantria cunea/6274295982_m00.jpg,Hyphantria cunea,exact_duplicate
+24,exact,0,species,Leptinotarsa decemlineata/6343776749_m00.jpg,Leptinotarsa decemlineata,kept
+24,exact,0,species,Leptinotarsa decemlineata/6344056964_m00.jpg,Leptinotarsa decemlineata,exact_duplicate
+25,exact,0,species,Leptinotarsa decemlineata/6344589676_m00.jpg,Leptinotarsa decemlineata,kept
+25,exact,0,species,Leptinotarsa decemlineata/6344589676_m01.jpg,Leptinotarsa decemlineata,exact_duplicate
+26,exact,0,species,Locusta migratoria L/6185003089_m00.jpg,Locusta migratoria L,kept
+26,exact,0,species,Locusta migratoria L/6185003089_m01.jpg,Locusta migratoria L,exact_duplicate
+27,exact,0,species,Locusta migratoria L/6890621606_m00.jpg,Locusta migratoria L,kept
+27,exact,0,species,Locusta migratoria L/6890708632_m00.jpg,Locusta migratoria L,exact_duplicate
+28,exact,0,species,Locusta migratoria L/6890621606_m01.jpg,Locusta migratoria L,kept
+28,exact,0,species,Locusta migratoria L/6890708632_m01.jpg,Locusta migratoria L,exact_duplicate
+29,exact,0,species,Spodoptera exigua/6184955098_m00.jpg,Spodoptera exigua,kept
+29,exact,0,species,Spodoptera exigua/6185555007_m00.jpg,Spodoptera exigua,exact_duplicate
+30,exact,0,species,Spodoptera exigua/6195263817_m00.jpg,Spodoptera exigua,kept
+30,exact,0,species,Spodoptera exigua/6195732705_m00.jpg,Spodoptera exigua,exact_duplicate
+31,exact,0,species,Spodoptera exigua/6195497182_m00.jpg,Spodoptera exigua,kept
+31,exact,0,species,Spodoptera exigua/6195763381_m00.jpg,Spodoptera exigua,exact_duplicate
+32,exact,0,species,Spodoptera exigua/6195497182_m01.jpg,Spodoptera exigua,kept
+32,exact,0,species,Spodoptera exigua/6195763381_m01.jpg,Spodoptera exigua,exact_duplicate
+33,exact,0,species,Spodoptera exigua/6334808694_m00.jpg,Spodoptera exigua,kept
+33,exact,0,species,Spodoptera exigua/6400095629_m00.jpg,Spodoptera exigua,exact_duplicate
+34,exact,0,species,Spodoptera exigua/6352296798_m00.jpg,Spodoptera exigua,kept
+34,exact,0,species,Spodoptera exigua/6398742808_m00.jpg,Spodoptera exigua,exact_duplicate
+35,exact,0,species,Spodoptera exigua/6352296894_m00.jpg,Spodoptera exigua,kept
+35,exact,0,species,Spodoptera exigua/6399492545_m01.jpg,Spodoptera exigua,exact_duplicate
+36,exact,0,species,Spodoptera exigua/6352407579_m00.jpg,Spodoptera exigua,kept
+36,exact,0,species,Spodoptera exigua/6400736508_m00.jpg,Spodoptera exigua,exact_duplicate
+37,exact,0,species,Spodoptera exigua/6352791411_m00.jpg,Spodoptera exigua,kept
+37,exact,0,species,Spodoptera exigua/6400191607_m00.jpg,Spodoptera exigua,exact_duplicate
+38,exact,0,species,Spodoptera exigua/6353141991_m00.jpg,Spodoptera exigua,kept
+38,exact,0,species,Spodoptera exigua/6399492545_m00.jpg,Spodoptera exigua,exact_duplicate
+39,exact,0,species,Spodoptera exigua/6353180373_m00.jpg,Spodoptera exigua,kept
+39,exact,0,species,Spodoptera exigua/6399151452_m00.jpg,Spodoptera exigua,exact_duplicate
+40,near,4,species,Agrotis segetum/6163233400_m00.jpg,Agrotis segetum,label_conflict
+40,near,4,species,Eurygaster integriceps/3059013273_m00.jpg,Eurygaster integriceps,label_conflict
+41,near,2,species,Agrotis segetum/6231473321_m00.jpg,Agrotis segetum,grouped
+41,near,2,species,Agrotis segetum/6234473892_m02.jpg,Agrotis segetum,grouped
+42,near,1,species,Agrotis segetum/6231473321_m01.jpg,Agrotis segetum,grouped
+42,near,1,species,Agrotis segetum/6234473892_m00.jpg,Agrotis segetum,grouped
+43,near,1,species,Agrotis segetum/6231473321_m02.jpg,Agrotis segetum,grouped
+43,near,1,species,Agrotis segetum/6234473892_m01.jpg,Agrotis segetum,grouped
+44,near,4,species,Agrotis segetum/6234254658_m00.jpg,Agrotis segetum,label_conflict
+44,near,3,species,Agrotis segetum/6236231776_m01.jpg,Agrotis segetum,label_conflict
+44,near,2,species,Agrotis segetum/6398576389_m00.jpg,Agrotis segetum,label_conflict
+44,near,3,species,Agrotis segetum/6578993698_m02.jpg,Agrotis segetum,label_conflict
+44,near,3,species,Agrotis segetum/6885436333_m00.jpg,Agrotis segetum,label_conflict
+44,near,3,species,Agrotis segetum/6885949379_m00.jpg,Agrotis segetum,label_conflict
+44,near,4,species,Agrotis segetum/6890925329_m01.jpg,Agrotis segetum,label_conflict
+44,near,2,species,Anthonomus pomorum (Linnaeus)/3858596204_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,2,species,Anthonomus pomorum (Linnaeus)/3858596204_m01.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/4018187502_m02.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,2,species,Anthonomus pomorum (Linnaeus)/4145761615_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,3,species,Anthonomus pomorum (Linnaeus)/4145761615_m01.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/4607580150_m02.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/4901319140_m01.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/5087633450_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+44,near,3,species,Anthonomus pomorum (Linnaeus)/5108320928_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/5133993842_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,2,species,Anthonomus pomorum (Linnaeus)/5134556879_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/5134627599_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+44,near,4,species,Anthonomus pomorum (Linnaeus)/5141022965_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/5187848481_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,3,species,Anthonomus pomorum (Linnaeus)/5198804517_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+44,near,4,species,Anthonomus pomorum (Linnaeus)/5198909568_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/5198909568_m01.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/5206448236_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+44,near,4,species,Anthonomus pomorum (Linnaeus)/6185020153_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/6185248091_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+44,near,4,species,Anthonomus pomorum (Linnaeus)/6185834541_m02.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,3,species,Anthonomus pomorum (Linnaeus)/6235193541_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+44,near,4,species,Anthonomus pomorum (Linnaeus)/6235201609_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,2,species,Anthonomus pomorum (Linnaeus)/6343099354_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Anthonomus pomorum (Linnaeus)/6344167589_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,2,species,Anthonomus pomorum (Linnaeus)/6481203651_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+44,near,4,species,Calliptamus italicus/6552585514_m00.jpg,Calliptamus italicus,label_conflict
+44,near,1,species,Calliptamus italicus/6552585514_m01.jpg,Calliptamus italicus,label_conflict
+44,near,3,species,Curculio nucum/3384179351_m00.jpg,Curculio nucum,label_conflict
+44,near,4,species,Curculio nucum/3384179351_m01.jpg,Curculio nucum,label_conflict
+44,near,4,species,Curculio nucum/4116370417_m00.jpg,Curculio nucum,label_conflict
+44,near,2,species,Curculio nucum/5024780054_m01.jpg,Curculio nucum,label_conflict
+44,near,0,species,Curculio nucum/6213094601_m00.jpg,Curculio nucum,label_conflict
+44,near,2,species,Curculio nucum/6499036599_m00.jpg,Curculio nucum,label_conflict
+44,near,4,species,Curculio nucum/6499036599_m01.jpg,Curculio nucum,label_conflict
+44,near,4,species,Curculio nucum/6499036599_m02.jpg,Curculio nucum,label_conflict
+44,near,4,species,Curculio nucum/6519984607_m00.jpg,Curculio nucum,label_conflict
+44,near,3,species,Curculio nucum/6519984607_m01.jpg,Curculio nucum,label_conflict
+44,near,4,species,Cydia pomonella/6133169592_m00.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6252877940_m00.jpg,Cydia pomonella,label_conflict
+44,near,1,species,Cydia pomonella/6334585755_m00.jpg,Cydia pomonella,label_conflict
+44,near,4,species,Cydia pomonella/6352330731_m00.jpg,Cydia pomonella,label_conflict
+44,near,4,species,Cydia pomonella/6352402951_m00.jpg,Cydia pomonella,label_conflict
+44,near,1,species,Cydia pomonella/6352947000_m00.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6398664789_m02.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6399446626_m00.jpg,Cydia pomonella,label_conflict
+44,near,1,species,Cydia pomonella/6399446626_m01.jpg,Cydia pomonella,label_conflict
+44,near,4,species,Cydia pomonella/6410708526_m00.jpg,Cydia pomonella,grouped
+44,near,4,species,Cydia pomonella/6411424417_m00.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6411849416_m00.jpg,Cydia pomonella,label_conflict
+44,near,2,species,Cydia pomonella/6413220978_m00.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6413689086_m00.jpg,Cydia pomonella,label_conflict
+44,near,2,species,Cydia pomonella/6413689086_m01.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6413721794_m00.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6422285958_m00.jpg,Cydia pomonella,grouped
+44,near,3,species,Cydia pomonella/6422436057_m01.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6430901635_m00.jpg,Cydia pomonella,label_conflict
+44,near,4,species,Cydia pomonella/6430963639_m00.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6431125463_m00.jpg,Cydia pomonella,label_conflict
+44,near,2,species,Cydia pomonella/6431130312_m00.jpg,Cydia pomonella,label_conflict
+44,near,3,species,Cydia pomonella/6431270924_m00.jpg,Cydia pomonella,label_conflict
+44,near,1,species,Cydia pomonella/6431361563_m00.jpg,Cydia pomonella,label_conflict
+44,near,4,species,Delia platura/6334345617_m00.jpg,Delia platura,grouped
+44,near,4,species,Delia platura/6430950527_m00.jpg,Delia platura,grouped
+44,near,3,species,Delia platura/6431340376_m00.jpg,Delia platura,grouped
+44,near,4,species,Delia platura/6431523962_m00.jpg,Delia platura,grouped
+44,near,4,species,Delia platura/6431866041_m00.jpg,Delia platura,label_conflict
+44,near,4,species,Delia platura/6480311370_m00.jpg,Delia platura,label_conflict
+44,near,3,species,Delia platura/6498306504_m00.jpg,Delia platura,grouped
+44,near,3,species,Delia platura/6499058763_m00.jpg,Delia platura,grouped
+44,near,3,species,Delia platura/6499111906_m00.jpg,Delia platura,grouped
+44,near,4,species,Delia platura/6499129397_m00.jpg,Delia platura,grouped
+44,near,3,species,Delia platura/6499194694_m00.jpg,Delia platura,grouped
+44,near,3,species,Delia platura/6499292571_m00.jpg,Delia platura,grouped
+44,near,4,species,Delia platura/6499333318_m00.jpg,Delia platura,label_conflict
+44,near,3,species,Delia platura/6499364694_m00.jpg,Delia platura,grouped
+44,near,4,species,Delia platura/6499382657_m00.jpg,Delia platura,grouped
+44,near,3,species,Delia platura/6499669537_m00.jpg,Delia platura,grouped
+44,near,4,species,Delia platura/6500280527_m00.jpg,Delia platura,label_conflict
+44,near,4,species,Delia platura/6500386616_m00.jpg,Delia platura,grouped
+44,near,2,species,Dociostaurus maroccanus/4442649751_m01.jpg,Dociostaurus maroccanus,label_conflict
+44,near,3,species,Eurygaster integriceps/2557734705_m00.jpg,Eurygaster integriceps,label_conflict
+44,near,4,species,Eurygaster integriceps/3333116213_m00.jpg,Eurygaster integriceps,label_conflict
+44,near,4,species,Eurygaster integriceps/3859085685_m00.jpg,Eurygaster integriceps,label_conflict
+44,near,2,species,Eurygaster integriceps/4405197317_m01.jpg,Eurygaster integriceps,label_conflict
+44,near,2,species,Eurygaster integriceps/4405227479_m00.jpg,Eurygaster integriceps,label_conflict
+44,near,4,species,Eurygaster integriceps/5153041707_m00.jpg,Eurygaster integriceps,label_conflict
+44,near,1,species,Eurygaster integriceps/5759897069_m00.jpg,Eurygaster integriceps,label_conflict
+44,near,1,species,Eurygaster integriceps/5759897069_m01.jpg,Eurygaster integriceps,label_conflict
+44,near,4,species,Eurygaster integriceps/6195489218_m00.jpg,Eurygaster integriceps,label_conflict
+44,near,4,species,Eurygaster integriceps/6906719463_m00.jpg,Eurygaster integriceps,grouped
+44,near,3,species,Grapholita funebrana/1965295173_m02.jpg,Grapholita funebrana,label_conflict
+44,near,1,species,Grapholita funebrana/4158490913_m00.jpg,Grapholita funebrana,label_conflict
+44,near,4,species,Grapholita funebrana/5021389189_m00.jpg,Grapholita funebrana,label_conflict
+44,near,4,species,Grapholita funebrana/5061219492_m00.jpg,Grapholita funebrana,label_conflict
+44,near,4,species,Halyomorpha halys/5938288253_m00.jpg,Halyomorpha halys,label_conflict
+44,near,1,species,Halyomorpha halys/5938381743_m01.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/5938496673_m00.jpg,Halyomorpha halys,label_conflict
+44,near,2,species,Halyomorpha halys/6129867511_m01.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6129893735_m00.jpg,Halyomorpha halys,grouped
+44,near,4,species,Halyomorpha halys/6129893735_m01.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Halyomorpha halys/6130255810_m00.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Halyomorpha halys/6130269593_m02.jpg,Halyomorpha halys,label_conflict
+44,near,2,species,Halyomorpha halys/6130294170_m00.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Halyomorpha halys/6130337479_m00.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Halyomorpha halys/6130358478_m00.jpg,Halyomorpha halys,label_conflict
+44,near,0,species,Halyomorpha halys/6130983403_m00.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6130993219_m00.jpg,Halyomorpha halys,label_conflict
+44,near,2,species,Halyomorpha halys/6131129185_m00.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6131130202_m00.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6131139273_m00.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Halyomorpha halys/6131197444_m00.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6131208365_m00.jpg,Halyomorpha halys,label_conflict
+44,near,1,species,Halyomorpha halys/6131220321_m00.jpg,Halyomorpha halys,label_conflict
+44,near,2,species,Halyomorpha halys/6131220321_m01.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6131293225_m01.jpg,Halyomorpha halys,label_conflict
+44,near,2,species,Halyomorpha halys/6131348985_m00.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6131410358_m00.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Halyomorpha halys/6131604778_m00.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Halyomorpha halys/6133189919_m00.jpg,Halyomorpha halys,label_conflict
+44,near,2,species,Halyomorpha halys/6133322724_m00.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6133583586_m01.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Halyomorpha halys/6147596664_m00.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Halyomorpha halys/6147596664_m02.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6150462534_m00.jpg,Halyomorpha halys,grouped
+44,near,3,species,Halyomorpha halys/6150970287_m00.jpg,Halyomorpha halys,label_conflict
+44,near,4,species,Halyomorpha halys/6152153393_m00.jpg,Halyomorpha halys,label_conflict
+44,near,3,species,Helicoverpa armigera/6236156729_m02.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6399222974_m01.jpg,Helicoverpa armigera,label_conflict
+44,near,3,species,Helicoverpa armigera/6422437409_m01.jpg,Helicoverpa armigera,label_conflict
+44,near,2,species,Helicoverpa armigera/6431386888_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6441582886_m01.jpg,Helicoverpa armigera,label_conflict
+44,near,1,species,Helicoverpa armigera/6452626800_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6470261751_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6480298331_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6481258751_m01.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6497473314_m01.jpg,Helicoverpa armigera,label_conflict
+44,near,1,species,Helicoverpa armigera/6497473406_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6497474371_m01.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6497481380_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,3,species,Helicoverpa armigera/6498492336_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6498689431_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6498891331_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,1,species,Helicoverpa armigera/6499142499_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,2,species,Helicoverpa armigera/6551270193_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Helicoverpa armigera/6551270193_m01.jpg,Helicoverpa armigera,label_conflict
+44,near,3,species,Helicoverpa armigera/6953202543_m00.jpg,Helicoverpa armigera,label_conflict
+44,near,4,species,Hyalopterus pruni/1802699419_m00.jpg,Hyalopterus pruni,label_conflict
+44,near,3,species,Hyphantria cunea/6130995659_m00.jpg,Hyphantria cunea,label_conflict
+44,near,4,species,Hyphantria cunea/6171130222_m01.jpg,Hyphantria cunea,label_conflict
+44,near,1,species,Hyphantria cunea/6179271774_m01.jpg,Hyphantria cunea,label_conflict
+44,near,3,species,Hyphantria cunea/6195266518_m00.jpg,Hyphantria cunea,label_conflict
+44,near,3,species,Hyphantria cunea/6195353911_m00.jpg,Hyphantria cunea,label_conflict
+44,near,3,species,Hyphantria cunea/6195462368_m00.jpg,Hyphantria cunea,label_conflict
+44,near,3,species,Hyphantria cunea/6195754749_m00.jpg,Hyphantria cunea,label_conflict
+44,near,4,species,Hyphantria cunea/6195785611_m01.jpg,Hyphantria cunea,label_conflict
+44,near,4,species,Hyphantria cunea/6196023856_m00.jpg,Hyphantria cunea,grouped
+44,near,4,species,Hyphantria cunea/6234537777_m00.jpg,Hyphantria cunea,label_conflict
+44,near,3,species,Hyphantria cunea/6234545639_m00.jpg,Hyphantria cunea,label_conflict
+44,near,3,species,Hyphantria cunea/6234860108_m00.jpg,Hyphantria cunea,label_conflict
+44,near,2,species,Hyphantria cunea/6235194412_m00.jpg,Hyphantria cunea,label_conflict
+44,near,4,species,Hyphantria cunea/6236063413_m00.jpg,Hyphantria cunea,label_conflict
+44,near,1,species,Hyphantria cunea/6236448933_m00.jpg,Hyphantria cunea,label_conflict
+44,near,2,species,Hyphantria cunea/6236448933_m01.jpg,Hyphantria cunea,label_conflict
+44,near,4,species,Hyphantria cunea/6251987682_m00.jpg,Hyphantria cunea,label_conflict
+44,near,1,species,Hyphantria cunea/6274070537_m00.jpg,Hyphantria cunea,label_conflict
+44,near,2,species,Hyphantria cunea/6274083791_m00.jpg,Hyphantria cunea,label_conflict
+44,near,3,species,Hyphantria cunea/6274327772_m01.jpg,Hyphantria cunea,label_conflict
+44,near,3,species,Leptinotarsa decemlineata/6152331125_m00.jpg,Leptinotarsa decemlineata,label_conflict
+44,near,3,species,Leptinotarsa decemlineata/6178720715_m00.jpg,Leptinotarsa decemlineata,label_conflict
+44,near,3,species,Leptinotarsa decemlineata/6193242427_m00.jpg,Leptinotarsa decemlineata,label_conflict
+44,near,4,species,Leptinotarsa decemlineata/6252404934_m01.jpg,Leptinotarsa decemlineata,label_conflict
+44,near,3,species,Leptinotarsa decemlineata/6342743770_m00.jpg,Leptinotarsa decemlineata,label_conflict
+44,near,4,species,Leptinotarsa decemlineata/6343049712_m00.jpg,Leptinotarsa decemlineata,label_conflict
+44,near,4,species,Leptinotarsa decemlineata/6343929583_m01.jpg,Leptinotarsa decemlineata,label_conflict
+44,near,4,species,Leptinotarsa decemlineata/6344007140_m00.jpg,Leptinotarsa decemlineata,label_conflict
+44,near,3,species,Locusta migratoria L/6241586357_m00.jpg,Locusta migratoria L,label_conflict
+44,near,3,species,Locusta migratoria L/6321012025_m00.jpg,Locusta migratoria L,label_conflict
+44,near,3,species,Locusta migratoria L/6579800499_m00.jpg,Locusta migratoria L,label_conflict
+44,near,4,species,Locusta migratoria L/6603005065_m01.jpg,Locusta migratoria L,label_conflict
+44,near,4,species,Spodoptera exigua/6185238868_m00.jpg,Spodoptera exigua,label_conflict
+44,near,4,species,Spodoptera exigua/6185569771_m00.jpg,Spodoptera exigua,label_conflict
+44,near,4,species,Spodoptera exigua/6187934660_m00.jpg,Spodoptera exigua,label_conflict
+44,near,2,species,Spodoptera exigua/6195496767_m00.jpg,Spodoptera exigua,grouped
+44,near,2,species,Spodoptera exigua/6195496767_m01.jpg,Spodoptera exigua,label_conflict
+44,near,3,species,Spodoptera exigua/6195593596_m00.jpg,Spodoptera exigua,label_conflict
+44,near,4,species,Spodoptera exigua/6195718458_m00.jpg,Spodoptera exigua,label_conflict
+44,near,3,species,Spodoptera exigua/6195779694_m00.jpg,Spodoptera exigua,label_conflict
+44,near,3,species,Spodoptera exigua/6195812464_m00.jpg,Spodoptera exigua,label_conflict
+44,near,3,species,Spodoptera exigua/6195834170_m00.jpg,Spodoptera exigua,label_conflict
+44,near,2,species,Spodoptera exigua/6195951822_m02.jpg,Spodoptera exigua,label_conflict
+44,near,4,species,Spodoptera exigua/6334745711_m01.jpg,Spodoptera exigua,label_conflict
+44,near,3,species,Tetranychus_urticae/2597892710_m00.jpg,Tetranychus_urticae,label_conflict
+44,near,2,species,Tetranychus_urticae/2597892710_m01.jpg,Tetranychus_urticae,label_conflict
+44,near,4,species,Tetranychus_urticae/4507569197_m01.jpg,Tetranychus_urticae,grouped
+44,near,3,species,Tetranychus_urticae/4507577773_m00.jpg,Tetranychus_urticae,label_conflict
+44,near,3,species,Tetranychus_urticae/4507581764_m01.jpg,Tetranychus_urticae,label_conflict
+44,near,3,species,Tetranychus_urticae/4507666309_m01.jpg,Tetranychus_urticae,label_conflict
+44,near,3,species,Tetranychus_urticae/4507752334_m00.jpg,Tetranychus_urticae,label_conflict
+44,near,4,species,Tetranychus_urticae/5838302309_m00.jpg,Tetranychus_urticae,label_conflict
+44,near,3,species,Tetranychus_urticae/5892368963_m00.jpg,Tetranychus_urticae,grouped
+44,near,2,species,Tetranychus_urticae/5892368963_m01.jpg,Tetranychus_urticae,grouped
+44,near,2,species,Tetranychus_urticae/5892368963_m02.jpg,Tetranychus_urticae,label_conflict
+44,near,2,species,Tetranychus_urticae/6422407564_m00.jpg,Tetranychus_urticae,label_conflict
+44,near,4,species,Tetranychus_urticae/6919323427_m00.jpg,Tetranychus_urticae,label_conflict
+44,near,4,species,Tetranychus_urticae/6919562786_m02.jpg,Tetranychus_urticae,label_conflict
+44,near,3,species,Tuta absoluta/1965063037_m00.jpg,Tuta absoluta,label_conflict
+44,near,4,species,Tuta absoluta/2833257723_m00.jpg,Tuta absoluta,label_conflict
+44,near,4,species,Tuta absoluta/3915376319_m01.jpg,Tuta absoluta,label_conflict
+44,near,1,species,Tuta absoluta/3915420307_m00.jpg,Tuta absoluta,label_conflict
+44,near,1,species,Tuta absoluta/4909000556_m00.jpg,Tuta absoluta,label_conflict
+44,near,3,species,Tuta absoluta/4937189931_m00.jpg,Tuta absoluta,label_conflict
+44,near,2,species,Tuta absoluta/5230172875_m01.jpg,Tuta absoluta,label_conflict
+44,near,4,species,Tuta absoluta/5237531963_m00.jpg,Tuta absoluta,label_conflict
+44,near,1,species,Tuta absoluta/5920297789_m00.jpg,Tuta absoluta,label_conflict
+44,near,0,species,Tuta absoluta/6159659952_m00.jpg,Tuta absoluta,label_conflict
+44,near,0,species,Tuta absoluta/6159659952_m01.jpg,Tuta absoluta,label_conflict
+44,near,2,species,Tuta absoluta/6159659952_m02.jpg,Tuta absoluta,label_conflict
+44,near,4,species,Zabrus tenebrioides/4987573310_m02.jpg,Zabrus tenebrioides,label_conflict
+45,near,4,species,Agrotis segetum/6234702736_m00.jpg,Agrotis segetum,label_conflict
+45,near,4,species,Helicoverpa armigera/6481247221_m01.jpg,Helicoverpa armigera,label_conflict
+45,near,4,species,Hyalopterus pruni/3732659350_m00.jpg,Hyalopterus pruni,label_conflict
+45,near,4,species,Hyphantria cunea/6195825497_m02.jpg,Hyphantria cunea,label_conflict
+46,near,4,species,Agrotis segetum/6235485456_m00.jpg,Agrotis segetum,grouped
+46,near,4,species,Agrotis segetum/6235485456_m01.jpg,Agrotis segetum,grouped
+47,near,4,species,Agrotis segetum/6235723274_m00.jpg,Agrotis segetum,grouped
+47,near,4,species,Agrotis segetum/6250248340_m00.jpg,Agrotis segetum,grouped
+48,near,4,species,Agrotis segetum/6236549538_m00.jpg,Agrotis segetum,grouped
+48,near,4,species,Agrotis segetum/6422632073_m00.jpg,Agrotis segetum,grouped
+49,near,2,species,Agrotis segetum/6251806450_m00.jpg,Agrotis segetum,grouped
+49,near,2,species,Agrotis segetum/6251806450_m01.jpg,Agrotis segetum,grouped
+50,near,0,species,Agrotis segetum/6271610366_m00.jpg,Agrotis segetum,grouped
+50,near,0,species,Agrotis segetum/6274292894_m00.jpg,Agrotis segetum,grouped
+51,near,0,species,Agrotis segetum/6271610366_m01.jpg,Agrotis segetum,grouped
+51,near,0,species,Agrotis segetum/6274292894_m01.jpg,Agrotis segetum,grouped
+52,near,4,species,Agrotis segetum/6273560104_m00.jpg,Agrotis segetum,label_conflict
+52,near,4,species,Zabrus tenebrioides/6907346546_m01.jpg,Zabrus tenebrioides,label_conflict
+53,near,3,species,Agrotis segetum/6273635349_m00.jpg,Agrotis segetum,grouped
+53,near,3,species,Agrotis segetum/6273635349_m01.jpg,Agrotis segetum,grouped
+54,near,1,species,Agrotis segetum/6319474346_m00.jpg,Agrotis segetum,grouped
+54,near,1,species,Agrotis segetum/6320314417_m00.jpg,Agrotis segetum,grouped
+55,near,0,species,Agrotis segetum/6319487315_m00.jpg,Agrotis segetum,grouped
+55,near,0,species,Agrotis segetum/6320239600_m00.jpg,Agrotis segetum,grouped
+56,near,3,species,Agrotis segetum/6398597431_m00.jpg,Agrotis segetum,grouped
+56,near,3,species,Agrotis segetum/6398597431_m01.jpg,Agrotis segetum,grouped
+57,near,0,species,Agrotis segetum/6413814404_m00.jpg,Agrotis segetum,grouped
+57,near,0,species,Agrotis segetum/6450514308_m00.jpg,Agrotis segetum,grouped
+58,near,0,species,Agrotis segetum/6413814404_m01.jpg,Agrotis segetum,grouped
+58,near,0,species,Agrotis segetum/6450514308_m01.jpg,Agrotis segetum,grouped
+59,near,4,species,Agrotis segetum/6431307304_m00.jpg,Agrotis segetum,label_conflict
+59,near,4,species,Helicoverpa armigera/6885698686_m00.jpg,Helicoverpa armigera,label_conflict
+60,near,4,species,Agrotis segetum/6431594807_m00.jpg,Agrotis segetum,label_conflict
+60,near,4,species,Eurygaster integriceps/3712747594_m01.jpg,Eurygaster integriceps,label_conflict
+61,near,4,species,Agrotis segetum/6431617992_m00.jpg,Agrotis segetum,grouped
+61,near,4,species,Agrotis segetum/6431617992_m01.jpg,Agrotis segetum,grouped
+62,near,3,species,Agrotis segetum/6441034203_m00.jpg,Agrotis segetum,grouped
+62,near,3,species,Agrotis segetum/6441034203_m01.jpg,Agrotis segetum,grouped
+63,near,2,species,Agrotis segetum/6470090393_m00.jpg,Agrotis segetum,grouped
+63,near,2,species,Agrotis segetum/6470090393_m01.jpg,Agrotis segetum,grouped
+64,near,3,species,Agrotis segetum/6480321554_m00.jpg,Agrotis segetum,grouped
+64,near,3,species,Agrotis segetum/6480321554_m02.jpg,Agrotis segetum,grouped
+65,near,0,species,Agrotis segetum/6519450347_m00.jpg,Agrotis segetum,grouped
+65,near,0,species,Agrotis segetum/6546386302_m00.jpg,Agrotis segetum,grouped
+66,near,2,species,Agrotis segetum/6578993698_m01.jpg,Agrotis segetum,label_conflict
+66,near,2,species,Spodoptera exigua/6178957202_m00.jpg,Spodoptera exigua,label_conflict
+67,near,4,species,Agrotis segetum/6885183753_m01.jpg,Agrotis segetum,label_conflict
+67,near,4,species,Calliptamus italicus/6423918650_m00.jpg,Calliptamus italicus,label_conflict
+67,near,4,species,Leptinotarsa decemlineata/6343339818_m00.jpg,Leptinotarsa decemlineata,label_conflict
+67,near,4,species,Locusta migratoria L/6414112632_m02.jpg,Locusta migratoria L,label_conflict
+67,near,4,species,Tetranychus_urticae/5838302309_m01.jpg,Tetranychus_urticae,label_conflict
+68,near,3,species,Agrotis segetum/6885326947_m00.jpg,Agrotis segetum,grouped
+68,near,3,species,Agrotis segetum/6885326947_m01.jpg,Agrotis segetum,grouped
+69,near,4,species,Anthonomus pomorum (Linnaeus)/4075794667_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+69,near,4,species,Anthonomus pomorum (Linnaeus)/4075794667_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+70,near,3,species,Anthonomus pomorum (Linnaeus)/4516912133_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+70,near,3,species,Anthonomus pomorum (Linnaeus)/4516912133_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+71,near,3,species,Anthonomus pomorum (Linnaeus)/4597276718_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+71,near,3,species,Anthonomus pomorum (Linnaeus)/4597276718_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+72,near,4,species,Anthonomus pomorum (Linnaeus)/4607580150_m01.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+72,near,4,species,Halyomorpha halys/6133524381_m02.jpg,Halyomorpha halys,label_conflict
+73,near,2,species,Anthonomus pomorum (Linnaeus)/4852163351_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+73,near,2,species,Helicoverpa armigera/6479818676_m00.jpg,Helicoverpa armigera,label_conflict
+74,near,0,species,Anthonomus pomorum (Linnaeus)/4891656925_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+74,near,0,species,Anthonomus pomorum (Linnaeus)/4891656925_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+75,near,3,species,Anthonomus pomorum (Linnaeus)/5063078901_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+75,near,4,species,Anthonomus pomorum (Linnaeus)/5063078901_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+75,near,3,species,Anthonomus pomorum (Linnaeus)/5063078901_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+76,near,3,species,Anthonomus pomorum (Linnaeus)/5088138690_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+76,near,3,species,Anthonomus pomorum (Linnaeus)/5088138690_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+77,near,3,species,Anthonomus pomorum (Linnaeus)/5215798986_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+77,near,3,species,Anthonomus pomorum (Linnaeus)/5215798986_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+78,near,3,species,Anthonomus pomorum (Linnaeus)/5897217404_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+78,near,3,species,Anthonomus pomorum (Linnaeus)/5897217404_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+78,near,3,species,Anthonomus pomorum (Linnaeus)/5897217404_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+79,near,4,species,Anthonomus pomorum (Linnaeus)/6147285660_m00.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+79,near,4,species,Delia platura/6334328988_m00.jpg,Delia platura,grouped
+79,near,4,species,Delia platura/6430986517_m00.jpg,Delia platura,label_conflict
+80,near,4,species,Anthonomus pomorum (Linnaeus)/6147285660_m01.jpg,Anthonomus pomorum (Linnaeus),label_conflict
+80,near,4,species,Delia platura/6422986038_m00.jpg,Delia platura,label_conflict
+81,near,0,species,Anthonomus pomorum (Linnaeus)/6170314306_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+81,near,0,species,Anthonomus pomorum (Linnaeus)/6188310703_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+82,near,0,species,Anthonomus pomorum (Linnaeus)/6170314306_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+82,near,0,species,Anthonomus pomorum (Linnaeus)/6188310703_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+83,near,0,species,Anthonomus pomorum (Linnaeus)/6170314306_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+83,near,0,species,Anthonomus pomorum (Linnaeus)/6188310703_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+84,near,4,species,Anthonomus pomorum (Linnaeus)/6171282617_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+84,near,4,species,Anthonomus pomorum (Linnaeus)/6171282617_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+85,near,3,species,Anthonomus pomorum (Linnaeus)/6184899018_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+85,near,3,species,Anthonomus pomorum (Linnaeus)/6184899018_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+86,near,0,species,Anthonomus pomorum (Linnaeus)/6195574489_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+86,near,0,species,Anthonomus pomorum (Linnaeus)/6605022765_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+87,near,0,species,Anthonomus pomorum (Linnaeus)/6195574489_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+87,near,0,species,Anthonomus pomorum (Linnaeus)/6605022765_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+88,near,0,species,Anthonomus pomorum (Linnaeus)/6195574489_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+88,near,0,species,Anthonomus pomorum (Linnaeus)/6605022765_m02.jpg,Anthonomus pomorum (Linnaeus),grouped
+89,near,0,species,Anthonomus pomorum (Linnaeus)/6352626922_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+89,near,0,species,Anthonomus pomorum (Linnaeus)/6890508513_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+90,near,0,species,Anthonomus pomorum (Linnaeus)/6917780403_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+90,near,0,species,Anthonomus pomorum (Linnaeus)/6918644898_m00.jpg,Anthonomus pomorum (Linnaeus),grouped
+91,near,0,species,Anthonomus pomorum (Linnaeus)/6917780403_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+91,near,0,species,Anthonomus pomorum (Linnaeus)/6918644898_m01.jpg,Anthonomus pomorum (Linnaeus),grouped
+92,near,4,species,Aphis gossypii/2597873864_m00.jpg,Aphis gossypii,label_conflict
+92,near,4,species,Helicoverpa armigera/6497473314_m00.jpg,Helicoverpa armigera,label_conflict
+93,near,0,species,Aphis gossypii/3994226358_m00.jpg,Aphis gossypii,grouped
+93,near,0,species,Aphis gossypii/4935249922_m00.jpg,Aphis gossypii,grouped
+94,near,1,species,Aphis gossypii/3994226358_m01.jpg,Aphis gossypii,grouped
+94,near,1,species,Aphis gossypii/4932081964_m00.jpg,Aphis gossypii,grouped
+95,near,0,species,Aphis gossypii/4935281537_m00.jpg,Aphis gossypii,grouped
+95,near,0,species,Aphis gossypii/6171133564_m00.jpg,Aphis gossypii,grouped
+96,near,1,species,Aphis gossypii/4986255435_m00.jpg,Aphis gossypii,grouped
+96,near,1,species,Aphis gossypii/4986255435_m01.jpg,Aphis gossypii,grouped
+97,near,3,species,Aphis gossypii/6252106915_m00.jpg,Aphis gossypii,label_conflict
+97,near,4,species,Helicoverpa armigera/6399591591_m01.jpg,Helicoverpa armigera,label_conflict
+97,near,3,species,Helicoverpa armigera/6498616551_m02.jpg,Helicoverpa armigera,label_conflict
+97,near,3,species,Hyalopterus pruni/3468953315_m00.jpg,Hyalopterus pruni,label_conflict
+97,near,3,species,Hyphantria cunea/6178486800_m02.jpg,Hyphantria cunea,label_conflict
+98,near,0,species,Calliptamus italicus/6399222562_m00.jpg,Calliptamus italicus,grouped
+98,near,0,species,Calliptamus italicus/6399808303_m00.jpg,Calliptamus italicus,grouped
+99,near,0,species,Calliptamus italicus/6411152210_m00.jpg,Calliptamus italicus,grouped
+99,near,0,species,Calliptamus italicus/6480990825_m00.jpg,Calliptamus italicus,grouped
+100,near,0,species,Calliptamus italicus/6412456591_m00.jpg,Calliptamus italicus,grouped
+100,near,0,species,Calliptamus italicus/6480602871_m01.jpg,Calliptamus italicus,grouped
+101,near,0,species,Calliptamus italicus/6422969578_m00.jpg,Calliptamus italicus,grouped
+101,near,0,species,Calliptamus italicus/6423692511_m00.jpg,Calliptamus italicus,grouped
+102,near,0,species,Calliptamus italicus/6431618932_m00.jpg,Calliptamus italicus,grouped
+102,near,0,species,Calliptamus italicus/6603571625_m00.jpg,Calliptamus italicus,grouped
+103,near,1,species,Calliptamus italicus/6447797335_m00.jpg,Calliptamus italicus,grouped
+103,near,1,species,Calliptamus italicus/6448149073_m00.jpg,Calliptamus italicus,grouped
+104,near,1,species,Calliptamus italicus/6448500140_m00.jpg,Calliptamus italicus,grouped
+104,near,1,species,Calliptamus italicus/6448500140_m01.jpg,Calliptamus italicus,grouped
+105,near,0,species,Calliptamus italicus/6934533819_m00.jpg,Calliptamus italicus,grouped
+105,near,0,species,Calliptamus italicus/6934829705_m00.jpg,Calliptamus italicus,grouped
+106,near,4,species,Curculio nucum/3384659807_m01.jpg,Curculio nucum,label_conflict
+106,near,4,species,Eurygaster integriceps/4054935743_m01.jpg,Eurygaster integriceps,label_conflict
+107,near,3,species,Curculio nucum/4413478602_m00.jpg,Curculio nucum,grouped
+107,near,3,species,Curculio nucum/4413478602_m02.jpg,Curculio nucum,grouped
+108,near,4,species,Curculio nucum/4516408925_m01.jpg,Curculio nucum,grouped
+108,near,4,species,Curculio nucum/4516408925_m02.jpg,Curculio nucum,grouped
+109,near,0,species,Curculio nucum/4524950721_m00.jpg,Curculio nucum,grouped
+109,near,0,species,Curculio nucum/5018507823_m00.jpg,Curculio nucum,grouped
+110,near,0,species,Curculio nucum/4853030468_m00.jpg,Curculio nucum,grouped
+110,near,0,species,Curculio nucum/4934272488_m00.jpg,Curculio nucum,grouped
+111,near,0,species,Curculio nucum/4886523789_m01.jpg,Curculio nucum,grouped
+111,near,0,species,Curculio nucum/4923988178_m00.jpg,Curculio nucum,grouped
+112,near,4,species,Curculio nucum/4935742573_m00.jpg,Curculio nucum,grouped
+112,near,4,species,Curculio nucum/4935742573_m01.jpg,Curculio nucum,grouped
+113,near,0,species,Curculio nucum/4987550661_m00.jpg,Curculio nucum,grouped
+113,near,0,species,Curculio nucum/4989797169_m00.jpg,Curculio nucum,grouped
+113,near,0,species,Curculio nucum/5018861873_m00.jpg,Curculio nucum,grouped
+114,near,0,species,Curculio nucum/5018375818_m00.jpg,Curculio nucum,grouped
+114,near,0,species,Curculio nucum/5076721832_m01.jpg,Curculio nucum,grouped
+115,near,4,species,Curculio nucum/5838373232_m01.jpg,Curculio nucum,label_conflict
+115,near,4,species,Halyomorpha halys/6151650489_m00.jpg,Halyomorpha halys,label_conflict
+116,near,0,species,Curculio nucum/6236206113_m00.jpg,Curculio nucum,grouped
+116,near,0,species,Curculio nucum/6890658986_m00.jpg,Curculio nucum,grouped
+117,near,4,species,Curculio nucum/6344941472_m00.jpg,Curculio nucum,label_conflict
+117,near,4,species,Leptinotarsa decemlineata/6341787301_m00.jpg,Leptinotarsa decemlineata,label_conflict
+118,near,0,species,Cydia pomonella/6231477308_m00.jpg,Cydia pomonella,grouped
+118,near,0,species,Cydia pomonella/6235364801_m00.jpg,Cydia pomonella,grouped
+119,near,4,species,Cydia pomonella/6253099269_m00.jpg,Cydia pomonella,label_conflict
+119,near,4,species,Eurygaster integriceps/5176583910_m00.jpg,Eurygaster integriceps,label_conflict
+120,near,2,species,Cydia pomonella/6334989552_m00.jpg,Cydia pomonella,grouped
+120,near,2,species,Cydia pomonella/6334989552_m01.jpg,Cydia pomonella,grouped
+121,near,4,species,Cydia pomonella/6344229186_m00.jpg,Cydia pomonella,label_conflict
+121,near,4,species,Spodoptera exigua/6185590149_m00.jpg,Spodoptera exigua,label_conflict
+122,near,4,species,Cydia pomonella/6344609113_m00.jpg,Cydia pomonella,label_conflict
+122,near,4,species,Spodoptera exigua/6196055592_m00.jpg,Spodoptera exigua,label_conflict
+123,near,2,species,Cydia pomonella/6353281726_m01.jpg,Cydia pomonella,grouped
+123,near,2,species,Cydia pomonella/6353281726_m02.jpg,Cydia pomonella,grouped
+124,near,0,species,Cydia pomonella/6408838318_m00.jpg,Cydia pomonella,grouped
+124,near,0,species,Cydia pomonella/6422466870_m00.jpg,Cydia pomonella,grouped
+125,near,0,species,Cydia pomonella/6408858313_m00.jpg,Cydia pomonella,grouped
+125,near,0,species,Cydia pomonella/6431250818_m00.jpg,Cydia pomonella,grouped
+126,near,2,species,Cydia pomonella/6413080004_m01.jpg,Cydia pomonella,label_conflict
+126,near,2,species,Dociostaurus maroccanus/4131496803_m00.jpg,Dociostaurus maroccanus,label_conflict
+127,near,3,species,Cydia pomonella/6422064448_m01.jpg,Cydia pomonella,grouped
+127,near,3,species,Cydia pomonella/6422064448_m02.jpg,Cydia pomonella,grouped
+128,near,3,species,Cydia pomonella/6422476899_m01.jpg,Cydia pomonella,label_conflict
+128,near,3,species,Hyphantria cunea/6188105976_m01.jpg,Hyphantria cunea,label_conflict
+129,near,3,species,Cydia pomonella/6430892625_m01.jpg,Cydia pomonella,label_conflict
+129,near,3,species,Hyphantria cunea/6274153962_m00.jpg,Hyphantria cunea,label_conflict
+130,near,3,species,Cydia pomonella/6430991794_m00.jpg,Cydia pomonella,label_conflict
+130,near,3,species,Grapholita funebrana/1966619096_m00.jpg,Grapholita funebrana,label_conflict
+131,near,4,species,Cydia pomonella/6431027633_m00.jpg,Cydia pomonella,grouped
+131,near,4,species,Cydia pomonella/6431207911_m00.jpg,Cydia pomonella,grouped
+132,near,4,species,Cydia pomonella/6498451429_m01.jpg,Cydia pomonella,label_conflict
+132,near,0,species,Helicoverpa armigera/6497469394_m00.jpg,Helicoverpa armigera,label_conflict
+132,near,0,species,Helicoverpa armigera/6498761404_m00.jpg,Helicoverpa armigera,label_conflict
+133,near,4,species,Cydia pomonella/6869734943_m00.jpg,Cydia pomonella,label_conflict
+133,near,4,species,Leptinotarsa decemlineata/6274313527_m00.jpg,Leptinotarsa decemlineata,label_conflict
+134,near,4,species,Delia platura/5837709231_m00.jpg,Delia platura,grouped
+134,near,4,species,Delia platura/6131323923_m00.jpg,Delia platura,grouped
+135,near,3,species,Delia platura/5897261731_m00.jpg,Delia platura,grouped
+135,near,3,species,Delia platura/6334176737_m00.jpg,Delia platura,grouped
+135,near,4,species,Delia platura/6335001897_m00.jpg,Delia platura,grouped
+136,near,3,species,Delia platura/6130390721_m00.jpg,Delia platura,grouped
+136,near,3,species,Delia platura/6130590339_m00.jpg,Delia platura,grouped
+136,near,3,species,Delia platura/6431765303_m00.jpg,Delia platura,grouped
+136,near,3,species,Delia platura/6499178556_m00.jpg,Delia platura,grouped
+137,near,4,species,Delia platura/6333930520_m00.jpg,Delia platura,grouped
+137,near,4,species,Delia platura/6422734780_m00.jpg,Delia platura,grouped
+138,near,2,species,Delia platura/6333975874_m00.jpg,Delia platura,grouped
+138,near,2,species,Delia platura/6431788779_m00.jpg,Delia platura,grouped
+138,near,4,species,Delia platura/6499604922_m00.jpg,Delia platura,grouped
+139,near,4,species,Delia platura/6334059545_m00.jpg,Delia platura,grouped
+139,near,4,species,Delia platura/6334782319_m00.jpg,Delia platura,grouped
+140,near,3,species,Delia platura/6334075777_m00.jpg,Delia platura,grouped
+140,near,3,species,Delia platura/6500311249_m00.jpg,Delia platura,grouped
+141,near,4,species,Delia platura/6334221717_m00.jpg,Delia platura,grouped
+141,near,3,species,Delia platura/6334484823_m00.jpg,Delia platura,grouped
+141,near,4,species,Delia platura/6334835713_m00.jpg,Delia platura,grouped
+141,near,3,species,Delia platura/6498333120_m00.jpg,Delia platura,grouped
+141,near,4,species,Delia platura/6499381523_m00.jpg,Delia platura,grouped
+141,near,4,species,Delia platura/6499606792_m00.jpg,Delia platura,grouped
+141,near,4,species,Delia platura/6500228046_m00.jpg,Delia platura,grouped
+142,near,4,species,Delia platura/6334861484_m00.jpg,Delia platura,grouped
+142,near,4,species,Delia platura/6422618555_m00.jpg,Delia platura,grouped
+143,near,3,species,Delia platura/6422028776_m00.jpg,Delia platura,grouped
+143,near,3,species,Delia platura/6498765357_m00.jpg,Delia platura,grouped
+144,near,4,species,Delia platura/6422660915_m00.jpg,Delia platura,grouped
+144,near,4,species,Delia platura/6499105630_m00.jpg,Delia platura,grouped
+145,near,4,species,Delia platura/6431023525_m00.jpg,Delia platura,grouped
+145,near,4,species,Delia platura/6431230695_m00.jpg,Delia platura,grouped
+146,near,4,species,Delia platura/6431233657_m00.jpg,Delia platura,label_conflict
+146,near,4,species,Hyphantria cunea/6235080314_m00.jpg,Hyphantria cunea,label_conflict
+147,near,4,species,Delia platura/6431266844_m00.jpg,Delia platura,grouped
+147,near,4,species,Delia platura/6431321919_m00.jpg,Delia platura,grouped
+148,near,3,species,Delia platura/6431486960_m00.jpg,Delia platura,grouped
+148,near,3,species,Delia platura/6498584565_m00.jpg,Delia platura,grouped
+149,near,4,species,Delia platura/6431554348_m00.jpg,Delia platura,grouped
+149,near,4,species,Delia platura/6498232194_m00.jpg,Delia platura,grouped
+149,near,4,species,Delia platura/6500286716_m00.jpg,Delia platura,grouped
+150,near,4,species,Delia platura/6431737376_m00.jpg,Delia platura,label_conflict
+150,near,4,species,Halyomorpha halys/6159281331_m00.jpg,Halyomorpha halys,label_conflict
+151,near,4,species,Delia platura/6498594510_m00.jpg,Delia platura,grouped
+151,near,4,species,Delia platura/6500267633_m00.jpg,Delia platura,grouped
+152,near,0,species,Dociostaurus maroccanus/2999171204_m00.jpg,Dociostaurus maroccanus,grouped
+152,near,0,species,Dociostaurus maroccanus/4890956377_m00.jpg,Dociostaurus maroccanus,grouped
+153,near,0,species,Dociostaurus maroccanus/2999171204_m01.jpg,Dociostaurus maroccanus,grouped
+153,near,0,species,Dociostaurus maroccanus/4888065598_m00.jpg,Dociostaurus maroccanus,grouped
+154,near,0,species,Dociostaurus maroccanus/3061533849_m00.jpg,Dociostaurus maroccanus,grouped
+154,near,0,species,Dociostaurus maroccanus/5026012432_m00.jpg,Dociostaurus maroccanus,grouped
+155,near,0,species,Dociostaurus maroccanus/3384615177_m00.jpg,Dociostaurus maroccanus,grouped
+155,near,0,species,Dociostaurus maroccanus/6342579300_m00.jpg,Dociostaurus maroccanus,grouped
+156,near,1,species,Dociostaurus maroccanus/3408006464_m00.jpg,Dociostaurus maroccanus,grouped
+156,near,0,species,Dociostaurus maroccanus/3733141362_m00.jpg,Dociostaurus maroccanus,grouped
+156,near,0,species,Dociostaurus maroccanus/4887565609_m00.jpg,Dociostaurus maroccanus,grouped
+157,near,0,species,Dociostaurus maroccanus/3925068533_m00.jpg,Dociostaurus maroccanus,grouped
+157,near,0,species,Dociostaurus maroccanus/4891294438_m00.jpg,Dociostaurus maroccanus,grouped
+158,near,0,species,Dociostaurus maroccanus/3995199443_m00.jpg,Dociostaurus maroccanus,grouped
+158,near,0,species,Dociostaurus maroccanus/4891168469_m00.jpg,Dociostaurus maroccanus,grouped
+159,near,1,species,Dociostaurus maroccanus/5759496157_m00.jpg,Dociostaurus maroccanus,grouped
+159,near,1,species,Dociostaurus maroccanus/5901879044_m00.jpg,Dociostaurus maroccanus,grouped
+160,near,0,species,Dociostaurus maroccanus/5759631258_m00.jpg,Dociostaurus maroccanus,grouped
+160,near,0,species,Dociostaurus maroccanus/5902216450_m00.jpg,Dociostaurus maroccanus,grouped
+161,near,0,species,Dociostaurus maroccanus/5918497849_m01.jpg,Dociostaurus maroccanus,grouped
+161,near,0,species,Dociostaurus maroccanus/5918497849_m02.jpg,Dociostaurus maroccanus,grouped
+162,near,2,species,Dociostaurus maroccanus/6871011395_m01.jpg,Dociostaurus maroccanus,label_conflict
+162,near,2,species,Halyomorpha halys/6151201286_m00.jpg,Halyomorpha halys,label_conflict
+163,near,0,species,Eriosoma lanigerum/3994333368_m00.jpg,Eriosoma lanigerum,grouped
+163,near,0,species,Eriosoma lanigerum/4935344399_m00.jpg,Eriosoma lanigerum,grouped
+164,near,0,species,Eriosoma lanigerum/5281833743_m00.jpg,Eriosoma lanigerum,grouped
+164,near,0,species,Eriosoma lanigerum/5908771849_m00.jpg,Eriosoma lanigerum,grouped
+165,near,1,species,Eriosoma lanigerum/5281833743_m01.jpg,Eriosoma lanigerum,grouped
+165,near,1,species,Eriosoma lanigerum/5908771849_m01.jpg,Eriosoma lanigerum,grouped
+166,near,4,species,Eurygaster integriceps/3712503498_m00.jpg,Eurygaster integriceps,grouped
+166,near,4,species,Eurygaster integriceps/3712747594_m00.jpg,Eurygaster integriceps,grouped
+167,near,0,species,Eurygaster integriceps/4891671285_m00.jpg,Eurygaster integriceps,grouped
+167,near,0,species,Eurygaster integriceps/4892030887_m00.jpg,Eurygaster integriceps,grouped
+168,near,0,species,Eurygaster integriceps/4935633435_m01.jpg,Eurygaster integriceps,grouped
+168,near,0,species,Eurygaster integriceps/5020693220_m00.jpg,Eurygaster integriceps,grouped
+169,near,1,species,Eurygaster integriceps/5759397705_m00.jpg,Eurygaster integriceps,grouped
+169,near,1,species,Eurygaster integriceps/6147514534_m01.jpg,Eurygaster integriceps,grouped
+170,near,0,species,Eurygaster integriceps/5759397705_m01.jpg,Eurygaster integriceps,grouped
+170,near,0,species,Eurygaster integriceps/6147514534_m02.jpg,Eurygaster integriceps,grouped
+171,near,1,species,Eurygaster integriceps/5759397705_m02.jpg,Eurygaster integriceps,grouped
+171,near,1,species,Eurygaster integriceps/6147514534_m00.jpg,Eurygaster integriceps,grouped
+172,near,0,species,Eurygaster integriceps/5838037513_m00.jpg,Eurygaster integriceps,grouped
+172,near,0,species,Eurygaster integriceps/5897652377_m00.jpg,Eurygaster integriceps,grouped
+173,near,1,species,Eurygaster integriceps/6441001702_m00.jpg,Eurygaster integriceps,grouped
+173,near,1,species,Eurygaster integriceps/6450525391_m00.jpg,Eurygaster integriceps,grouped
+174,near,4,species,Eurygaster integriceps/6907353325_m00.jpg,Eurygaster integriceps,grouped
+174,near,4,species,Eurygaster integriceps/6907353325_m01.jpg,Eurygaster integriceps,grouped
+175,near,4,species,Grapholita funebrana/1966619096_m01.jpg,Grapholita funebrana,grouped
+175,near,4,species,Grapholita funebrana/6602789333_m01.jpg,Grapholita funebrana,grouped
+176,near,0,species,Grapholita funebrana/5023302973_m00.jpg,Grapholita funebrana,grouped
+176,near,0,species,Grapholita funebrana/5052640478_m00.jpg,Grapholita funebrana,grouped
+177,near,0,species,Grapholita funebrana/5023302973_m01.jpg,Grapholita funebrana,grouped
+177,near,0,species,Grapholita funebrana/5052640478_m01.jpg,Grapholita funebrana,grouped
+178,near,0,species,Grapholita funebrana/5024415683_m00.jpg,Grapholita funebrana,grouped
+178,near,0,species,Grapholita funebrana/5061195473_m01.jpg,Grapholita funebrana,grouped
+179,near,0,species,Grapholita funebrana/5024415683_m01.jpg,Grapholita funebrana,grouped
+179,near,0,species,Grapholita funebrana/5061195473_m00.jpg,Grapholita funebrana,grouped
+180,near,0,species,Grapholita funebrana/5028620792_m00.jpg,Grapholita funebrana,grouped
+180,near,0,species,Grapholita funebrana/5061159498_m00.jpg,Grapholita funebrana,grouped
+181,near,0,species,Halyomorpha halys/6084205577_m00.jpg,Halyomorpha halys,grouped
+181,near,0,species,Halyomorpha halys/6150839291_m00.jpg,Halyomorpha halys,grouped
+182,near,2,species,Halyomorpha halys/6129972861_m00.jpg,Halyomorpha halys,grouped
+182,near,2,species,Halyomorpha halys/6129972861_m01.jpg,Halyomorpha halys,grouped
+183,near,2,species,Halyomorpha halys/6130000433_m00.jpg,Halyomorpha halys,grouped
+183,near,2,species,Halyomorpha halys/6130000433_m01.jpg,Halyomorpha halys,grouped
+184,near,2,species,Halyomorpha halys/6130341989_m00.jpg,Halyomorpha halys,grouped
+184,near,2,species,Halyomorpha halys/6130341989_m01.jpg,Halyomorpha halys,grouped
+185,near,3,species,Halyomorpha halys/6130399678_m00.jpg,Halyomorpha halys,grouped
+185,near,3,species,Halyomorpha halys/6130399678_m01.jpg,Halyomorpha halys,grouped
+186,near,4,species,Halyomorpha halys/6130807004_m00.jpg,Halyomorpha halys,grouped
+186,near,4,species,Halyomorpha halys/6130807004_m01.jpg,Halyomorpha halys,grouped
+187,near,0,species,Halyomorpha halys/6131089412_m00.jpg,Halyomorpha halys,grouped
+187,near,0,species,Halyomorpha halys/6151668585_m00.jpg,Halyomorpha halys,grouped
+188,near,0,species,Halyomorpha halys/6131264627_m01.jpg,Halyomorpha halys,grouped
+188,near,0,species,Halyomorpha halys/6151994132_m00.jpg,Halyomorpha halys,grouped
+189,near,4,species,Halyomorpha halys/6131472237_m00.jpg,Halyomorpha halys,label_conflict
+189,near,4,species,Hyphantria cunea/6185468019_m00.jpg,Hyphantria cunea,label_conflict
+190,near,4,species,Halyomorpha halys/6133136673_m00.jpg,Halyomorpha halys,label_conflict
+190,near,4,species,Leptinotarsa decemlineata/6344715778_m00.jpg,Leptinotarsa decemlineata,label_conflict
+191,near,1,species,Halyomorpha halys/6147631501_m00.jpg,Halyomorpha halys,grouped
+191,near,1,species,Halyomorpha halys/6147631501_m01.jpg,Halyomorpha halys,grouped
+192,near,4,species,Halyomorpha halys/6150749075_m01.jpg,Halyomorpha halys,label_conflict
+192,near,4,species,Hyphantria cunea/6170818244_m00.jpg,Hyphantria cunea,label_conflict
+193,near,4,species,Halyomorpha halys/6151108991_m00.jpg,Halyomorpha halys,label_conflict
+193,near,0,species,Helicoverpa armigera/6497476325_m01.jpg,Helicoverpa armigera,label_conflict
+193,near,0,species,Helicoverpa armigera/6498636177_m01.jpg,Helicoverpa armigera,label_conflict
+194,near,4,species,Halyomorpha halys/6152140506_m00.jpg,Halyomorpha halys,label_conflict
+194,near,4,species,Tetranychus_urticae/4599832399_m00.jpg,Tetranychus_urticae,label_conflict
+195,near,0,species,Helicoverpa armigera/6131080696_m00.jpg,Helicoverpa armigera,grouped
+195,near,0,species,Helicoverpa armigera/6131080696_m01.jpg,Helicoverpa armigera,grouped
+196,near,1,species,Helicoverpa armigera/6231496321_m00.jpg,Helicoverpa armigera,grouped
+196,near,1,species,Helicoverpa armigera/6234325252_m01.jpg,Helicoverpa armigera,grouped
+197,near,1,species,Helicoverpa armigera/6231496321_m01.jpg,Helicoverpa armigera,grouped
+197,near,1,species,Helicoverpa armigera/6234325252_m02.jpg,Helicoverpa armigera,grouped
+198,near,0,species,Helicoverpa armigera/6231496321_m02.jpg,Helicoverpa armigera,grouped
+198,near,0,species,Helicoverpa armigera/6234325252_m00.jpg,Helicoverpa armigera,grouped
+199,near,2,species,Helicoverpa armigera/6235380622_m00.jpg,Helicoverpa armigera,grouped
+199,near,2,species,Helicoverpa armigera/6235380622_m01.jpg,Helicoverpa armigera,grouped
+200,near,3,species,Helicoverpa armigera/6251592504_m00.jpg,Helicoverpa armigera,grouped
+200,near,3,species,Helicoverpa armigera/6251592504_m01.jpg,Helicoverpa armigera,grouped
+201,near,1,species,Helicoverpa armigera/6319480302_m00.jpg,Helicoverpa armigera,grouped
+201,near,1,species,Helicoverpa armigera/6321057424_m00.jpg,Helicoverpa armigera,grouped
+202,near,1,species,Helicoverpa armigera/6320930369_m00.jpg,Helicoverpa armigera,grouped
+202,near,1,species,Helicoverpa armigera/6343711302_m00.jpg,Helicoverpa armigera,grouped
+203,near,3,species,Helicoverpa armigera/6422426823_m00.jpg,Helicoverpa armigera,grouped
+203,near,3,species,Helicoverpa armigera/6422426823_m01.jpg,Helicoverpa armigera,grouped
+203,near,3,species,Helicoverpa armigera/6422426823_m02.jpg,Helicoverpa armigera,grouped
+204,near,1,species,Helicoverpa armigera/6429634359_m00.jpg,Helicoverpa armigera,grouped
+204,near,1,species,Helicoverpa armigera/6431115910_m00.jpg,Helicoverpa armigera,grouped
+205,near,0,species,Helicoverpa armigera/6430857782_m00.jpg,Helicoverpa armigera,grouped
+205,near,0,species,Helicoverpa armigera/6450531326_m00.jpg,Helicoverpa armigera,grouped
+206,near,1,species,Helicoverpa armigera/6431095574_m00.jpg,Helicoverpa armigera,grouped
+206,near,0,species,Helicoverpa armigera/6431095574_m02.jpg,Helicoverpa armigera,grouped
+206,near,1,species,Helicoverpa armigera/6450513307_m00.jpg,Helicoverpa armigera,grouped
+206,near,0,species,Helicoverpa armigera/6450513307_m02.jpg,Helicoverpa armigera,grouped
+207,near,1,species,Helicoverpa armigera/6431095574_m01.jpg,Helicoverpa armigera,grouped
+207,near,1,species,Helicoverpa armigera/6450513307_m01.jpg,Helicoverpa armigera,grouped
+208,near,0,species,Helicoverpa armigera/6431231817_m00.jpg,Helicoverpa armigera,grouped
+208,near,0,species,Helicoverpa armigera/6450510316_m01.jpg,Helicoverpa armigera,grouped
+209,near,0,species,Helicoverpa armigera/6431231817_m01.jpg,Helicoverpa armigera,grouped
+209,near,0,species,Helicoverpa armigera/6450510316_m00.jpg,Helicoverpa armigera,grouped
+210,near,0,species,Helicoverpa armigera/6431261459_m00.jpg,Helicoverpa armigera,grouped
+210,near,0,species,Helicoverpa armigera/6450520367_m00.jpg,Helicoverpa armigera,grouped
+211,near,0,species,Helicoverpa armigera/6431261459_m01.jpg,Helicoverpa armigera,grouped
+211,near,0,species,Helicoverpa armigera/6450520367_m01.jpg,Helicoverpa armigera,grouped
+212,near,0,species,Helicoverpa armigera/6431367896_m00.jpg,Helicoverpa armigera,grouped
+212,near,0,species,Helicoverpa armigera/6450526350_m00.jpg,Helicoverpa armigera,grouped
+213,near,1,species,Helicoverpa armigera/6431406082_m00.jpg,Helicoverpa armigera,grouped
+213,near,1,species,Helicoverpa armigera/6450517318_m00.jpg,Helicoverpa armigera,grouped
+214,near,0,species,Helicoverpa armigera/6431406082_m01.jpg,Helicoverpa armigera,grouped
+214,near,0,species,Helicoverpa armigera/6450517318_m01.jpg,Helicoverpa armigera,grouped
+215,near,0,species,Helicoverpa armigera/6431848710_m00.jpg,Helicoverpa armigera,grouped
+215,near,0,species,Helicoverpa armigera/6450512309_m00.jpg,Helicoverpa armigera,grouped
+216,near,0,species,Helicoverpa armigera/6431848710_m01.jpg,Helicoverpa armigera,grouped
+216,near,0,species,Helicoverpa armigera/6450512309_m01.jpg,Helicoverpa armigera,grouped
+217,near,0,species,Helicoverpa armigera/6440984069_m00.jpg,Helicoverpa armigera,grouped
+217,near,0,species,Helicoverpa armigera/6450521318_m00.jpg,Helicoverpa armigera,grouped
+218,near,0,species,Helicoverpa armigera/6441369603_m00.jpg,Helicoverpa armigera,grouped
+218,near,0,species,Helicoverpa armigera/6450534403_m00.jpg,Helicoverpa armigera,grouped
+219,near,0,species,Helicoverpa armigera/6441369603_m01.jpg,Helicoverpa armigera,grouped
+219,near,0,species,Helicoverpa armigera/6450534403_m01.jpg,Helicoverpa armigera,grouped
+220,near,0,species,Helicoverpa armigera/6477439374_m00.jpg,Helicoverpa armigera,grouped
+220,near,0,species,Helicoverpa armigera/6480691837_m00.jpg,Helicoverpa armigera,grouped
+221,near,1,species,Helicoverpa armigera/6477443379_m00.jpg,Helicoverpa armigera,grouped
+221,near,1,species,Helicoverpa armigera/6479264243_m00.jpg,Helicoverpa armigera,grouped
+222,near,2,species,Helicoverpa armigera/6477449408_m00.jpg,Helicoverpa armigera,grouped
+222,near,2,species,Helicoverpa armigera/6479262174_m00.jpg,Helicoverpa armigera,grouped
+223,near,1,species,Helicoverpa armigera/6477454348_m00.jpg,Helicoverpa armigera,grouped
+223,near,1,species,Helicoverpa armigera/6479327561_m00.jpg,Helicoverpa armigera,grouped
+224,near,3,species,Helicoverpa armigera/6477457351_m00.jpg,Helicoverpa armigera,grouped
+224,near,3,species,Helicoverpa armigera/6480694879_m00.jpg,Helicoverpa armigera,grouped
+225,near,0,species,Helicoverpa armigera/6477460329_m00.jpg,Helicoverpa armigera,grouped
+225,near,0,species,Helicoverpa armigera/6479802064_m00.jpg,Helicoverpa armigera,grouped
+226,near,2,species,Helicoverpa armigera/6477463369_m00.jpg,Helicoverpa armigera,grouped
+226,near,2,species,Helicoverpa armigera/6481166633_m00.jpg,Helicoverpa armigera,grouped
+227,near,4,species,Helicoverpa armigera/6480279079_m00.jpg,Helicoverpa armigera,grouped
+227,near,4,species,Helicoverpa armigera/6480279079_m01.jpg,Helicoverpa armigera,grouped
+228,near,4,species,Helicoverpa armigera/6486753816_m00.jpg,Helicoverpa armigera,label_conflict
+228,near,4,species,Spodoptera exigua/6185075408_m01.jpg,Spodoptera exigua,label_conflict
+229,near,1,species,Helicoverpa armigera/6497466330_m00.jpg,Helicoverpa armigera,grouped
+229,near,1,species,Helicoverpa armigera/6498109418_m01.jpg,Helicoverpa armigera,grouped
+230,near,1,species,Helicoverpa armigera/6497466330_m01.jpg,Helicoverpa armigera,grouped
+230,near,1,species,Helicoverpa armigera/6498109418_m00.jpg,Helicoverpa armigera,grouped
+231,near,0,species,Helicoverpa armigera/6497466338_m00.jpg,Helicoverpa armigera,grouped
+231,near,0,species,Helicoverpa armigera/6498280936_m01.jpg,Helicoverpa armigera,grouped
+232,near,0,species,Helicoverpa armigera/6497466338_m01.jpg,Helicoverpa armigera,grouped
+232,near,0,species,Helicoverpa armigera/6498280936_m00.jpg,Helicoverpa armigera,grouped
+233,near,0,species,Helicoverpa armigera/6497467312_m00.jpg,Helicoverpa armigera,grouped
+233,near,0,species,Helicoverpa armigera/6498623088_m00.jpg,Helicoverpa armigera,grouped
+234,near,0,species,Helicoverpa armigera/6497467312_m01.jpg,Helicoverpa armigera,grouped
+234,near,0,species,Helicoverpa armigera/6498623088_m01.jpg,Helicoverpa armigera,grouped
+235,near,0,species,Helicoverpa armigera/6497469331_m00.jpg,Helicoverpa armigera,grouped
+235,near,0,species,Helicoverpa armigera/6499042694_m00.jpg,Helicoverpa armigera,grouped
+236,near,0,species,Helicoverpa armigera/6497473406_m01.jpg,Helicoverpa armigera,grouped
+236,near,0,species,Helicoverpa armigera/6499142499_m01.jpg,Helicoverpa armigera,grouped
+237,near,0,species,Helicoverpa armigera/6497476325_m00.jpg,Helicoverpa armigera,grouped
+237,near,0,species,Helicoverpa armigera/6498636177_m00.jpg,Helicoverpa armigera,grouped
+238,near,0,species,Helicoverpa armigera/6497477324_m00.jpg,Helicoverpa armigera,grouped
+238,near,0,species,Helicoverpa armigera/6498989519_m00.jpg,Helicoverpa armigera,grouped
+239,near,0,species,Helicoverpa armigera/6497478342_m00.jpg,Helicoverpa armigera,grouped
+239,near,0,species,Helicoverpa armigera/6498333732_m00.jpg,Helicoverpa armigera,grouped
+240,near,1,species,Helicoverpa armigera/6497478342_m01.jpg,Helicoverpa armigera,grouped
+240,near,1,species,Helicoverpa armigera/6498333732_m01.jpg,Helicoverpa armigera,grouped
+241,near,2,species,Helicoverpa armigera/6497479335_m00.jpg,Helicoverpa armigera,grouped
+241,near,2,species,Helicoverpa armigera/6498855371_m00.jpg,Helicoverpa armigera,grouped
+242,near,0,species,Helicoverpa armigera/6497483398_m00.jpg,Helicoverpa armigera,grouped
+242,near,0,species,Helicoverpa armigera/6499207733_m00.jpg,Helicoverpa armigera,grouped
+243,near,0,species,Helicoverpa armigera/6497484361_m00.jpg,Helicoverpa armigera,grouped
+243,near,0,species,Helicoverpa armigera/6499081387_m00.jpg,Helicoverpa armigera,grouped
+244,near,0,species,Helicoverpa armigera/6497486377_m00.jpg,Helicoverpa armigera,grouped
+244,near,0,species,Helicoverpa armigera/6498163692_m00.jpg,Helicoverpa armigera,grouped
+245,near,0,species,Helicoverpa armigera/6497488366_m00.jpg,Helicoverpa armigera,grouped
+245,near,0,species,Helicoverpa armigera/6498992874_m00.jpg,Helicoverpa armigera,grouped
+246,near,0,species,Helicoverpa armigera/6497492387_m00.jpg,Helicoverpa armigera,grouped
+246,near,0,species,Helicoverpa armigera/6499061681_m00.jpg,Helicoverpa armigera,grouped
+247,near,1,species,Helicoverpa armigera/6497492387_m01.jpg,Helicoverpa armigera,grouped
+247,near,1,species,Helicoverpa armigera/6499061681_m01.jpg,Helicoverpa armigera,grouped
+248,near,0,species,Helicoverpa armigera/6497494349_m00.jpg,Helicoverpa armigera,grouped
+248,near,0,species,Helicoverpa armigera/6498341190_m00.jpg,Helicoverpa armigera,grouped
+249,near,0,species,Helicoverpa armigera/6497494362_m00.jpg,Helicoverpa armigera,grouped
+249,near,0,species,Helicoverpa armigera/6498164395_m00.jpg,Helicoverpa armigera,grouped
+250,near,0,species,Helicoverpa armigera/6498224536_m02.jpg,Helicoverpa armigera,grouped
+250,near,0,species,Helicoverpa armigera/6576224328_m00.jpg,Helicoverpa armigera,grouped
+251,near,0,species,Helicoverpa armigera/6498314767_m00.jpg,Helicoverpa armigera,grouped
+251,near,0,species,Helicoverpa armigera/6546393330_m00.jpg,Helicoverpa armigera,grouped
+252,near,3,species,Helicoverpa armigera/6498591384_m00.jpg,Helicoverpa armigera,grouped
+252,near,3,species,Helicoverpa armigera/6576236340_m00.jpg,Helicoverpa armigera,grouped
+253,near,2,species,Helicoverpa armigera/6498777321_m01.jpg,Helicoverpa armigera,label_conflict
+253,near,2,species,Zabrus tenebrioides/5281811473_m00.jpg,Zabrus tenebrioides,label_conflict
+254,near,3,species,Helicoverpa armigera/6499067340_m00.jpg,Helicoverpa armigera,label_conflict
+254,near,3,species,Hyphantria cunea/6188105976_m00.jpg,Hyphantria cunea,label_conflict
+255,near,0,species,Helicoverpa armigera/6499585624_m01.jpg,Helicoverpa armigera,grouped
+255,near,0,species,Helicoverpa armigera/6576214340_m00.jpg,Helicoverpa armigera,grouped
+256,near,1,species,Helicoverpa armigera/6499721620_m01.jpg,Helicoverpa armigera,grouped
+256,near,1,species,Helicoverpa armigera/6576214365_m00.jpg,Helicoverpa armigera,grouped
+257,near,0,species,Hyalopterus pruni/3994268355_m00.jpg,Hyalopterus pruni,grouped
+257,near,0,species,Hyalopterus pruni/4931200544_m00.jpg,Hyalopterus pruni,grouped
+258,near,1,species,Hyalopterus pruni/4522722381_m00.jpg,Hyalopterus pruni,grouped
+258,near,1,species,Hyalopterus pruni/4933677869_m00.jpg,Hyalopterus pruni,grouped
+259,near,0,species,Hyalopterus pruni/4522762968_m00.jpg,Hyalopterus pruni,grouped
+259,near,0,species,Hyalopterus pruni/4932019668_m00.jpg,Hyalopterus pruni,grouped
+260,near,3,species,Hyphantria cunea/6179437873_m00.jpg,Hyphantria cunea,label_conflict
+260,near,3,species,Hyphantria cunea/6195810488_m00.jpg,Hyphantria cunea,grouped
+260,near,4,species,Locusta migratoria L/6193512801_m02.jpg,Locusta migratoria L,label_conflict
+261,near,4,species,Hyphantria cunea/6195298247_m01.jpg,Hyphantria cunea,grouped
+261,near,4,species,Hyphantria cunea/6320721954_m00.jpg,Hyphantria cunea,grouped
+262,near,4,species,Hyphantria cunea/6195973753_m01.jpg,Hyphantria cunea,label_conflict
+262,near,4,species,Tuta absoluta/3915335499_m00.jpg,Tuta absoluta,label_conflict
+263,near,2,species,Hyphantria cunea/6480291550_m01.jpg,Hyphantria cunea,grouped
+263,near,2,species,Hyphantria cunea/6480291550_m02.jpg,Hyphantria cunea,grouped
+264,near,4,species,Leptinotarsa decemlineata/6252934072_m00.jpg,Leptinotarsa decemlineata,grouped
+264,near,4,species,Leptinotarsa decemlineata/6252934072_m02.jpg,Leptinotarsa decemlineata,grouped
+265,near,0,species,Leptinotarsa decemlineata/6273293688_m00.jpg,Leptinotarsa decemlineata,grouped
+265,near,0,species,Leptinotarsa decemlineata/6342039692_m00.jpg,Leptinotarsa decemlineata,grouped
+266,near,0,species,Leptinotarsa decemlineata/6320962450_m00.jpg,Leptinotarsa decemlineata,grouped
+266,near,0,species,Leptinotarsa decemlineata/6341950333_m00.jpg,Leptinotarsa decemlineata,grouped
+267,near,2,species,Leptinotarsa decemlineata/6333898902_m00.jpg,Leptinotarsa decemlineata,grouped
+267,near,2,species,Leptinotarsa decemlineata/6333898902_m01.jpg,Leptinotarsa decemlineata,grouped
+268,near,4,species,Leptinotarsa decemlineata/6334184927_m00.jpg,Leptinotarsa decemlineata,grouped
+268,near,4,species,Leptinotarsa decemlineata/6334184927_m02.jpg,Leptinotarsa decemlineata,grouped
+269,near,4,species,Locusta migratoria L/6162827340_m00.jpg,Locusta migratoria L,grouped
+269,near,4,species,Locusta migratoria L/6162827340_m01.jpg,Locusta migratoria L,grouped
+270,near,1,species,Locusta migratoria L/6188261835_m00.jpg,Locusta migratoria L,grouped
+270,near,1,species,Locusta migratoria L/6193509202_m00.jpg,Locusta migratoria L,grouped
+271,near,1,species,Locusta migratoria L/6234366863_m00.jpg,Locusta migratoria L,grouped
+271,near,1,species,Locusta migratoria L/6604587590_m00.jpg,Locusta migratoria L,grouped
+272,near,0,species,Locusta migratoria L/6234867009_m00.jpg,Locusta migratoria L,grouped
+272,near,0,species,Locusta migratoria L/6890567460_m01.jpg,Locusta migratoria L,grouped
+273,near,0,species,Locusta migratoria L/6234867009_m01.jpg,Locusta migratoria L,grouped
+273,near,0,species,Locusta migratoria L/6890567460_m00.jpg,Locusta migratoria L,grouped
+274,near,1,species,Locusta migratoria L/6334378656_m00.jpg,Locusta migratoria L,grouped
+274,near,1,species,Locusta migratoria L/6344143448_m00.jpg,Locusta migratoria L,grouped
+275,near,3,species,Locusta migratoria L/6441772106_m00.jpg,Locusta migratoria L,grouped
+275,near,3,species,Locusta migratoria L/6441772106_m01.jpg,Locusta migratoria L,grouped
+276,near,0,species,Locusta migratoria L/6498918551_m00.jpg,Locusta migratoria L,grouped
+276,near,0,species,Locusta migratoria L/6602960434_m00.jpg,Locusta migratoria L,grouped
+277,near,0,species,Locusta migratoria L/6499994048_m00.jpg,Locusta migratoria L,grouped
+277,near,0,species,Locusta migratoria L/6602371890_m00.jpg,Locusta migratoria L,grouped
+278,near,1,species,Spodoptera exigua/6179013801_m01.jpg,Spodoptera exigua,grouped
+278,near,1,species,Spodoptera exigua/6179013801_m02.jpg,Spodoptera exigua,grouped
+279,near,4,species,Spodoptera exigua/6185238868_m01.jpg,Spodoptera exigua,label_conflict
+279,near,4,species,Tuta absoluta/4936050522_m00.jpg,Tuta absoluta,label_conflict
+280,near,3,species,Spodoptera exigua/6195327584_m00.jpg,Spodoptera exigua,grouped
+280,near,3,species,Spodoptera exigua/6195327584_m01.jpg,Spodoptera exigua,grouped
+281,near,4,species,Spodoptera exigua/6195497182_m00.jpg,Spodoptera exigua,grouped
+281,near,4,species,Spodoptera exigua/6195497182_m01.jpg,Spodoptera exigua,grouped
+282,near,1,species,Spodoptera exigua/6195742699_m00.jpg,Spodoptera exigua,grouped
+282,near,1,species,Spodoptera exigua/6195742699_m01.jpg,Spodoptera exigua,grouped
+283,near,3,species,Spodoptera exigua/6234250326_m00.jpg,Spodoptera exigua,grouped
+283,near,3,species,Spodoptera exigua/6234250326_m01.jpg,Spodoptera exigua,grouped
+284,near,4,species,Spodoptera exigua/6234774562_m01.jpg,Spodoptera exigua,grouped
+284,near,4,species,Spodoptera exigua/6234774562_m02.jpg,Spodoptera exigua,grouped
+285,near,4,species,Tetranychus_urticae/2596313278_m00.jpg,Tetranychus_urticae,grouped
+285,near,4,species,Tetranychus_urticae/2596313278_m02.jpg,Tetranychus_urticae,grouped
+286,near,3,species,Tetranychus_urticae/3384613587_m00.jpg,Tetranychus_urticae,grouped
+286,near,2,species,Tetranychus_urticae/3384613587_m01.jpg,Tetranychus_urticae,grouped
+286,near,2,species,Tetranychus_urticae/3384613587_m02.jpg,Tetranychus_urticae,grouped
+287,near,1,species,Tetranychus_urticae/3415373470_m00.jpg,Tetranychus_urticae,grouped
+287,near,1,species,Tetranychus_urticae/4888781117_m00.jpg,Tetranychus_urticae,grouped
+288,near,0,species,Tetranychus_urticae/3415373470_m01.jpg,Tetranychus_urticae,grouped
+288,near,0,species,Tetranychus_urticae/4888781117_m01.jpg,Tetranychus_urticae,grouped
+289,near,3,species,Tetranychus_urticae/4935950682_m00.jpg,Tetranychus_urticae,grouped
+289,near,3,species,Tetranychus_urticae/4937227567_m00.jpg,Tetranychus_urticae,grouped
+290,near,4,species,Tetranychus_urticae/6186004706_m01.jpg,Tetranychus_urticae,grouped
+290,near,4,species,Tetranychus_urticae/6186004706_m02.jpg,Tetranychus_urticae,grouped
+291,near,2,species,Tetranychus_urticae/6934078414_m01.jpg,Tetranychus_urticae,grouped
+291,near,2,species,Tetranychus_urticae/6934078414_m02.jpg,Tetranychus_urticae,grouped
+292,near,1,species,Tuta absoluta/3090579061_m00.jpg,Tuta absoluta,grouped
+292,near,1,species,Tuta absoluta/4881407149_m00.jpg,Tuta absoluta,grouped
+293,near,0,species,Tuta absoluta/3720525289_m00.jpg,Tuta absoluta,grouped
+293,near,0,species,Tuta absoluta/4884095543_m00.jpg,Tuta absoluta,grouped
+293,near,0,species,Tuta absoluta/4926145594_m00.jpg,Tuta absoluta,grouped
+294,near,0,species,Tuta absoluta/3905627369_m00.jpg,Tuta absoluta,grouped
+294,near,0,species,Tuta absoluta/4883103636_m00.jpg,Tuta absoluta,grouped
+295,near,2,species,Tuta absoluta/3988585633_m00.jpg,Tuta absoluta,grouped
+295,near,2,species,Tuta absoluta/4883106615_m00.jpg,Tuta absoluta,grouped
+296,near,0,species,Tuta absoluta/4145462346_m00.jpg,Tuta absoluta,grouped
+296,near,0,species,Tuta absoluta/4891428378_m00.jpg,Tuta absoluta,grouped
+297,near,0,species,Tuta absoluta/4881142417_m00.jpg,Tuta absoluta,grouped
+297,near,0,species,Tuta absoluta/4925993421_m00.jpg,Tuta absoluta,grouped
+298,near,1,species,Tuta absoluta/4883794512_m00.jpg,Tuta absoluta,grouped
+298,near,1,species,Tuta absoluta/4925837304_m00.jpg,Tuta absoluta,grouped
+299,near,0,species,Tuta absoluta/4886827262_m00.jpg,Tuta absoluta,grouped
+299,near,0,species,Tuta absoluta/4926068442_m00.jpg,Tuta absoluta,grouped
+300,near,2,species,Tuta absoluta/4936929793_m00.jpg,Tuta absoluta,grouped
+300,near,2,species,Tuta absoluta/4936929793_m02.jpg,Tuta absoluta,grouped
+301,near,4,species,Zabrus tenebrioides/4153982576_m00.jpg,Zabrus tenebrioides,grouped
+301,near,4,species,Zabrus tenebrioides/4153982576_m02.jpg,Zabrus tenebrioides,grouped
+302,near,1,species,Zabrus tenebrioides/4162356965_m00.jpg,Zabrus tenebrioides,grouped
+302,near,1,species,Zabrus tenebrioides/5893282736_m02.jpg,Zabrus tenebrioides,grouped
+303,near,0,species,Zabrus tenebrioides/4162356965_m01.jpg,Zabrus tenebrioides,grouped
+303,near,0,species,Zabrus tenebrioides/5893282736_m01.jpg,Zabrus tenebrioides,grouped
+304,near,2,species,Zabrus tenebrioides/4162356965_m02.jpg,Zabrus tenebrioides,grouped
+304,near,2,species,Zabrus tenebrioides/5893282736_m00.jpg,Zabrus tenebrioides,grouped
+305,near,1,species,Zabrus tenebrioides/4171667643_m00.jpg,Zabrus tenebrioides,grouped
+305,near,1,species,Zabrus tenebrioides/5893623431_m01.jpg,Zabrus tenebrioides,grouped
+306,near,0,species,Zabrus tenebrioides/4171667643_m01.jpg,Zabrus tenebrioides,grouped
+306,near,0,species,Zabrus tenebrioides/5893623431_m00.jpg,Zabrus tenebrioides,grouped
+307,near,1,species,Zabrus tenebrioides/4171667643_m02.jpg,Zabrus tenebrioides,grouped
+307,near,1,species,Zabrus tenebrioides/5893623431_m02.jpg,Zabrus tenebrioides,grouped
+308,near,0,species,Zabrus tenebrioides/4407082715_m00.jpg,Zabrus tenebrioides,grouped
+308,near,0,species,Zabrus tenebrioides/4459662222_m00.jpg,Zabrus tenebrioides,grouped
+309,near,1,species,Zabrus tenebrioides/4407082715_m01.jpg,Zabrus tenebrioides,grouped
+309,near,1,species,Zabrus tenebrioides/4459662222_m02.jpg,Zabrus tenebrioides,grouped
+310,near,0,species,Zabrus tenebrioides/4407082715_m02.jpg,Zabrus tenebrioides,grouped
+310,near,0,species,Zabrus tenebrioides/4459662222_m01.jpg,Zabrus tenebrioides,grouped
+311,near,0,species,Zabrus tenebrioides/4407241952_m00.jpg,Zabrus tenebrioides,grouped
+311,near,0,species,Zabrus tenebrioides/4885320937_m01.jpg,Zabrus tenebrioides,grouped
+312,near,0,species,Zabrus tenebrioides/4407241952_m01.jpg,Zabrus tenebrioides,grouped
+312,near,0,species,Zabrus tenebrioides/4885320937_m00.jpg,Zabrus tenebrioides,grouped
+313,near,0,species,Zabrus tenebrioides/4950210507_m00.jpg,Zabrus tenebrioides,grouped
+313,near,0,species,Zabrus tenebrioides/5015319686_m00.jpg,Zabrus tenebrioides,grouped
+314,near,0,species,Zabrus tenebrioides/4950210507_m01.jpg,Zabrus tenebrioides,grouped
+314,near,0,species,Zabrus tenebrioides/5015319686_m01.jpg,Zabrus tenebrioides,grouped
+315,near,1,species,Zabrus tenebrioides/4956946556_m00.jpg,Zabrus tenebrioides,grouped
+315,near,1,species,Zabrus tenebrioides/4957372542_m00.jpg,Zabrus tenebrioides,grouped
+316,near,2,species,Zabrus tenebrioides/4956946556_m01.jpg,Zabrus tenebrioides,grouped
+316,near,2,species,Zabrus tenebrioides/4957372542_m01.jpg,Zabrus tenebrioides,grouped
+317,near,3,species,Zabrus tenebrioides/4956946556_m02.jpg,Zabrus tenebrioides,grouped
+317,near,3,species,Zabrus tenebrioides/4957372542_m02.jpg,Zabrus tenebrioides,grouped
+318,near,0,species,Zabrus tenebrioides/4994623940_m00.jpg,Zabrus tenebrioides,grouped
+318,near,0,species,Zabrus tenebrioides/5014045280_m02.jpg,Zabrus tenebrioides,grouped
+319,near,2,species,Zabrus tenebrioides/4994623940_m01.jpg,Zabrus tenebrioides,grouped
+319,near,2,species,Zabrus tenebrioides/5014045280_m01.jpg,Zabrus tenebrioides,grouped
+320,near,0,species,Zabrus tenebrioides/4994623940_m02.jpg,Zabrus tenebrioides,grouped
+320,near,0,species,Zabrus tenebrioides/5014045280_m00.jpg,Zabrus tenebrioides,grouped
+321,near,3,species,Zabrus tenebrioides/5134402570_m00.jpg,Zabrus tenebrioides,grouped
+321,near,3,species,Zabrus tenebrioides/5134402570_m01.jpg,Zabrus tenebrioides,grouped
+322,near,0,species,Zabrus tenebrioides/5180236319_m00.jpg,Zabrus tenebrioides,grouped
+322,near,0,species,Zabrus tenebrioides/5188216763_m00.jpg,Zabrus tenebrioides,grouped
+323,near,0,species,Zabrus tenebrioides/5180236319_m01.jpg,Zabrus tenebrioides,grouped
+323,near,0,species,Zabrus tenebrioides/5188216763_m01.jpg,Zabrus tenebrioides,grouped
+324,near,0,species,Zabrus tenebrioides/5237640616_m00.jpg,Zabrus tenebrioides,grouped
+324,near,0,species,Zabrus tenebrioides/5291510228_m00.jpg,Zabrus tenebrioides,grouped
+325,near,0,species,Zabrus tenebrioides/5918766382_m00.jpg,Zabrus tenebrioides,grouped
+325,near,0,species,Zabrus tenebrioides/5920408558_m01.jpg,Zabrus tenebrioides,grouped
+326,near,0,species,Zabrus tenebrioides/5918766382_m01.jpg,Zabrus tenebrioides,grouped
+326,near,0,species,Zabrus tenebrioides/5920408558_m00.jpg,Zabrus tenebrioides,grouped
+327,near,4,species,Zabrus tenebrioides/6398713847_m00.jpg,Zabrus tenebrioides,grouped
+327,near,4,species,Zabrus tenebrioides/6398713847_m01.jpg,Zabrus tenebrioides,grouped
+328,near,1,species,Zabrus tenebrioides/6603826580_m00.jpg,Zabrus tenebrioides,grouped
+328,near,1,species,Zabrus tenebrioides/6603826580_m01.jpg,Zabrus tenebrioides,grouped
