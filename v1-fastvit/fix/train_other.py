@@ -13,7 +13,7 @@ from torch.utils.data import DataLoader, Dataset
 TEST = False  # True: quick check (few images, 1 epoch). False: real training.
 
 MODEL = "fastvit_t12.apple_dist_in1k"
-EPOCHS, BATCH, LR, MIN_LR, WD, SEED = 20, 32, 3e-4, 1e-6, 0.05, 42  # same as V1
+EPOCHS, BATCH, LR, MIN_LR, WD, SEED = 20, 32, 3e-4, 1e-6, 0.05, 42  # as in train.py
 PRETRAINED = True
 ACCEPT = 0.95  # threshold: 95% of known validation photos pass
 PER_OTHER = 40  # observations per "other" species

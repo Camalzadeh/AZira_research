@@ -23,7 +23,7 @@ Step-by-step history: [`PROGRESS.md`](PROGRESS.md).
 - **New v1 baseline:** 21 classes, field photos, split grouped by gbifID
   (`v1-fastvit/fix/runs/2026-12-25_fastvit_t12_field/results.txt`).
 - **v1 vs v2:** compared on the same photos (`comparisons/2026-12-25_v1_vs_v2/`).
-- **Preferred model:** v1 with an extra "other" class
+- **Current baseline:** v1 with an extra "other" class
   (`v1-fastvit/fix/runs/2026-12-25_fastvit_t12_other/`).
 
 ## Rules

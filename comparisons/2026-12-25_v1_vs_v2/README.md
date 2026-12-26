@@ -7,6 +7,8 @@ of things outside the 21 classes. Numbers: `comparison.txt` / `comparison.json`.
 Kaggle, GPU T4 x2, Internet on. Inputs: the data notebook (`azira22.zip`) and the V1 training
 notebook (`v1_baseline.pt`, `split.csv`). Script: `compare.py` (clones branch `hybrid-architecture`).
 
+Notebook (private): https://www.kaggle.com/code/smaylyusifli/notebookd207313f68
+
 ## Reading
 - Accuracy on the 21 pests is a tie.
 - All three often give a pest name to a non-pest photo.

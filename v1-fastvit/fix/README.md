@@ -18,6 +18,17 @@ split in `splits/field21_seed42.csv`). Items below that it does not cover are st
 5. [ ] Baselines on the same split: MobileNetV3-L, EfficientNet-B0, ResNet-50.
 6. [ ] TFLite export script; fp16 vs fp32 accuracy; latency on named phones.
 
+## Kaggle notebooks
+
+Private; ask Ismayil for access.
+
+| What | Link |
+|---|---|
+| Data (`azira22.zip`; photo list in `data/meta/field21_manifest.csv`) | https://www.kaggle.com/code/smaylyusifli/notebook9d7e9d2dbd |
+| Baseline training (`v1_baseline.pt`) | https://www.kaggle.com/code/smaylyusifli/notebookc152b49d7b |
+| V1 vs V2 comparison | https://www.kaggle.com/code/smaylyusifli/notebookd207313f68 |
+| "other" class training (`v1_other.pt`) | https://www.kaggle.com/code/smaylyusifli/notebookc1cc0facde |
+
 ## Layout (when work starts)
 
 ```
