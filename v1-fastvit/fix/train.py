@@ -1,4 +1,6 @@
-# AZira baseline: FastViT-T12 (same model and settings as V1) on a clean split.
+# AZira baseline: FastViT-T12 on a clean split. Differences from the original V1 run
+# (original/results/training_args.json): input 256 px (timm default) instead of 224, class weights in
+# the loss, best epoch picked by validation macro F1.
 # Kaggle settings: Accelerator = GPU T4 x2, Internet = ON. Input = the azira22 notebook output.
 import collections, csv, random, time, zipfile
 from pathlib import Path

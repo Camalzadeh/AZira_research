@@ -19,7 +19,7 @@ One entry per step: what was done, the result, where the files are. Newest at th
 
 ## 2026-12-25: V1 retrained with an "other" class
 - Far fewer non-pest photos are called a pest; pest accuracy unchanged within noise.
-- New preferred model. Files: `v1-fastvit/fix/runs/2026-12-25_fastvit_t12_other/`.
+- Current baseline and interim app candidate; not a final architecture decision. Files: `v1-fastvit/fix/runs/2026-12-25_fastvit_t12_other/`.
 
 ## Next
 - Reduce false pest names on look-alike insects.

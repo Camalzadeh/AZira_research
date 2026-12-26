@@ -14,3 +14,7 @@ A photo is named as a pest only if the top class is not "other" and the `not_oth
 threshold set on validation photos. The threshold value was not saved; recompute it before export.
 
 The test photos are from GBIF, not from Azerbaijani farms.
+
+Weights: `v1_other.pt` in the output of https://www.kaggle.com/code/smaylyusifli/notebookc1cc0facde (private).
+The threshold passes 95% of validation pest photos; dev unknown photos only choose the score.
+Some test unknown species share a genus with "other" training species; that analysis is still to do.
