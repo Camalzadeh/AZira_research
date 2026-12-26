@@ -1,0 +1,38 @@
+[
+  {
+    "model": "V1 (old)",
+    "rejection_method": "energy",
+    "accuracy": 0.9529764882441221,
+    "macro_f1": 0.9468965295089552,
+    "known_accepted": 0.9559779889944973,
+    "accuracy_when_accepted": 0.9748822605965463,
+    "false_pest_rate": 0.5329236172080772,
+    "false_pest_by_group": {
+      "lookalike": 0.6659707724425887,
+      "other_insect": 0.32,
+      "plant": 0.5333333333333333
+    }
+  },
+  {
+    "model": "V1 + other",
+    "rejection_method": "not_other",
+    "accuracy": 0.9474737368684342,
+    "macro_f1": 0.950358202079655,
+    "known_accepted": 0.9489744872436218,
+    "accuracy_when_accepted": 0.9736425935687928,
+    "false_pest_rate": 0.30816505706760317,
+    "false_pest_by_group": {
+      "lookalike": 0.5866388308977035,
+      "other_insect": 0.18333333333333332,
+      "plant": 0.041666666666666664
+    },
+    "accuracy_vs_old": [
+      -0.014728083551639796,
+      0.00304433357952777
+    ],
+    "false_pest_vs_old": [
+      -0.2581211589113257,
+      -0.19139596136962247
+    ]
+  }
+]

@@ -17,9 +17,14 @@ One entry per step: what was done, the result, where the files are. Newest at th
 - Accuracy tied; rejecting non-pest photos is the weak point.
 - Files: `comparisons/2026-12-25_v1_vs_v2/`.
 
+## 2026-12-25: V1 retrained with an "other" class
+- Far fewer non-pest photos are called a pest; pest accuracy unchanged within noise.
+- New preferred model. Files: `v1-fastvit/fix/runs/2026-12-25_fastvit_t12_other/`.
+
 ## Next
-- Retrain V1 with an "other" class (not started).
+- Reduce false pest names on look-alike insects.
 
 ## Open
 - Some training photos have non-commercial licences; settle before a commercial release.
 - The app still ships the old 15-class model.
+- Save the rejection threshold when the new model is exported for the app.

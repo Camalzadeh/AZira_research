@@ -1,0 +1,13 @@
+                                          V1 (old)      V1 + other
+known test photos: accuracy                  95.3%           94.7%
+known photos accepted                        95.6%           94.9%
+accuracy when accepted                       97.5%           97.4%
+unknown photo called a pest                  53.3%           30.8%
+   lookalike                                 66.6%           58.7%
+   other_insect                              32.0%           18.3%
+   plant                                     53.3%            4.2%
+macro F1                                     0.947           0.950
+rejection method                            energy       not_other
+new minus old, accuracy (95% range): -1.5 to +0.3
+new minus old, unknown called a pest (95% range): -25.8 to -19.1
+known test 1999, unknown test 1139, 'other' training photos 3080
