@@ -11,7 +11,7 @@ Results against the old V1 on the same photos: `other_comparison.txt`.
 - Look-alike insects are still often named as a pest.
 
 A photo is named as a pest only if the top class is not "other" and the `not_other` score passes a
-threshold set on validation photos. The threshold value was not saved; recompute it before export.
+threshold set on validation photos (`threshold.json`, taken from the 26 Dec run).
 
 The test photos are from GBIF, not from Azerbaijani farms.
 

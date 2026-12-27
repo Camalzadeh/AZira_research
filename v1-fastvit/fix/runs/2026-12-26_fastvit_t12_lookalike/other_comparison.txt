@@ -1,0 +1,14 @@
+                                        V1 + other     + relatives
+known test photos: accuracy                  94.7%           93.5%
+known photos accepted                        94.9%           95.1%
+accuracy when accepted                       97.4%           97.4%
+unknown photo called a pest                  30.8%           26.4%
+same, on dev unknowns                        37.5%           36.3%
+   lookalike                                 58.7%           45.3%
+   other_insect                              18.3%           17.0%
+   plant                                      4.2%            9.2%
+macro F1                                     0.950           0.948
+rejection method                         not_other       not_other
+new minus old, accuracy (95% range): -2.3 to -0.3
+new minus old, unknown called a pest (95% range): -6.8 to -2.0
+known test 1999, unknown test 1139, 'other' training photos 7340
