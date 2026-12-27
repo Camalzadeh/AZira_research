@@ -21,10 +21,20 @@ One entry per step: what was done, the result, where the files are. Newest at th
 - Far fewer non-pest photos are called a pest; pest accuracy unchanged within noise.
 - Current baseline and interim app candidate; not a final architecture decision. Files: `v1-fastvit/fix/runs/2026-12-25_fastvit_t12_other/`.
 
+## 2026-12-26: more harmless relatives in "other"
+- Fewer unknown photos called a pest (30.8% to 26.4%), but pest top-1 accuracy fell (94.7% to
+  93.5%), plants got worse and dev unknowns barely moved.
+- Not adopted; "V1 + other" stays the baseline. Files: `v1-fastvit/fix/runs/2026-12-26_fastvit_t12_lookalike/`.
+
+## Licence check (2026-12-26)
+- In the pest split 503 photos are not Creative Commons; 16,150 of the 20,111 manifest photos are
+  non-commercial. Filter in the next split (source: `data/meta/field21_manifest.csv`).
+
 ## Next
+- Compare the two models without the unknown species that share a genus with the new training species.
 - Reduce false pest names on look-alike insects.
 
 ## Open
 - Some training photos have non-commercial licences; settle before a commercial release.
 - The app still ships the old 15-class model.
-- Save the rejection threshold when the new model is exported for the app.
+- Ship the rejection threshold (`threshold.json`) with the model when it is exported for the app.

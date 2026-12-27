@@ -1,0 +1,8 @@
+{
+  "model": "+ relatives",
+  "weights": "v1_look.pt",
+  "score": "not_other",
+  "score_definition": "1 - softmax probability of 'other'",
+  "threshold": 0.7413391470909119,
+  "rule": "name a pest only if the top class is not 'other' and score >= threshold"
+}

@@ -1,0 +1,8 @@
+{
+  "model": "V1 + other",
+  "weights": "v1_other.pt",
+  "score": "not_other",
+  "score_definition": "1 - softmax probability of 'other'",
+  "threshold": 0.9139696955680847,
+  "rule": "name a pest only if the top class is not 'other' and score >= threshold"
+}

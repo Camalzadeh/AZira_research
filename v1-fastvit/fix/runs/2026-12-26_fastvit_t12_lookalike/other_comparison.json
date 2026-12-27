@@ -1,0 +1,42 @@
+[
+  {
+    "model": "V1 + other",
+    "rejection_method": "not_other",
+    "accuracy": 0.9474737368684342,
+    "macro_f1": 0.950358202079655,
+    "known_accepted": 0.9489744872436218,
+    "accuracy_when_accepted": 0.9736425935687928,
+    "false_pest_rate": 0.30816505706760317,
+    "threshold": 0.9139696955680847,
+    "false_pest_rate_dev": 0.375,
+    "false_pest_by_group": {
+      "lookalike": 0.5866388308977035,
+      "other_insect": 0.18333333333333332,
+      "plant": 0.041666666666666664
+    }
+  },
+  {
+    "model": "+ relatives",
+    "rejection_method": "not_other",
+    "accuracy": 0.9349674837418709,
+    "macro_f1": 0.9479313812451357,
+    "known_accepted": 0.9514757378689345,
+    "accuracy_when_accepted": 0.9737118822292324,
+    "false_pest_rate": 0.2642669007901668,
+    "threshold": 0.7413391470909119,
+    "false_pest_rate_dev": 0.36346153846153845,
+    "false_pest_by_group": {
+      "lookalike": 0.453027139874739,
+      "other_insect": 0.17,
+      "plant": 0.09166666666666666
+    },
+    "accuracy_vs_old": [
+      -0.022783838470113702,
+      -0.003007405902142745
+    ],
+    "false_pest_vs_old": [
+      -0.0684811237928007,
+      -0.02019315188762072
+    ]
+  }
+]

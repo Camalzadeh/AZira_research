@@ -28,6 +28,7 @@ Private; ask Ismayil for access.
 | Baseline training (`v1_baseline.pt`) | https://www.kaggle.com/code/smaylyusifli/notebookc152b49d7b |
 | V1 vs V2 comparison | https://www.kaggle.com/code/smaylyusifli/notebookd207313f68 |
 | "other" class training (`v1_other.pt`) | https://www.kaggle.com/code/smaylyusifli/notebookc1cc0facde |
+| More relatives experiment (`v1_look.pt`) | https://www.kaggle.com/code/smaylyusifli/notebook3dca7fd7e9 |
 
 ## Layout (when work starts)
 
