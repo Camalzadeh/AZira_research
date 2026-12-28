@@ -30,6 +30,10 @@ One entry per step: what was done, the result, where the files are. Newest at th
 - In the pest split 503 photos are not Creative Commons; 16,150 of the 20,111 manifest photos are
   non-commercial. Filter in the next split (source: `data/meta/field21_manifest.csv`).
 
+## 2026-12-27: baseline seeds 43 and 44
+- Same split, three training seeds: accuracy 95.30 / 94.55 / 95.20%, mean 95.0 +/- 0.4%;
+  macro F1 0.944 +/- 0.004 (sample std). Files: `v1-fastvit/fix/runs/2026-12-27_fastvit_t12_field_seed43/` and `_seed44/`.
+
 ## Next
 - Compare the two models without the unknown species that share a genus with the new training species.
 - Reduce false pest names on look-alike insects.

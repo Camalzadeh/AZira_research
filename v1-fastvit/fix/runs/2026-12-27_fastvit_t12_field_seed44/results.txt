@@ -1,0 +1,29 @@
+TEST accuracy 0.9520
+
+                               precision    recall  f1-score   support
+
+              Agrotis segetum      0.965     0.957     0.961       116
+Anthonomus pomorum (Linnaeus)      0.977     0.969     0.973       130
+               Aphis gossypii      0.878     0.889     0.883        81
+         Calliptamus italicus      0.912     0.920     0.916       113
+               Curculio nucum      0.948     0.982     0.965       112
+              Cydia pomonella      0.991     0.957     0.974       117
+                Delia platura      0.986     1.000     0.993        72
+      Dociostaurus maroccanus      0.926     0.913     0.920        69
+           Eriosoma lanigerum      0.849     1.000     0.918        73
+       Eurygaster integriceps      0.960     0.986     0.973        73
+         Grapholita funebrana      0.946     0.946     0.946        37
+            Halyomorpha halys      0.974     0.950     0.962       120
+         Helicoverpa armigera      0.922     0.955     0.939       112
+            Hyalopterus pruni      0.809     0.809     0.809        47
+             Hyphantria cunea      0.975     0.937     0.956       127
+    Leptinotarsa decemlineata      0.976     0.984     0.980       122
+         Locusta migratoria L      0.957     0.941     0.949       118
+            Spodoptera exigua      0.966     0.974     0.970       116
+          Tetranychus_urticae      0.980     0.831     0.899        59
+                Tuta absoluta      0.985     0.970     0.977        67
+          Zabrus tenebrioides      1.000     0.992     0.996       118
+
+                     accuracy                          0.952      1999
+                    macro avg      0.947     0.946     0.946      1999
+                 weighted avg      0.953     0.952     0.952      1999
