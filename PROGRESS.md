@@ -44,6 +44,10 @@ One entry per step: what was done, the result, where the files are. Newest at th
 FastViT-T12 over seeds 42-44: 95.0 +/- 0.4%, macro F1 0.944. No model is clearly more accurate than
 another; FastViT-T12 does not beat the baselines. Phone latency is not measured yet.
 
+## 2026-12-28: TFLite export of the baseline
+- fp32 26.11 MB and fp16 13.18 MB; both 95.30% on the 1,999 test photos, same answers as PyTorch.
+- Files: `v1-fastvit/fix/runs/2026-12-28_fastvit_t12_field_tflite/`. Phone latency still to measure.
+
 ## Next
 - Compare the two models without the unknown species that share a genus with the new training species.
 - Reduce false pest names on look-alike insects.
