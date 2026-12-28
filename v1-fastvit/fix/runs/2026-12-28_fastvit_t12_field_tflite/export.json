@@ -1,0 +1,65 @@
+{
+  "model": "fastvit_t12.apple_dist_in1k",
+  "weights": "v1_baseline.pt",
+  "test_images": 1999,
+  "reparameterized": true,
+  "preprocessing": {
+    "input_size": [
+      3,
+      256,
+      256
+    ],
+    "interpolation": "bicubic",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "crop_pct": 0.9,
+    "crop_mode": "center"
+  },
+  "pytorch_accuracy": 0.9529764882441221,
+  "tools": {
+    "torch": "2.11.0+cpu",
+    "timm": "1.0.30",
+    "litert-torch": "0.12.0",
+    "litert-converter": "0.7.0",
+    "litert-quantizer": "0.13.0",
+    "ai-edge-litert": "2.5.0"
+  },
+  "files": {
+    "fastvit_t12_fp32.tflite": {
+      "size_mb": 26.11,
+      "bytes": 26108640,
+      "input_shape": [
+        1,
+        256,
+        256,
+        3
+      ],
+      "input_layout": "NHWC",
+      "input_dtype": "float32",
+      "accuracy": 0.9529764882441221,
+      "same_answer_as_pytorch": 1.0
+    },
+    "fastvit_t12_fp16.tflite": {
+      "size_mb": 13.18,
+      "bytes": 13183184,
+      "input_shape": [
+        1,
+        256,
+        256,
+        3
+      ],
+      "input_layout": "NHWC",
+      "input_dtype": "float32",
+      "accuracy": 0.9529764882441221,
+      "same_answer_as_pytorch": 1.0
+    }
+  }
+}
