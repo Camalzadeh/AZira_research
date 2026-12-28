@@ -1,0 +1,22 @@
+true \ predicted,Agrotis segetum,Anthonomus pomorum (Linnaeus),Aphis gossypii,Calliptamus italicus,Curculio nucum,Cydia pomonella,Delia platura,Dociostaurus maroccanus,Eriosoma lanigerum,Eurygaster integriceps,Grapholita funebrana,Halyomorpha halys,Helicoverpa armigera,Hyalopterus pruni,Hyphantria cunea,Leptinotarsa decemlineata,Locusta migratoria L,Spodoptera exigua,Tetranychus_urticae,Tuta absoluta,Zabrus tenebrioides
+Agrotis segetum,109,0,0,0,0,0,0,1,0,1,0,0,2,0,1,0,0,2,0,0,0
+Anthonomus pomorum (Linnaeus),0,120,0,0,5,0,0,0,2,0,0,2,0,0,0,0,0,1,0,0,0
+Aphis gossypii,0,0,75,0,0,0,0,0,1,0,0,0,0,3,0,0,0,0,0,2,0
+Calliptamus italicus,0,0,0,105,0,0,1,3,0,0,0,1,1,0,0,0,2,0,0,0,0
+Curculio nucum,0,0,0,0,109,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0
+Cydia pomonella,0,0,0,0,0,115,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+Delia platura,0,0,0,0,0,0,72,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dociostaurus maroccanus,0,0,0,1,0,0,0,65,0,1,0,1,0,0,0,0,0,0,1,0,0
+Eriosoma lanigerum,0,0,0,0,0,0,0,0,71,0,0,0,1,1,0,0,0,0,0,0,0
+Eurygaster integriceps,0,1,0,0,1,0,0,0,0,70,0,1,0,0,0,0,0,0,0,0,0
+Grapholita funebrana,0,0,0,0,0,1,0,0,0,0,36,0,0,0,0,0,0,0,0,0,0
+Halyomorpha halys,0,1,0,0,0,0,0,0,0,2,0,117,0,0,0,0,0,0,0,0,0
+Helicoverpa armigera,0,0,2,0,0,0,0,1,0,0,0,0,108,0,0,0,0,0,0,1,0
+Hyalopterus pruni,0,0,7,0,0,0,0,0,0,0,0,0,0,39,0,0,0,0,0,1,0
+Hyphantria cunea,0,0,0,1,0,0,0,0,1,1,0,0,1,0,122,0,0,0,1,0,0
+Leptinotarsa decemlineata,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,0,0,0,0
+Locusta migratoria L,0,0,0,2,0,0,0,5,0,0,0,0,1,0,0,1,108,1,0,0,0
+Spodoptera exigua,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,115,0,0,0
+Tetranychus_urticae,0,1,1,0,1,0,0,0,0,1,0,1,1,0,1,1,0,0,51,0,0
+Tuta absoluta,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,63,0
+Zabrus tenebrioides,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,116

@@ -1,0 +1,31 @@
+{
+  "model": "resnet50.a1_in1k",
+  "pretrained": true,
+  "classes": 21,
+  "parameters": 23551061,
+  "epochs": 20,
+  "batch_size": 32,
+  "lr": 0.0003,
+  "min_lr": 1e-06,
+  "weight_decay": 0.05,
+  "seed": 42,
+  "split_seed": 42,
+  "input_size": 256,
+  "crop_pct": 0.95,
+  "interpolation": "bicubic",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "optimizer": "AdamW",
+  "scheduler": "cosine",
+  "loss": "cross entropy, inverse class frequency weights",
+  "augmentation": "timm create_transform defaults for training",
+  "split": "../../splits/field21_seed42.csv"
+}
