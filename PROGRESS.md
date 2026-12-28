@@ -34,6 +34,16 @@ One entry per step: what was done, the result, where the files are. Newest at th
 - Same split, three training seeds: accuracy 95.30 / 94.55 / 95.20%, mean 95.0 +/- 0.4%;
   macro F1 0.944 +/- 0.004 (sample std). Files: `v1-fastvit/fix/runs/2026-12-27_fastvit_t12_field_seed43/` and `_seed44/`.
 
+## 2026-12-28: baselines on the frozen split
+| Model (seed 42, 256 px) | Accuracy | Macro F1 | Parameters |
+|---|---|---|---|
+| MobileNetV3-Large | 94.95% | 0.943 | 4.2 M |
+| EfficientNet-B0 | 95.05% | 0.941 | 4.0 M |
+| ResNet-50 | 95.45% | 0.948 | 23.6 M |
+
+FastViT-T12 over seeds 42-44: 95.0 +/- 0.4%, macro F1 0.944. No model is clearly more accurate than
+another; FastViT-T12 does not beat the baselines. Phone latency is not measured yet.
+
 ## Next
 - Compare the two models without the unknown species that share a genus with the new training species.
 - Reduce false pest names on look-alike insects.
