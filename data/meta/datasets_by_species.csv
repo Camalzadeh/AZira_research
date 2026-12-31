@@ -1,0 +1,171 @@
+part,species,datasetKey,count
+field,Agrotis segetum,2282809d-f37b-4568-9164-72ca2d17227b,38
+field,Agrotis segetum,50c9509d-22c7-4a22-a47d-8c48425ef4a7,805
+field,Agrotis segetum,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,7
+field,Agrotis segetum,8a863029-f435-446a-821e-275f4f641165,74
+field,Agrotis segetum,963a6b96-4d22-4428-86e4-afee52cf4a8e,18
+field,Anthonomus pomorum (Linnaeus),2282809d-f37b-4568-9164-72ca2d17227b,6
+field,Anthonomus pomorum (Linnaeus),50c9509d-22c7-4a22-a47d-8c48425ef4a7,521
+field,Anthonomus pomorum (Linnaeus),6ac3f774-d9fb-4796-b3e9-92bf6c81c084,16
+field,Anthonomus pomorum (Linnaeus),8a863029-f435-446a-821e-275f4f641165,58
+field,Anthonomus pomorum (Linnaeus),963a6b96-4d22-4428-86e4-afee52cf4a8e,1
+field,Aphis gossypii,2282809d-f37b-4568-9164-72ca2d17227b,1
+field,Aphis gossypii,50c9509d-22c7-4a22-a47d-8c48425ef4a7,296
+field,Aphis gossypii,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,6
+field,Aphis gossypii,821cc27a-e3bb-4bc5-ac34-89ada245069d,1
+field,Aphis gossypii,8a863029-f435-446a-821e-275f4f641165,153
+field,Aphis gossypii,e3ce628e-9683-4af7-b7a9-47eef785d3bb,1
+field,Calliptamus italicus,2282809d-f37b-4568-9164-72ca2d17227b,10
+field,Calliptamus italicus,50c9509d-22c7-4a22-a47d-8c48425ef4a7,344
+field,Calliptamus italicus,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,9
+field,Calliptamus italicus,8a863029-f435-446a-821e-275f4f641165,505
+field,Curculio nucum,2282809d-f37b-4568-9164-72ca2d17227b,9
+field,Curculio nucum,50c9509d-22c7-4a22-a47d-8c48425ef4a7,401
+field,Curculio nucum,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,94
+field,Curculio nucum,8a863029-f435-446a-821e-275f4f641165,120
+field,Curculio nucum,963a6b96-4d22-4428-86e4-afee52cf4a8e,14
+field,Curculio nucum,f1c4df18-12d6-40cb-ab51-5bb0d7f08d6e,5
+field,Cydia pomonella,2282809d-f37b-4568-9164-72ca2d17227b,9
+field,Cydia pomonella,50c9509d-22c7-4a22-a47d-8c48425ef4a7,702
+field,Cydia pomonella,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,7
+field,Cydia pomonella,8a863029-f435-446a-821e-275f4f641165,210
+field,Delia platura,2bf7b2c0-34dc-4458-8ee4-4f99fac03b33,1
+field,Delia platura,50c9509d-22c7-4a22-a47d-8c48425ef4a7,306
+field,Delia platura,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,16
+field,Delia platura,8a863029-f435-446a-821e-275f4f641165,22
+field,Delia platura,963a6b96-4d22-4428-86e4-afee52cf4a8e,12
+field,Dociostaurus maroccanus,2282809d-f37b-4568-9164-72ca2d17227b,2
+field,Dociostaurus maroccanus,50c9509d-22c7-4a22-a47d-8c48425ef4a7,334
+field,Dociostaurus maroccanus,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,7
+field,Dociostaurus maroccanus,8a863029-f435-446a-821e-275f4f641165,136
+field,Dociostaurus maroccanus,ecce3417-d4fd-4fab-9009-09ad3f3f62b3,9
+field,Eriosoma lanigerum,2282809d-f37b-4568-9164-72ca2d17227b,10
+field,Eriosoma lanigerum,50c9509d-22c7-4a22-a47d-8c48425ef4a7,307
+field,Eriosoma lanigerum,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,5
+field,Eriosoma lanigerum,7ebef267-9d72-4c21-a276-cc84281a8590,6
+field,Eriosoma lanigerum,8a863029-f435-446a-821e-275f4f641165,35
+field,Eriosoma lanigerum,cca13f2c-0d2c-4c2f-93b9-4446c0cc1629,1
+field,Eurygaster integriceps,2282809d-f37b-4568-9164-72ca2d17227b,1
+field,Eurygaster integriceps,50c9509d-22c7-4a22-a47d-8c48425ef4a7,434
+field,Eurygaster integriceps,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,3
+field,Grapholita funebrana,2282809d-f37b-4568-9164-72ca2d17227b,2
+field,Grapholita funebrana,62e99340-528c-4baf-bbd7-bf0df2f186b9,1
+field,Grapholita funebrana,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,52
+field,Grapholita funebrana,8a863029-f435-446a-821e-275f4f641165,178
+field,Grapholita funebrana,956bc674-6022-4c52-833e-c5fb39dc837a,2
+field,Grapholita funebrana,f1c4df18-12d6-40cb-ab51-5bb0d7f08d6e,6
+field,Halyomorpha halys,50c9509d-22c7-4a22-a47d-8c48425ef4a7,564
+field,Halyomorpha halys,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,6
+field,Halyomorpha halys,8a863029-f435-446a-821e-275f4f641165,299
+field,Helicoverpa armigera,2282809d-f37b-4568-9164-72ca2d17227b,128
+field,Helicoverpa armigera,50c9509d-22c7-4a22-a47d-8c48425ef4a7,681
+field,Helicoverpa armigera,8a863029-f435-446a-821e-275f4f641165,35
+field,Helicoverpa armigera,963a6b96-4d22-4428-86e4-afee52cf4a8e,1
+field,Hyalopterus pruni,2282809d-f37b-4568-9164-72ca2d17227b,2
+field,Hyalopterus pruni,2d8d3cd4-da79-419b-9428-4820d44d30fd,1
+field,Hyalopterus pruni,50c9509d-22c7-4a22-a47d-8c48425ef4a7,158
+field,Hyalopterus pruni,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,19
+field,Hyalopterus pruni,7ebef267-9d72-4c21-a276-cc84281a8590,2
+field,Hyalopterus pruni,8a863029-f435-446a-821e-275f4f641165,74
+field,Hyalopterus pruni,963a6b96-4d22-4428-86e4-afee52cf4a8e,25
+field,Hyalopterus pruni,f1c4df18-12d6-40cb-ab51-5bb0d7f08d6e,2
+field,Hyphantria cunea,50c9509d-22c7-4a22-a47d-8c48425ef4a7,830
+field,Leptinotarsa decemlineata,50c9509d-22c7-4a22-a47d-8c48425ef4a7,357
+field,Leptinotarsa decemlineata,8a863029-f435-446a-821e-275f4f641165,594
+field,Locusta migratoria L,50c9509d-22c7-4a22-a47d-8c48425ef4a7,605
+field,Locusta migratoria L,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,5
+field,Locusta migratoria L,8a863029-f435-446a-821e-275f4f641165,195
+field,Locusta migratoria L,ecce3417-d4fd-4fab-9009-09ad3f3f62b3,1
+field,Spodoptera exigua,50c9509d-22c7-4a22-a47d-8c48425ef4a7,1054
+field,Spodoptera exigua,8a863029-f435-446a-821e-275f4f641165,34
+field,Tetranychus_urticae,2282809d-f37b-4568-9164-72ca2d17227b,1
+field,Tetranychus_urticae,50c9509d-22c7-4a22-a47d-8c48425ef4a7,263
+field,Tetranychus_urticae,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,5
+field,Tetranychus_urticae,821cc27a-e3bb-4bc5-ac34-89ada245069d,2
+field,Tetranychus_urticae,8a863029-f435-446a-821e-275f4f641165,22
+field,Tetranychus_urticae,cca13f2c-0d2c-4c2f-93b9-4446c0cc1629,2
+field,Tetranychus_urticae,e3ce628e-9683-4af7-b7a9-47eef785d3bb,2
+field,Tuta absoluta,2282809d-f37b-4568-9164-72ca2d17227b,1
+field,Tuta absoluta,50c9509d-22c7-4a22-a47d-8c48425ef4a7,332
+field,Tuta absoluta,8a863029-f435-446a-821e-275f4f641165,135
+field,Zabrus tenebrioides,2282809d-f37b-4568-9164-72ca2d17227b,16
+field,Zabrus tenebrioides,50c9509d-22c7-4a22-a47d-8c48425ef4a7,416
+field,Zabrus tenebrioides,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,50
+field,Zabrus tenebrioides,8a863029-f435-446a-821e-275f4f641165,164
+field,Zabrus tenebrioides,963a6b96-4d22-4428-86e4-afee52cf4a8e,18
+out_of_set,Agrotis exclamationis,2282809d-f37b-4568-9164-72ca2d17227b,4
+out_of_set,Agrotis exclamationis,50c9509d-22c7-4a22-a47d-8c48425ef4a7,32
+out_of_set,Agrotis exclamationis,8a863029-f435-446a-821e-275f4f641165,4
+out_of_set,Agrotis ipsilon,50c9509d-22c7-4a22-a47d-8c48425ef4a7,59
+out_of_set,Aphis fabae,50c9509d-22c7-4a22-a47d-8c48425ef4a7,31
+out_of_set,Aphis fabae,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,4
+out_of_set,Aphis fabae,8a863029-f435-446a-821e-275f4f641165,2
+out_of_set,Aphis fabae,b124e1e0-4755-430f-9eab-894f25a9b59c,3
+out_of_set,Apis mellifera,50c9509d-22c7-4a22-a47d-8c48425ef4a7,60
+out_of_set,Araneus diadematus,50c9509d-22c7-4a22-a47d-8c48425ef4a7,57
+out_of_set,Araneus diadematus,963a6b96-4d22-4428-86e4-afee52cf4a8e,2
+out_of_set,Araneus diadematus,b124e1e0-4755-430f-9eab-894f25a9b59c,1
+out_of_set,Autographa gamma,50c9509d-22c7-4a22-a47d-8c48425ef4a7,30
+out_of_set,Autographa gamma,8a863029-f435-446a-821e-275f4f641165,10
+out_of_set,Chorthippus brunneus,50c9509d-22c7-4a22-a47d-8c48425ef4a7,38
+out_of_set,Chorthippus brunneus,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,1
+out_of_set,Chorthippus brunneus,8a863029-f435-446a-821e-275f4f641165,20
+out_of_set,Chorthippus brunneus,ecce3417-d4fd-4fab-9009-09ad3f3f62b3,1
+out_of_set,Chrysoperla carnea,50c9509d-22c7-4a22-a47d-8c48425ef4a7,9
+out_of_set,Chrysoperla carnea,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,5
+out_of_set,Chrysoperla carnea,8a863029-f435-446a-821e-275f4f641165,34
+out_of_set,Chrysoperla carnea,963a6b96-4d22-4428-86e4-afee52cf4a8e,9
+out_of_set,Chrysoperla carnea,b124e1e0-4755-430f-9eab-894f25a9b59c,3
+out_of_set,Coccinella septempunctata,50c9509d-22c7-4a22-a47d-8c48425ef4a7,40
+out_of_set,Corylus avellana,50c9509d-22c7-4a22-a47d-8c48425ef4a7,59
+out_of_set,Corylus avellana,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,1
+out_of_set,Curculio glandium,50c9509d-22c7-4a22-a47d-8c48425ef4a7,32
+out_of_set,Curculio glandium,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,1
+out_of_set,Curculio glandium,8a863029-f435-446a-821e-275f4f641165,7
+out_of_set,Cydia splendana,50c9509d-22c7-4a22-a47d-8c48425ef4a7,26
+out_of_set,Cydia splendana,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,1
+out_of_set,Cydia splendana,8a863029-f435-446a-821e-275f4f641165,29
+out_of_set,Cydia splendana,b124e1e0-4755-430f-9eab-894f25a9b59c,4
+out_of_set,Dolycoris baccarum,2282809d-f37b-4568-9164-72ca2d17227b,1
+out_of_set,Dolycoris baccarum,50c9509d-22c7-4a22-a47d-8c48425ef4a7,30
+out_of_set,Dolycoris baccarum,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,1
+out_of_set,Dolycoris baccarum,8a863029-f435-446a-821e-275f4f641165,8
+out_of_set,Episyrphus balteatus,50c9509d-22c7-4a22-a47d-8c48425ef4a7,40
+out_of_set,Eurygaster maura,50c9509d-22c7-4a22-a47d-8c48425ef4a7,36
+out_of_set,Eurygaster maura,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,2
+out_of_set,Eurygaster maura,8a863029-f435-446a-821e-275f4f641165,1
+out_of_set,Eurygaster maura,a78dc9a5-f4d2-4e12-bf03-4ca2f1c071ee,1
+out_of_set,Gossypium hirsutum,50c9509d-22c7-4a22-a47d-8c48425ef4a7,60
+out_of_set,Harmonia axyridis,50c9509d-22c7-4a22-a47d-8c48425ef4a7,58
+out_of_set,Harmonia axyridis,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,2
+out_of_set,Harpalus rufipes,50c9509d-22c7-4a22-a47d-8c48425ef4a7,28
+out_of_set,Harpalus rufipes,8a863029-f435-446a-821e-275f4f641165,32
+out_of_set,Macrosiphum rosae,50c9509d-22c7-4a22-a47d-8c48425ef4a7,58
+out_of_set,Macrosiphum rosae,7ebef267-9d72-4c21-a276-cc84281a8590,1
+out_of_set,Macrosiphum rosae,8a863029-f435-446a-821e-275f4f641165,1
+out_of_set,Malus domestica,50c9509d-22c7-4a22-a47d-8c48425ef4a7,38
+out_of_set,Malus domestica,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,1
+out_of_set,Malus domestica,8a863029-f435-446a-821e-275f4f641165,1
+out_of_set,Nezara viridula,50c9509d-22c7-4a22-a47d-8c48425ef4a7,60
+out_of_set,Noctua pronuba,50c9509d-22c7-4a22-a47d-8c48425ef4a7,59
+out_of_set,Noctua pronuba,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,1
+out_of_set,Oedipoda caerulescens,50c9509d-22c7-4a22-a47d-8c48425ef4a7,12
+out_of_set,Oedipoda caerulescens,8a863029-f435-446a-821e-275f4f641165,28
+out_of_set,Palomena prasina,2282809d-f37b-4568-9164-72ca2d17227b,1
+out_of_set,Palomena prasina,50c9509d-22c7-4a22-a47d-8c48425ef4a7,32
+out_of_set,Palomena prasina,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,1
+out_of_set,Palomena prasina,8a863029-f435-446a-821e-275f4f641165,26
+out_of_set,Prunus domestica,50c9509d-22c7-4a22-a47d-8c48425ef4a7,41
+out_of_set,Prunus domestica,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,6
+out_of_set,Prunus domestica,8a863029-f435-446a-821e-275f4f641165,12
+out_of_set,Prunus domestica,b124e1e0-4755-430f-9eab-894f25a9b59c,1
+out_of_set,Pyrrhocoris apterus,50c9509d-22c7-4a22-a47d-8c48425ef4a7,30
+out_of_set,Pyrrhocoris apterus,6ac3f774-d9fb-4796-b3e9-92bf6c81c084,9
+out_of_set,Pyrrhocoris apterus,963a6b96-4d22-4428-86e4-afee52cf4a8e,1
+out_of_set,Solanum lycopersicum,50c9509d-22c7-4a22-a47d-8c48425ef4a7,60
+out_of_set,Solanum tuberosum,50c9509d-22c7-4a22-a47d-8c48425ef4a7,40
+out_of_set,Triticum aestivum,50c9509d-22c7-4a22-a47d-8c48425ef4a7,60
+out_of_set,Vespula germanica,50c9509d-22c7-4a22-a47d-8c48425ef4a7,60
+out_of_set,Vitis vinifera,50c9509d-22c7-4a22-a47d-8c48425ef4a7,58
+out_of_set,Vitis vinifera,8a863029-f435-446a-821e-275f4f641165,2
+out_of_set,Zea mays,50c9509d-22c7-4a22-a47d-8c48425ef4a7,40

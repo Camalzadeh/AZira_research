@@ -56,3 +56,11 @@ another; FastViT-T12 does not beat the baselines. Phone latency is not measured 
 - Some training photos have non-commercial licences; settle before a commercial release.
 - The app still ships the old 15-class model.
 - Ship the rejection threshold (`threshold.json`) with the model when it is exported for the app.
+
+## 2026-12-31: training on CC0 / CC BY photos only
+- Accuracy 95.30 -> 87.79%, macro F1 0.947 -> 0.853 on the same test split (seed 42, one run). Not adopted.
+- Files: `v1-fastvit/fix/runs/2026-12-31_fastvit_t12_open_licence/`.
+
+## 2026-12-31: GBIF source datasets (for a derived-dataset DOI)
+- 15,089 of 15,091 occurrence records (field split and out-of-set photos) resolved to 17 datasets.
+- Files: `data/gbif_source_datasets.py`, `data/meta/derived_dataset_counts.csv`, `data/meta/datasets_by_species.csv`.
